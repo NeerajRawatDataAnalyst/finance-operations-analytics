@@ -1,0 +1,13 @@
+tech_id,tech_name,location_id,hire_date,term_date,commission_pct
+T01,Marcus Reed,L01,2020-03-02,,0.42
+T02,Diego Alvarez,L01,2021-06-07,,0.4
+T03,Priya Nair,L02,2021-09-13,,0.4
+T04,Kevin Brooks,L02,2022-02-14,,0.38
+T05,Jamal Carter,L01,2022-08-01,2025-03-14,0.38
+T06,Ethan Walsh,L02,2024-05-06,,0.35
+T07,Tyler Grant,L01,2024-09-09,,0.35
+T08,Samuel Ortiz,L01,2025-03-03,,0.35
+T09,Aaron Kim,L03,2025-06-23,,0.38
+T10,Luis Romero,L03,2025-07-01,,0.35
+T11,Nate Foster,L03,2026-02-02,,0.35
+T12,Chris Holt,L02,2026-05-04,,0.35

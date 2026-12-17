@@ -1,0 +1,4 @@
+location_id,location_name,city,state,open_date,monthly_rent
+L01,North Dallas,Dallas,TX,2019-04-01,3800
+L02,Fort Worth,Fort Worth,TX,2021-09-01,3200
+L03,Frisco,Frisco,TX,2025-07-01,4100

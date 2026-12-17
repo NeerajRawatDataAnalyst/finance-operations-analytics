@@ -1,0 +1,11 @@
+vendor,purpose,billing_cycle,next_renewal_date,current_price,seats_purchased,seats_active,owner_team,cancel_date
+Shopify,E-commerce platform,Monthly,2026-12-01,399.0,1,1,Ops,
+Klaviyo,Email & SMS marketing,Monthly,2026-12-01,720.0,1,1,Marketing,
+Canva Teams,Design,Annual,2026-12-28,500.0,5,4,Marketing,
+CapCut Pro,Video editing,Monthly,2026-12-01,29.97,3,3,Content,
+Later,Social scheduling,Monthly,,80.0,1,0,Content,2025-09-15
+Google Workspace,Email & docs,Monthly,2026-12-01,126.0,9,7,Ops,
+Notion,Wiki & project mgmt,Annual,2027-01-05,480.0,6,6,Ops,
+Gorgias,Customer support helpdesk,Monthly,2026-12-01,300.0,2,2,CX,
+Loox,Product reviews,Monthly,2026-12-01,39.0,1,1,Marketing,
+Triple Pixel Analytics,Attribution analytics,Monthly,2026-12-01,129.0,1,1,Marketing,

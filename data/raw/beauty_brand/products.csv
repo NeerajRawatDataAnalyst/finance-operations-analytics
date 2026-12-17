@@ -1,0 +1,10 @@
+sku,product_name,category,list_price,unit_cogs,launch_date
+FW-SER-01,Vitamin C Glow Serum,Serum,38.0,7.2,2022-03-01
+FW-MOI-01,Barrier Repair Moisturizer,Moisturizer,32.0,6.1,2022-03-01
+FW-CLN-01,Gentle Gel Cleanser,Cleanser,22.0,4.3,2022-03-01
+FW-LIP-01,Tinted Lip Oil,Lip,18.0,2.9,2023-05-01
+FW-SPF-01,Daily Mineral SPF 40,Sun Care,29.0,11.8,2023-03-01
+FW-MSK-01,Overnight Clay Mask,Mask,26.0,5.4,2022-09-01
+FW-BND-01,Glow Routine Bundle,Bundle,79.0,17.6,2023-01-01
+FW-EYE-01,Peptide Eye Cream,Eye,34.0,6.8,2025-03-10
+FW-BDY-01,Body Glow Oil,Body,30.0,8.9,2026-04-06

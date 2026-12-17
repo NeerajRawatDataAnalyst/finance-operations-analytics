@@ -1,0 +1,15 @@
+creator_id,handle,platform,tier,followers,fee_per_video,commission_pct,videos_per_month,contract_start,contract_end,focus_sku,discount_code
+CR01,@glowwithmaya,TikTok,Micro,85000,350,0.1,4,2024-01-01,,FW-SER-01,GLOWWITH15
+CR02,@skinbyjess,Instagram,Mid,240000,1100,0.0,2,2024-01-01,2025-06-30,FW-MOI-01,SKINBYJE15
+CR03,@dermdaniel,YouTube,Mid,310000,1800,0.0,1,2024-04-01,,FW-BND-01,DERMDANI15
+CR04,@lipsbyluna,TikTok,Nano,18000,150,0.12,6,2024-08-01,,FW-LIP-01,LIPSBYLU15
+CR05,@cleanbeautykai,TikTok,Micro,60000,250,0.0,4,2024-03-01,,FW-CLN-01,CLEANBEA15
+CR06,@thesunscreengirl,Instagram,Micro,95000,400,0.0,3,2025-04-01,,FW-SPF-01,THESUNSC15
+CR07,@routinewithrae,TikTok,Micro,120000,300,0.1,4,2024-06-01,,FW-SER-01,ROUTINEW15
+CR08,@minimalmuse,Instagram,Nano,25000,0,0.0,2,2024-02-01,,FW-MSK-01,MINIMALM15
+CR09,@bodyglowbella,TikTok,Micro,70000,275,0.08,4,2026-04-01,,FW-BDY-01,BODYGLOW15
+CR10,@skincarebyomar,YouTube,Micro,55000,600,0.0,1,2025-01-01,2025-12-31,FW-EYE-01,SKINCARE15
+CR11,@dewyday,TikTok,Nano,30000,175,0.0,5,2025-05-01,2026-06-30,FW-LIP-01,DEWYDAY15
+CR12,@glamgrandma,TikTok,Mid,400000,1500,0.0,2,2025-09-01,,FW-EYE-01,GLAMGRAN15
+CR13,@acnejourneyzoe,TikTok,Micro,80000,325,0.0,4,2024-10-01,2026-03-31,FW-CLN-01,ACNEJOUR15
+CR14,@latteandlotion,Instagram,Nano,15000,120,0.0,3,2026-01-01,,FW-MOI-01,LATTEAND15

@@ -1,0 +1,1468 @@
+ID,Datetime,Type,Status,Note,From,To,Amount (total),Fee (total),Net
+V3900000001,2024-01-02T08:00:00,Payment,Complete,service call,David Singh,Northpoint Appliance Repair,+ $437.11,- $8.41,$428.70
+V3900000002,2024-01-02T18:27:00,Payment,Complete,HCP-10019,Ethan White,Northpoint Appliance Repair,+ $386.40,- $7.44,$378.96
+V3900000003,2024-01-03T10:35:00,Payment,Complete,HCP-10032,Donna Patel,Northpoint Appliance Repair,+ $231.81,- $4.50,$227.31
+V3900000004,2024-01-04T09:25:00,Payment,Complete,service call,Betty Roberts,Northpoint Appliance Repair,+ $351.21,- $6.77,$344.44
+V3900000005,2024-01-04T11:04:00,Payment,Complete,repair,Karen Nelson,Northpoint Appliance Repair,+ $468.81,- $9.01,$459.80
+V3900000006,2024-01-05T16:26:00,Payment,Complete,🔧 dryer fix,Tunde Young,Northpoint Appliance Repair,+ $390.88,- $7.53,$383.35
+V3900000007,2024-01-11T16:56:00,Payment,Complete,inv 10134,Susan Kowalski,Northpoint Appliance Repair,+ $308.55,- $5.96,$302.59
+V3900000008,2024-01-12T08:22:00,Payment,Complete,service call,Steven Martin,Northpoint Appliance Repair,+ $445.03,- $8.56,$436.47
+V3900000009,2024-01-12T18:01:00,Payment,Complete,repair,Joshua Torres,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000010,2024-01-16T18:53:00,Payment,Complete,HCP-10186,Amanda Walker,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000011,2024-01-17T10:20:00,Payment,Complete,repair,Susan Hernandez,Northpoint Appliance Repair,+ $569.05,- $10.91,$558.14
+V3900000012,2024-01-18T12:42:00,Payment,Complete,repair,Paul Anderson,Northpoint Appliance Repair,+ $345.66,- $6.67,$338.99
+V3900000013,2024-01-19T12:20:00,Payment,Complete,HCP-10214,Ashley Adams,Northpoint Appliance Repair,+ $846.05,- $16.17,$829.88
+V3900000014,2024-01-19T09:13:00,Payment,Complete,🔧 dryer fix,William Jones,Northpoint Appliance Repair,+ $417.14,- $8.03,$409.11
+V3900000015,2024-01-23T16:03:00,Payment,Complete,inv 10250,Robert Wright,Northpoint Appliance Repair,+ $452.41,- $8.70,$443.71
+V3900000016,2024-01-24T19:24:00,Payment,Complete,service call,Mateo Martin,Northpoint Appliance Repair,+ $331.91,- $6.41,$325.50
+V3900000017,2024-01-25T08:53:00,Payment,Complete,service call,Liam Patel,Northpoint Appliance Repair,+ $482.86,- $9.27,$473.59
+V3900000018,2024-01-26T16:17:00,Payment,Complete,repair,Nancy Lee,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000019,2024-01-26T15:46:00,Payment,Complete,inv 10295,Brian Scott,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000020,2024-01-26T11:43:00,Payment,Complete,🔧 dryer fix,Patricia Reyes,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000021,2024-01-30T11:23:00,Payment,Complete,HCP-10331,Matthew Carter,Northpoint Appliance Repair,+ $457.74,- $8.80,$448.94
+V3900000022,2024-01-31T12:21:00,Payment,Complete,repair,Grace Martinez,Northpoint Appliance Repair,+ $582.49,- $11.17,$571.32
+V3900000023,2024-02-01T16:23:00,Payment,Complete,repair,Linda Walker,Northpoint Appliance Repair,+ $304.27,- $5.88,$298.39
+V3900000024,2024-02-02T09:11:00,Payment,Complete,HCP-10384,William Hall,Northpoint Appliance Repair,+ $440.88,- $8.48,$432.40
+V3900000025,2024-02-03T10:35:00,Payment,Complete,HCP-10392,Liam Reyes,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000026,2024-02-05T08:38:00,Payment,Complete,inv 10402,Donna Martin,Northpoint Appliance Repair,+ $459.79,- $8.84,$450.95
+V3900000027,2024-02-06T18:15:00,Payment,Complete,HCP-10417,Betty Martinez,Northpoint Appliance Repair,+ $876.99,- $16.76,$860.23
+V3900000028,2024-02-08T13:05:00,Payment,Complete,repair,Ethan Tanaka,Northpoint Appliance Repair,+ $473.07,- $9.09,$463.98
+V3900000029,2024-02-08T17:40:00,Payment,Complete,service call,Matthew Wilson,Northpoint Appliance Repair,+ $438.06,- $8.42,$429.64
+V3900000030,2024-02-09T11:25:00,Payment,Complete,🔧 dryer fix,Joseph Campbell,Northpoint Appliance Repair,+ $479.44,- $9.21,$470.23
+V3900000031,2024-02-16T13:02:00,Payment,Complete,repair,Yuki Gonzalez,Northpoint Appliance Repair,+ $569.67,- $10.92,$558.75
+V3900000032,2024-02-10T19:27:00,Payment,Complete,service call,Kevin Cruz,Northpoint Appliance Repair,+ $380.37,- $7.33,$373.04
+V3900000033,2024-02-12T18:19:00,Payment,Complete,repair,Fatima Rivera,Northpoint Appliance Repair,+ $212.04,- $4.13,$207.91
+V3900000034,2024-02-13T14:56:00,Payment,Complete,service call,Yuki Nelson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000035,2024-02-15T13:29:00,Payment,Complete,HCP-10534,Mateo Adams,Northpoint Appliance Repair,+ $531.67,- $10.20,$521.47
+V3900000036,2024-02-19T08:06:00,Payment,Complete,HCP-10569,Maria Garcia,Northpoint Appliance Repair,+ $535.50,- $10.27,$525.23
+V3900000037,2024-02-20T14:51:00,Payment,Complete,HCP-10573,Daniel Hernandez,Northpoint Appliance Repair,+ $478.13,- $9.18,$468.95
+V3900000038,2024-02-21T13:18:00,Payment,Complete,HCP-10591,Amanda Roberts,Northpoint Appliance Repair,+ $441.27,- $8.48,$432.79
+V3900000039,2024-02-21T18:39:00,Payment,Complete,HCP-10603,Betty Lee,Northpoint Appliance Repair,+ $253.61,- $4.92,$248.69
+V3900000040,2024-02-22T08:28:00,Payment,Complete,repair,Grace Martinez,Northpoint Appliance Repair,+ $517.44,- $9.93,$507.51
+V3900000041,2024-02-23T17:31:00,Payment,Complete,service call,Kenneth Allen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000042,2024-02-24T16:40:00,Payment,Complete,🔧 dryer fix,Jessica Williams,Northpoint Appliance Repair,+ $435.21,- $8.37,$426.84
+V3900000043,2024-02-26T16:56:00,Payment,Complete,🔧 dryer fix,Betty Flores,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000044,2024-02-26T19:16:00,Payment,Complete,service call,Fatima Green,Northpoint Appliance Repair,+ $403.22,- $7.76,$395.46
+V3900000045,2024-02-28T19:09:00,Payment,Complete,HCP-10684,Ashley Cruz,Northpoint Appliance Repair,+ $305.83,- $5.91,$299.92
+V3900000046,2024-03-01T12:33:00,Payment,Complete,HCP-10697,Andrew Rivera,Northpoint Appliance Repair,+ $432.98,- $8.33,$424.65
+V3900000047,2024-03-01T10:28:00,Payment,Complete,🔧 dryer fix,William Hall,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000048,2024-03-02T11:12:00,Payment,Complete,repair,Robert Smith,Northpoint Appliance Repair,+ $483.58,- $9.29,$474.29
+V3900000049,2024-03-04T14:49:00,Payment,Complete,inv 10732,Mark Taylor,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000050,2024-03-14T09:52:00,Payment,Complete,HCP-10752,Sarah Rivera,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000051,2024-03-06T19:32:00,Payment,Complete,HCP-10771,Michelle Hernandez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000052,2024-03-07T10:20:00,Payment,Complete,service call,Yuki Hill,Northpoint Appliance Repair,+ $884.43,- $16.90,$867.53
+V3900000053,2024-03-12T13:33:00,Payment,Complete,HCP-10791,Sofia Walker,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000054,2024-03-11T10:54:00,Payment,Complete,inv 10827,Sandra Davis,Northpoint Appliance Repair,+ $483.87,- $9.29,$474.58
+V3900000055,2024-03-12T13:38:00,Payment,Complete,inv 10842,Maria Lee,Northpoint Appliance Repair,+ $988.23,- $18.88,$969.35
+V3900000056,2024-03-12T08:40:00,Payment,Complete,HCP-10852,Donna Moore,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000057,2024-03-13T11:57:00,Payment,Complete,repair,Joseph Anderson,Northpoint Appliance Repair,+ $521.53,- $10.01,$511.52
+V3900000058,2024-03-20T18:38:00,Payment,Complete,HCP-10866,Michael Tanaka,Northpoint Appliance Repair,+ $456.21,- $8.77,$447.44
+V3900000059,2024-03-15T14:57:00,Payment,Complete,service call,Mark Campbell,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000060,2024-03-16T16:00:00,Payment,Complete,🔧 dryer fix,Paul Adams,Northpoint Appliance Repair,+ $347.71,- $6.71,$341.00
+V3900000061,2024-03-19T19:37:00,Payment,Complete,repair,Andrew Lee,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000062,2024-03-20T08:54:00,Payment,Complete,HCP-10951,Ava Chen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000063,2024-03-20T14:53:00,Payment,Complete,🔧 dryer fix,Ashley Harris,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000064,2024-03-22T08:04:00,Payment,Complete,service call,Carlos Young,Northpoint Appliance Repair,+ $572.73,- $10.98,$561.75
+V3900000065,2024-04-02T19:09:00,Payment,Complete,repair,Patricia Reyes,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000066,2024-03-26T11:13:00,Payment,Complete,service call,Emily Lopez,Northpoint Appliance Repair,+ $527.30,- $10.12,$517.18
+V3900000067,2024-03-26T16:16:00,Payment,Complete,HCP-11023,Mark Johnson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000068,2024-03-28T17:41:00,Payment,Complete,🔧 dryer fix,Donna Adams,Northpoint Appliance Repair,+ $438.12,- $8.42,$429.70
+V3900000069,2024-03-29T13:03:00,Payment,Complete,repair,Nancy Torres,Northpoint Appliance Repair,+ $387.20,- $7.46,$379.74
+V3900000070,2024-03-30T19:16:00,Payment,Complete,🔧 dryer fix,Steven Ramirez,Northpoint Appliance Repair,+ $305.18,- $5.90,$299.28
+V3900000071,2024-04-01T11:45:00,Payment,Complete,HCP-11074,Hiro Wilson,Northpoint Appliance Repair,+ $361.22,- $6.96,$354.26
+V3900000072,2024-04-03T17:59:00,Payment,Complete,service call,Hiro Davis,Northpoint Appliance Repair,+ $256.73,- $4.98,$251.75
+V3900000073,2024-04-03T08:09:00,Payment,Complete,service call,Andrew Nelson,Northpoint Appliance Repair,+ $404.02,- $7.78,$396.24
+V3900000074,2024-04-03T14:52:00,Payment,Complete,🔧 dryer fix,Fatima Ramirez,Northpoint Appliance Repair,+ $372.21,- $7.17,$365.04
+V3900000075,2024-04-04T13:46:00,Payment,Complete,service call,Thomas Chen,Northpoint Appliance Repair,+ $483.30,- $9.28,$474.02
+V3900000076,2024-04-04T18:26:00,Payment,Complete,service call,Susan Lee,Northpoint Appliance Repair,+ $427.75,- $8.23,$419.52
+V3900000077,2024-04-05T14:10:00,Payment,Complete,HCP-11154,Grace Perez,Northpoint Appliance Repair,+ $644.80,- $12.35,$632.45
+V3900000078,2024-04-08T19:17:00,Payment,Complete,🔧 dryer fix,Karen Baker,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000079,2024-04-08T12:12:00,Payment,Complete,inv 11180,Kenneth Rodriguez,Northpoint Appliance Repair,+ $332.04,- $6.41,$325.63
+V3900000080,2024-04-09T14:48:00,Payment,Complete,HCP-11187,Jennifer Mitchell,Northpoint Appliance Repair,+ $487.39,- $9.36,$478.03
+V3900000081,2024-04-09T09:00:00,Payment,Complete,repair,Omar Nelson,Northpoint Appliance Repair,+ $463.84,- $8.91,$454.93
+V3900000082,2024-04-14T14:34:00,Payment,Complete,service call,Sarah Taylor,Northpoint Appliance Repair,+ $417.69,- $8.04,$409.65
+V3900000083,2024-04-10T11:44:00,Payment,Complete,service call,Paul Tanaka,Northpoint Appliance Repair,+ $300.65,- $5.81,$294.84
+V3900000084,2024-04-18T08:56:00,Payment,Complete,HCP-11255,Amara Haddad,Northpoint Appliance Repair,+ $404.84,- $7.79,$397.05
+V3900000085,2024-04-16T15:25:00,Payment,Complete,repair,Donna Anderson,Northpoint Appliance Repair,+ $438.62,- $8.43,$430.19
+V3900000086,2024-04-12T19:34:00,Payment,Complete,inv 11265,Andrew Young,Northpoint Appliance Repair,+ $230.61,- $4.48,$226.13
+V3900000087,2024-04-12T16:57:00,Payment,Complete,inv 11274,Joseph Scott,Northpoint Appliance Repair,+ $311.00,- $6.01,$304.99
+V3900000088,2024-04-15T13:04:00,Payment,Complete,service call,David Clark,Northpoint Appliance Repair,+ $405.15,- $7.80,$397.35
+V3900000089,2024-04-15T10:41:00,Payment,Complete,HCP-11297,Amanda Nelson,Northpoint Appliance Repair,+ $358.54,- $6.91,$351.63
+V3900000090,2024-05-13T09:17:00,Payment,Complete,🔧 dryer fix,Ethan Gonzalez,Northpoint Appliance Repair,+ $127.45,- $2.52,$124.93
+V3900000091,2024-04-17T19:27:00,Payment,Complete,service call,Ashley White,Northpoint Appliance Repair,+ $359.03,- $6.92,$352.11
+V3900000092,2024-04-20T09:10:00,Payment,Complete,service call,Amara Smith,Northpoint Appliance Repair,+ $685.10,- $13.12,$671.98
+V3900000093,2024-04-23T19:28:00,Payment,Complete,HCP-11389,Wei Thomas,Northpoint Appliance Repair,+ $443.83,- $8.53,$435.30
+V3900000094,2024-04-23T15:47:00,Payment,Complete,repair,Sarah Nguyen,Northpoint Appliance Repair,+ $490.76,- $9.42,$481.34
+V3900000095,2024-04-25T08:30:00,Payment,Complete,HCP-11413,Charles White,Northpoint Appliance Repair,+ $415.82,- $8.00,$407.82
+V3900000096,2024-04-26T13:26:00,Payment,Complete,🔧 dryer fix,Elizabeth Baker,Northpoint Appliance Repair,+ $469.21,- $9.01,$460.20
+V3900000097,2024-04-26T11:29:00,Payment,Complete,🔧 dryer fix,Michael Hill,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000098,2024-04-26T09:32:00,Payment,Complete,repair,Olivia Ramirez,Northpoint Appliance Repair,+ $512.69,- $9.84,$502.85
+V3900000099,2024-04-26T15:46:00,Payment,Complete,repair,Donna Torres,Northpoint Appliance Repair,+ $524.48,- $10.07,$514.41
+V3900000100,2024-04-27T16:52:00,Payment,Complete,repair,Liam Carter,Northpoint Appliance Repair,+ $520.37,- $9.99,$510.38
+V3900000101,2024-04-30T17:25:00,Payment,Complete,service call,Lucia Sanchez,Northpoint Appliance Repair,+ $441.58,- $8.49,$433.09
+V3900000102,2024-05-03T08:25:00,Payment,Complete,inv 11533,Lisa Lee,Northpoint Appliance Repair,+ $486.98,- $9.35,$477.63
+V3900000103,2024-05-03T12:18:00,Payment,Complete,🔧 dryer fix,Carol Chen,Northpoint Appliance Repair,+ $772.14,- $14.77,$757.37
+V3900000104,2024-05-06T08:57:00,Payment,Complete,🔧 dryer fix,Michelle Gonzalez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000105,2024-05-06T11:35:00,Payment,Complete,inv 11567,Grace Martin,Northpoint Appliance Repair,+ $381.50,- $7.35,$374.15
+V3900000106,2024-05-06T12:51:00,Payment,Complete,🔧 dryer fix,Raj Sanchez,Northpoint Appliance Repair,+ $239.38,- $4.65,$234.73
+V3900000107,2024-05-18T08:53:00,Payment,Complete,HCP-11571,William Patel,Northpoint Appliance Repair,+ $26.70,- $0.61,$26.09
+V3900000108,2024-06-05T08:15:00,Payment,Complete,🔧 dryer fix,Maria Harris,Northpoint Appliance Repair,+ $187.40,- $3.66,$183.74
+V3900000109,2024-05-08T14:30:00,Payment,Complete,service call,Karen Miller,Northpoint Appliance Repair,+ $385.07,- $7.42,$377.65
+V3900000110,2024-05-09T12:13:00,Payment,Complete,service call,Maria Rivera,Northpoint Appliance Repair,+ $245.45,- $4.76,$240.69
+V3900000111,2024-05-11T16:21:00,Payment,Complete,service call,Ava Moore,Northpoint Appliance Repair,+ $568.68,- $10.90,$557.78
+V3900000112,2024-05-13T13:54:00,Payment,Complete,repair,Richard Smith,Northpoint Appliance Repair,+ $496.65,- $9.54,$487.11
+V3900000113,2024-05-13T08:53:00,Payment,Complete,🔧 dryer fix,Nancy Patel,Northpoint Appliance Repair,+ $470.55,- $9.04,$461.51
+V3900000114,2024-05-13T15:40:00,Payment,Complete,repair,Jessica Gonzalez,Northpoint Appliance Repair,+ $138.01,- $2.72,$135.29
+V3900000115,2024-05-13T16:41:00,Payment,Complete,🔧 dryer fix,Elizabeth Perez,Northpoint Appliance Repair,+ $483.28,- $9.28,$474.00
+V3900000116,2024-06-14T14:13:00,Payment,Complete,HCP-11670,Elizabeth Perez,Northpoint Appliance Repair,+ $322.19,- $6.22,$315.97
+V3900000117,2024-05-14T19:07:00,Payment,Complete,🔧 dryer fix,Yuki Johnson,Northpoint Appliance Repair,+ $676.65,- $12.96,$663.69
+V3900000118,2024-05-14T09:24:00,Payment,Complete,service call,Elizabeth Baker,Northpoint Appliance Repair,+ $318.00,- $6.14,$311.86
+V3900000119,2024-05-15T14:30:00,Payment,Complete,repair,Elizabeth Hill,Northpoint Appliance Repair,+ $484.44,- $9.30,$475.14
+V3900000120,2024-05-15T15:00:00,Payment,Complete,HCP-11710,Kimberly Gonzalez,Northpoint Appliance Repair,+ $222.72,- $4.33,$218.39
+V3900000121,2024-05-15T17:06:00,Payment,Complete,HCP-11715,Maria Cruz,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000122,2024-05-19T19:09:00,Payment,Complete,🔧 dryer fix,Emily Campbell,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000123,2024-05-16T18:26:00,Payment,Complete,service call,Olivia Lee,Northpoint Appliance Repair,+ $276.65,- $5.36,$271.29
+V3900000124,2024-05-24T19:59:00,Payment,Complete,repair,Olivia Lee,Northpoint Appliance Repair,+ $184.43,- $3.60,$180.83
+V3900000125,2024-05-17T11:50:00,Payment,Complete,inv 11744,Joseph Singh,Northpoint Appliance Repair,+ $474.24,- $9.11,$465.13
+V3900000126,2024-05-20T12:07:00,Payment,Complete,HCP-11781,Mark Campbell,Northpoint Appliance Repair,+ $339.03,- $6.54,$332.49
+V3900000127,2024-05-20T18:33:00,Payment,Complete,repair,Lisa Walker,Northpoint Appliance Repair,+ $417.89,- $8.04,$409.85
+V3900000128,2024-05-21T14:53:00,Payment,Complete,service call,Patricia Johnson,Northpoint Appliance Repair,+ $319.63,- $6.17,$313.46
+V3900000129,2024-05-21T14:53:00,Payment,Complete,HCP-11794,Maria Nguyen,Northpoint Appliance Repair,+ $265.19,- $5.14,$260.05
+V3900000130,2024-05-21T12:47:00,Payment,Complete,HCP-11798,Ava Rodriguez,Northpoint Appliance Repair,+ $273.41,- $5.29,$268.12
+V3900000131,2024-05-21T17:47:00,Payment,Complete,HCP-11802,Raj Walker,Northpoint Appliance Repair,+ $307.57,- $5.94,$301.63
+V3900000132,2024-05-23T16:33:00,Payment,Complete,repair,Paul Okafor,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000133,2024-05-24T08:42:00,Payment,Complete,inv 11838,Maria Allen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000134,2024-05-27T19:34:00,Payment,Complete,HCP-11865,Joshua Carter,Northpoint Appliance Repair,+ $433.03,- $8.33,$424.70
+V3900000135,2024-05-28T16:53:00,Payment,Complete,HCP-11889,Patricia Torres,Northpoint Appliance Repair,+ $479.95,- $9.22,$470.73
+V3900000136,2024-05-30T19:02:00,Payment,Complete,inv 11922,Kimberly Rivera,Northpoint Appliance Repair,+ $428.95,- $8.25,$420.70
+V3900000137,2024-05-30T09:51:00,Payment,Complete,inv 11926,Ava Williams,Northpoint Appliance Repair,+ $333.14,- $6.43,$326.71
+V3900000138,2024-05-30T11:43:00,Payment,Complete,repair,Nancy Garcia,Northpoint Appliance Repair,+ $306.19,- $5.92,$300.27
+V3900000139,2024-05-31T13:59:00,Payment,Complete,inv 11943,Kenneth Young,Northpoint Appliance Repair,+ $62.30,- $1.28,$61.02
+V3900000140,2024-05-31T10:24:00,Payment,Complete,service call,Andrew Allen,Northpoint Appliance Repair,+ $297.77,- $5.76,$292.01
+V3900000141,2024-05-31T13:45:00,Payment,Complete,service call,Maria Young,Northpoint Appliance Repair,+ $62.30,- $1.28,$61.02
+V3900000142,2024-06-03T16:36:00,Payment,Complete,repair,Thomas Green,Northpoint Appliance Repair,+ $577.58,- $11.07,$566.51
+V3900000143,2024-06-03T17:40:00,Payment,Complete,repair,Liam Scott,Northpoint Appliance Repair,+ $314.85,- $6.08,$308.77
+V3900000144,2024-06-04T12:15:00,Payment,Complete,🔧 dryer fix,Karen Torres,Northpoint Appliance Repair,+ $618.62,- $11.85,$606.77
+V3900000145,2024-06-05T19:06:00,Payment,Complete,🔧 dryer fix,Hiro Carter,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000146,2024-06-06T08:40:00,Payment,Complete,HCP-12054,Lisa Rodriguez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000147,2024-06-07T18:58:00,Payment,Complete,HCP-12065,Robert Haddad,Northpoint Appliance Repair,+ $693.31,- $13.27,$680.04
+V3900000148,2024-06-08T09:06:00,Payment,Complete,🔧 dryer fix,Carlos Green,Northpoint Appliance Repair,+ $394.37,- $7.59,$386.78
+V3900000149,2024-06-12T19:38:00,Payment,Complete,🔧 dryer fix,Noah White,Northpoint Appliance Repair,+ $391.47,- $7.54,$383.93
+V3900000150,2024-06-12T14:06:00,Payment,Complete,🔧 dryer fix,Mei Smith,Northpoint Appliance Repair,+ $643.81,- $12.33,$631.48
+V3900000151,2024-06-14T08:12:00,Payment,Complete,HCP-12133,Mark Wright,Northpoint Appliance Repair,+ $451.00,- $8.67,$442.33
+V3900000152,2024-06-30T16:49:00,Payment,Complete,service call,Kimberly King,Northpoint Appliance Repair,+ $74.50,- $1.52,$72.98
+V3900000153,2024-06-13T10:28:00,Payment,Complete,repair,Joshua Sanchez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000154,2024-06-17T14:42:00,Payment,Complete,service call,Thomas Garcia,Northpoint Appliance Repair,+ $417.61,- $8.03,$409.58
+V3900000155,2024-06-14T08:54:00,Payment,Complete,HCP-12172,Carol Allen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000156,2024-06-24T08:12:00,Payment,Complete,repair,Elizabeth Baker,Northpoint Appliance Repair,+ $320.39,- $6.19,$314.20
+V3900000157,2024-06-17T12:29:00,Payment,Complete,HCP-12205,Anita Garcia,Northpoint Appliance Repair,+ $380.92,- $7.34,$373.58
+V3900000158,2024-06-19T14:46:00,Payment,Complete,inv 12236,Joshua Murphy,Northpoint Appliance Repair,+ $326.14,- $6.30,$319.84
+V3900000159,2024-06-19T19:57:00,Payment,Complete,repair,Patricia Jackson,Northpoint Appliance Repair,+ $435.44,- $8.37,$427.07
+V3900000160,2024-06-21T11:58:00,Payment,Complete,HCP-12275,Kevin Carter,Northpoint Appliance Repair,+ $600.14,- $11.50,$588.64
+V3900000161,2024-06-21T17:40:00,Payment,Complete,repair,Grace King,Northpoint Appliance Repair,+ $356.33,- $6.87,$349.46
+V3900000162,2024-06-24T09:53:00,Payment,Complete,inv 12304,Michelle Gonzalez,Northpoint Appliance Repair,+ $369.35,- $7.12,$362.23
+V3900000163,2024-06-25T11:55:00,Payment,Complete,repair,James Okafor,Northpoint Appliance Repair,+ $573.78,- $11.00,$562.78
+V3900000164,2024-06-26T08:49:00,Payment,Complete,service call,Tunde Nguyen,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000165,2024-06-26T08:12:00,Payment,Complete,HCP-12343,Thomas Roberts,Northpoint Appliance Repair,+ $678.63,- $12.99,$665.64
+V3900000166,2024-06-26T19:18:00,Payment,Complete,repair,Fatima Haddad,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000167,2024-06-27T19:07:00,Payment,Complete,service call,Matthew Adams,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000168,2024-06-29T16:53:00,Payment,Complete,HCP-12394,Hiro Jackson,Northpoint Appliance Repair,+ $479.09,- $9.20,$469.89
+V3900000169,2024-07-01T19:09:00,Payment,Complete,repair,Anita Jones,Northpoint Appliance Repair,+ $325.88,- $6.29,$319.59
+V3900000170,2024-07-02T15:53:00,Payment,Complete,inv 12412,Raj Flores,Northpoint Appliance Repair,+ $706.34,- $13.52,$692.82
+V3900000171,2024-07-01T09:46:00,Payment,Complete,🔧 dryer fix,Grace Hernandez,Northpoint Appliance Repair,+ $264.32,- $5.12,$259.20
+V3900000172,2024-07-02T08:48:00,Payment,Complete,🔧 dryer fix,Carol Nelson,Northpoint Appliance Repair,+ $580.65,- $11.13,$569.52
+V3900000173,2024-07-02T09:43:00,Payment,Complete,repair,Lisa Adams,Northpoint Appliance Repair,+ $559.67,- $10.73,$548.94
+V3900000174,2024-07-02T17:15:00,Payment,Complete,repair,Joshua Hill,Northpoint Appliance Repair,+ $407.89,- $7.85,$400.04
+V3900000175,2024-07-02T19:59:00,Payment,Complete,inv 12441,Sandra Harris,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000176,2024-07-05T19:09:00,Payment,Complete,repair,Patricia Harris,Northpoint Appliance Repair,+ $537.07,- $10.30,$526.77
+V3900000177,2024-07-06T13:34:00,Payment,Complete,HCP-12503,Anthony Hill,Northpoint Appliance Repair,+ $422.38,- $8.13,$414.25
+V3900000178,2024-07-08T08:49:00,Payment,Complete,HCP-12509,Elizabeth Roberts,Northpoint Appliance Repair,+ $561.17,- $10.76,$550.41
+V3900000179,2024-07-08T16:26:00,Payment,Complete,HCP-12521,Kevin Young,Northpoint Appliance Repair,+ $433.94,- $8.34,$425.60
+V3900000180,2024-07-09T10:50:00,Payment,Complete,HCP-12533,Steven Rivera,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000181,2024-07-09T12:53:00,Payment,Complete,inv 12546,Jessica Davis,Northpoint Appliance Repair,+ $593.28,- $11.37,$581.91
+V3900000182,2024-07-09T13:29:00,Payment,Complete,inv 12547,Nancy Kowalski,Northpoint Appliance Repair,+ $261.11,- $5.06,$256.05
+V3900000183,2024-07-09T12:47:00,Payment,Complete,repair,Jessica Tanaka,Northpoint Appliance Repair,+ $477.00,- $9.16,$467.84
+V3900000184,2024-07-11T16:22:00,Payment,Complete,repair,Jennifer Nguyen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000185,2024-07-11T11:27:00,Payment,Complete,inv 12588,Anthony Gonzalez,Northpoint Appliance Repair,+ $525.89,- $10.09,$515.80
+V3900000186,2024-07-12T13:39:00,Payment,Complete,repair,Fatima Nelson,Northpoint Appliance Repair,+ $417.95,- $8.04,$409.91
+V3900000187,2024-07-13T13:31:00,Payment,Complete,inv 12619,Yuki Adams,Northpoint Appliance Repair,+ $397.90,- $7.66,$390.24
+V3900000188,2024-07-13T18:20:00,Payment,Complete,repair,Steven Jackson,Northpoint Appliance Repair,+ $344.25,- $6.64,$337.61
+V3900000189,2024-07-13T13:15:00,Payment,Complete,HCP-12634,Olivia Green,Northpoint Appliance Repair,+ $384.85,- $7.41,$377.44
+V3900000190,2024-07-15T14:46:00,Payment,Complete,repair,Wei Jones,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000191,2024-07-16T15:20:00,Payment,Complete,HCP-12686,Joseph Hill,Northpoint Appliance Repair,+ $232.09,- $4.51,$227.58
+V3900000192,2024-07-17T14:25:00,Payment,Complete,repair,Matthew Rivera,Northpoint Appliance Repair,+ $542.88,- $10.41,$532.47
+V3900000193,2024-07-18T11:25:00,Payment,Complete,inv 12743,James Torres,Northpoint Appliance Repair,+ $355.67,- $6.86,$348.81
+V3900000194,2024-07-19T17:25:00,Payment,Complete,inv 12744,Matthew Okafor,Northpoint Appliance Repair,+ $413.50,- $7.96,$405.54
+V3900000195,2024-07-22T19:27:00,Payment,Complete,repair,Joseph Campbell,Northpoint Appliance Repair,+ $322.64,- $6.23,$316.41
+V3900000196,2024-07-25T12:47:00,Payment,Complete,🔧 dryer fix,Emily Johnson,Northpoint Appliance Repair,+ $318.51,- $6.15,$312.36
+V3900000197,2024-07-26T11:10:00,Payment,Complete,🔧 dryer fix,Kenneth Anderson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000198,2024-07-29T14:49:00,Payment,Complete,repair,Daniel Thomas,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000199,2024-07-29T16:51:00,Payment,Complete,repair,Joshua Adams,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000200,2024-07-31T11:23:00,Payment,Complete,repair,Maria Roberts,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000201,2024-07-31T13:52:00,Payment,Complete,HCP-12962,Michael Scott,Northpoint Appliance Repair,+ $439.36,- $8.45,$430.91
+V3900000202,2024-07-31T12:02:00,Payment,Complete,service call,Noah Hall,Northpoint Appliance Repair,+ $505.63,- $9.71,$495.92
+V3900000203,2024-08-01T11:47:00,Payment,Complete,HCP-12986,Tunde Rivera,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000204,2024-08-01T08:11:00,Payment,Complete,🔧 dryer fix,Jennifer Campbell,Northpoint Appliance Repair,+ $334.79,- $6.46,$328.33
+V3900000205,2024-08-11T08:51:00,Payment,Complete,HCP-13003,Richard Patel,Northpoint Appliance Repair,+ $252.17,- $4.89,$247.28
+V3900000206,2024-08-03T09:34:00,Payment,Complete,HCP-13017,Patricia Chen,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000207,2024-08-03T13:43:00,Payment,Complete,HCP-13032,Elizabeth Ramirez,Northpoint Appliance Repair,+ $492.05,- $9.45,$482.60
+V3900000208,2024-08-07T16:43:00,Payment,Complete,HCP-13089,Tunde Rodriguez,Northpoint Appliance Repair,+ $486.97,- $9.35,$477.62
+V3900000209,2024-08-07T14:47:00,Payment,Complete,HCP-13092,Susan Taylor,Northpoint Appliance Repair,+ $321.58,- $6.21,$315.37
+V3900000210,2024-09-01T13:17:00,Payment,Complete,repair,Thomas Clark,Northpoint Appliance Repair,+ $44.50,- $0.95,$43.55
+V3900000211,2024-08-07T10:39:00,Payment,Complete,HCP-13103,Kevin Anderson,Northpoint Appliance Repair,+ $390.99,- $7.53,$383.46
+V3900000212,2024-08-09T15:15:00,Payment,Complete,HCP-13131,Lisa Miller,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000213,2024-08-09T08:47:00,Payment,Complete,service call,Ava Sanchez,Northpoint Appliance Repair,+ $578.36,- $11.09,$567.27
+V3900000214,2024-08-09T14:06:00,Payment,Complete,🔧 dryer fix,Sofia Torres,Northpoint Appliance Repair,+ $362.18,- $6.98,$355.20
+V3900000215,2024-08-13T10:05:00,Payment,Complete,repair,Anthony Torres,Northpoint Appliance Repair,+ $629.51,- $12.06,$617.45
+V3900000216,2024-08-13T15:25:00,Payment,Complete,HCP-13195,Jessica Anderson,Northpoint Appliance Repair,+ $617.95,- $11.84,$606.11
+V3900000217,2024-08-14T08:26:00,Payment,Complete,HCP-13223,Steven Nelson,Northpoint Appliance Repair,+ $737.69,- $14.12,$723.57
+V3900000218,2024-08-14T19:13:00,Payment,Complete,HCP-13233,Kimberly Miller,Northpoint Appliance Repair,+ $418.68,- $8.05,$410.63
+V3900000219,2024-08-15T08:45:00,Payment,Complete,HCP-13242,Paul Sanchez,Northpoint Appliance Repair,+ $104.30,- $2.08,$102.22
+V3900000220,2024-08-15T13:24:00,Payment,Complete,🔧 dryer fix,Anita Robinson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000221,2024-09-06T18:14:00,Payment,Complete,HCP-13252,Hiro Flores,Northpoint Appliance Repair,+ $116.13,- $2.31,$113.82
+V3900000222,2024-08-16T18:46:00,Payment,Complete,service call,Anita Haddad,Northpoint Appliance Repair,+ $329.41,- $6.36,$323.05
+V3900000223,2024-08-17T10:05:00,Payment,Complete,inv 13290,Grace Martin,Northpoint Appliance Repair,+ $322.95,- $6.24,$316.71
+V3900000224,2024-08-19T19:25:00,Payment,Complete,🔧 dryer fix,Thomas Garcia,Northpoint Appliance Repair,+ $915.48,- $17.49,$897.99
+V3900000225,2024-08-19T18:45:00,Payment,Complete,HCP-13317,Jennifer Martin,Northpoint Appliance Repair,"+ $1,075.24",- $20.53,"$1,054.71"
+V3900000226,2024-08-19T17:16:00,Payment,Complete,inv 13322,Brian Adams,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000227,2024-08-20T14:26:00,Payment,Complete,HCP-13339,Linda Jones,Northpoint Appliance Repair,+ $377.05,- $7.26,$369.79
+V3900000228,2024-08-24T19:54:00,Payment,Complete,HCP-13380,Kenneth Rivera,Northpoint Appliance Repair,+ $293.38,- $5.67,$287.71
+V3900000229,2024-08-29T17:41:00,Payment,Complete,service call,Kevin Jackson,Northpoint Appliance Repair,+ $129.69,- $2.56,$127.13
+V3900000230,2024-08-22T13:37:00,Payment,Complete,repair,William Johnson,Northpoint Appliance Repair,+ $489.17,- $9.39,$479.78
+V3900000231,2024-08-23T12:15:00,Payment,Complete,🔧 dryer fix,Mateo Wright,Northpoint Appliance Repair,+ $669.46,- $12.82,$656.64
+V3900000232,2024-08-27T17:31:00,Payment,Complete,service call,Richard Gonzalez,Northpoint Appliance Repair,+ $552.71,- $10.60,$542.11
+V3900000233,2024-08-27T13:41:00,Payment,Complete,inv 13473,Anthony Wilson,Northpoint Appliance Repair,+ $528.04,- $10.13,$517.91
+V3900000234,2024-09-17T19:32:00,Payment,Complete,HCP-13482,Anita Ramirez,Northpoint Appliance Repair,+ $91.70,- $1.84,$89.86
+V3900000235,2024-08-28T16:02:00,Payment,Complete,🔧 dryer fix,Ava Moore,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000236,2024-08-29T15:36:00,Payment,Complete,HCP-13504,Elizabeth Nelson,Northpoint Appliance Repair,+ $530.21,- $10.17,$520.04
+V3900000237,2024-08-30T12:21:00,Payment,Complete,repair,Daniel Nguyen,Northpoint Appliance Repair,+ $482.38,- $9.27,$473.11
+V3900000238,2024-08-31T12:22:00,Payment,Complete,🔧 dryer fix,Kevin Clark,Northpoint Appliance Repair,+ $293.48,- $5.68,$287.80
+V3900000239,2024-09-02T15:40:00,Payment,Complete,HCP-13553,Anita Hernandez,Northpoint Appliance Repair,+ $234.52,- $4.56,$229.96
+V3900000240,2024-09-03T16:09:00,Payment,Complete,inv 13573,Emily Green,Northpoint Appliance Repair,+ $343.52,- $6.63,$336.89
+V3900000241,2024-09-12T19:34:00,Payment,Complete,HCP-13576,Ashley White,Northpoint Appliance Repair,+ $381.57,- $7.35,$374.22
+V3900000242,2024-09-19T15:02:00,Payment,Complete,service call,Jessica Green,Northpoint Appliance Repair,+ $203.97,- $3.98,$199.99
+V3900000243,2024-09-06T08:49:00,Payment,Complete,repair,Liam Jackson,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000244,2024-09-07T19:09:00,Payment,Complete,repair,Richard Sanchez,Northpoint Appliance Repair,+ $314.00,- $6.07,$307.93
+V3900000245,2024-09-07T17:11:00,Payment,Complete,repair,Donna Brown,Northpoint Appliance Repair,+ $371.29,- $7.15,$364.14
+V3900000246,2024-09-15T11:23:00,Payment,Complete,service call,Linda Garcia,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000247,2024-09-21T14:27:00,Payment,Complete,repair,Karen Patel,Northpoint Appliance Repair,+ $933.80,- $17.84,$915.96
+V3900000248,2024-09-12T13:23:00,Payment,Complete,HCP-13731,Kenneth Murphy,Northpoint Appliance Repair,+ $524.89,- $10.07,$514.82
+V3900000249,2024-09-12T16:35:00,Payment,Complete,HCP-13735,Andrew Moore,Northpoint Appliance Repair,+ $593.80,- $11.38,$582.42
+V3900000250,2024-10-08T15:22:00,Payment,Complete,HCP-13779,Andrew Lee,Northpoint Appliance Repair,+ $121.68,- $2.41,$119.27
+V3900000251,2024-09-18T12:29:00,Payment,Complete,inv 13822,James Allen,Northpoint Appliance Repair,+ $395.33,- $7.61,$387.72
+V3900000252,2024-09-18T11:39:00,Payment,Complete,service call,Susan Mitchell,Northpoint Appliance Repair,+ $431.16,- $8.29,$422.87
+V3900000253,2024-09-18T17:21:00,Payment,Complete,repair,Anthony Johnson,Northpoint Appliance Repair,+ $530.89,- $10.19,$520.70
+V3900000254,2024-09-19T14:32:00,Payment,Complete,🔧 dryer fix,James Wright,Northpoint Appliance Repair,+ $400.43,- $7.71,$392.72
+V3900000255,2024-09-19T12:24:00,Payment,Complete,service call,Joseph Rodriguez,Northpoint Appliance Repair,+ $345.69,- $6.67,$339.02
+V3900000256,2024-09-23T18:26:00,Payment,Complete,inv 13883,Robert Nelson,Northpoint Appliance Repair,+ $53.40,- $1.11,$52.29
+V3900000257,2024-09-24T16:53:00,Payment,Complete,inv 13913,Noah Carter,Northpoint Appliance Repair,+ $345.54,- $6.67,$338.87
+V3900000258,2024-09-25T16:53:00,Payment,Complete,service call,Matthew Williams,Northpoint Appliance Repair,+ $293.26,- $5.67,$287.59
+V3900000259,2024-09-28T17:55:00,Payment,Complete,repair,Joshua Flores,Northpoint Appliance Repair,+ $618.43,- $11.85,$606.58
+V3900000260,2024-09-28T11:57:00,Payment,Complete,repair,Mateo Torres,Northpoint Appliance Repair,+ $419.18,- $8.06,$411.12
+V3900000261,2024-09-28T17:53:00,Payment,Complete,service call,Matthew Williams,Northpoint Appliance Repair,+ $691.45,- $13.24,$678.21
+V3900000262,2024-10-01T10:50:00,Payment,Complete,inv 14021,Maria Clark,Northpoint Appliance Repair,+ $344.66,- $6.65,$338.01
+V3900000263,2024-10-01T12:58:00,Payment,Complete,service call,Lucia King,Northpoint Appliance Repair,+ $518.48,- $9.95,$508.53
+V3900000264,2024-10-02T10:18:00,Payment,Complete,🔧 dryer fix,Robert Anderson,Northpoint Appliance Repair,+ $577.78,- $11.08,$566.70
+V3900000265,2024-10-02T14:44:00,Payment,Complete,HCP-14058,Noah Thompson,Northpoint Appliance Repair,+ $596.88,- $11.44,$585.44
+V3900000266,2024-10-02T13:30:00,Payment,Complete,service call,David Allen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000267,2024-10-03T17:29:00,Payment,Complete,🔧 dryer fix,Karen Lewis,Northpoint Appliance Repair,+ $481.60,- $9.25,$472.35
+V3900000268,2024-10-13T09:47:00,Payment,Complete,inv 14092,Sarah Harris,Northpoint Appliance Repair,+ $344.42,- $6.64,$337.78
+V3900000269,2024-10-08T09:27:00,Payment,Complete,HCP-14150,Nancy Davis,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000270,2024-10-10T12:51:00,Payment,Complete,inv 14195,Robert Lopez,Northpoint Appliance Repair,+ $475.79,- $9.14,$466.65
+V3900000271,2024-10-10T08:31:00,Payment,Complete,repair,Linda Brown,Northpoint Appliance Repair,+ $348.81,- $6.73,$342.08
+V3900000272,2024-10-11T10:46:00,Payment,Complete,service call,Carlos Baker,Northpoint Appliance Repair,+ $253.80,- $4.92,$248.88
+V3900000273,2024-10-11T11:44:00,Payment,Complete,repair,Kenneth Hill,Northpoint Appliance Repair,+ $285.60,- $5.53,$280.07
+V3900000274,2024-10-11T16:52:00,Payment,Complete,inv 14225,Kevin Martin,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000275,2024-10-12T12:41:00,Payment,Complete,repair,Mei Carter,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000276,2024-10-12T12:50:00,Payment,Complete,HCP-14245,Yuki Lee,Northpoint Appliance Repair,+ $223.37,- $4.34,$219.03
+V3900000277,2024-10-14T11:25:00,Payment,Complete,repair,Raj Garcia,Northpoint Appliance Repair,+ $357.72,- $6.90,$350.82
+V3900000278,2024-10-15T16:03:00,Payment,Complete,service call,William Cruz,Northpoint Appliance Repair,+ $413.45,- $7.96,$405.49
+V3900000279,2024-10-15T17:43:00,Payment,Complete,inv 14297,Patricia Davis,Northpoint Appliance Repair,+ $368.73,- $7.11,$361.62
+V3900000280,2024-10-16T16:07:00,Payment,Complete,service call,Amanda Baker,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000281,2024-10-16T12:08:00,Payment,Complete,repair,Patricia Martinez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000282,2024-10-16T08:08:00,Payment,Complete,inv 14330,Linda Cruz,Northpoint Appliance Repair,+ $74.50,- $1.52,$72.98
+V3900000283,2024-10-27T16:09:00,Payment,Complete,service call,Linda Cruz,Northpoint Appliance Repair,+ $74.50,- $1.52,$72.98
+V3900000284,2024-10-17T18:58:00,Payment,Complete,HCP-14353,Nancy Sanchez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000285,2024-10-17T12:45:00,Payment,Complete,service call,Liam Reyes,Northpoint Appliance Repair,+ $316.12,- $6.11,$310.01
+V3900000286,2024-10-18T11:38:00,Payment,Complete,repair,Karen Mitchell,Northpoint Appliance Repair,+ $668.42,- $12.80,$655.62
+V3900000287,2024-10-18T15:54:00,Payment,Complete,HCP-14377,Carlos Perez,Northpoint Appliance Repair,+ $435.90,- $8.38,$427.52
+V3900000288,2024-10-18T10:35:00,Payment,Complete,repair,Jessica Green,Northpoint Appliance Repair,+ $527.07,- $10.11,$516.96
+V3900000289,2024-10-18T19:22:00,Payment,Complete,HCP-14384,Kenneth Miller,Northpoint Appliance Repair,+ $362.81,- $6.99,$355.82
+V3900000290,2024-10-19T19:04:00,Payment,Complete,service call,Donna Brown,Northpoint Appliance Repair,+ $485.42,- $9.32,$476.10
+V3900000291,2024-10-27T16:30:00,Payment,Complete,HCP-14395,Jessica Wright,Northpoint Appliance Repair,+ $439.55,- $8.45,$431.10
+V3900000292,2024-10-19T12:30:00,Payment,Complete,repair,Donna Rivera,Northpoint Appliance Repair,+ $597.01,- $11.44,$585.57
+V3900000293,2024-10-21T08:16:00,Payment,Complete,🔧 dryer fix,Brian Carter,Northpoint Appliance Repair,+ $331.91,- $6.41,$325.50
+V3900000294,2024-10-21T13:37:00,Payment,Complete,service call,Carol Thomas,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000295,2024-10-24T13:20:00,Payment,Complete,HCP-14428,Noah Ramirez,Northpoint Appliance Repair,+ $267.91,- $5.19,$262.72
+V3900000296,2024-10-23T10:57:00,Payment,Complete,inv 14472,Anthony White,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000297,2024-10-24T14:27:00,Payment,Complete,HCP-14491,Karen Reyes,Northpoint Appliance Repair,+ $473.40,- $9.09,$464.31
+V3900000298,2024-10-24T18:26:00,Payment,Complete,repair,Elizabeth Sanchez,Northpoint Appliance Repair,+ $519.80,- $9.98,$509.82
+V3900000299,2024-10-29T09:54:00,Payment,Complete,HCP-14517,Kimberly Rivera,Northpoint Appliance Repair,+ $340.44,- $6.57,$333.87
+V3900000300,2024-10-30T13:03:00,Payment,Complete,HCP-14592,Ava Lee,Northpoint Appliance Repair,+ $609.44,- $11.68,$597.76
+V3900000301,2024-10-29T15:07:00,Payment,Complete,repair,Sandra Hill,Northpoint Appliance Repair,+ $460.63,- $8.85,$451.78
+V3900000302,2024-10-30T14:47:00,Payment,Complete,service call,Karen Allen,Northpoint Appliance Repair,+ $250.66,- $4.86,$245.80
+V3900000303,2024-11-04T16:10:00,Payment,Complete,repair,Emily Allen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000304,2024-11-04T19:21:00,Payment,Complete,🔧 dryer fix,Noah Carter,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000305,2024-11-05T10:22:00,Payment,Complete,repair,Kevin Scott,Northpoint Appliance Repair,+ $332.58,- $6.42,$326.16
+V3900000306,2024-11-06T17:11:00,Payment,Complete,HCP-14710,Noah Allen,Northpoint Appliance Repair,+ $247.68,- $4.81,$242.87
+V3900000307,2024-11-06T08:43:00,Payment,Complete,repair,Joseph Baker,Northpoint Appliance Repair,+ $306.40,- $5.92,$300.48
+V3900000308,2024-11-08T11:01:00,Payment,Complete,HCP-14762,Sandra Haddad,Northpoint Appliance Repair,+ $139.36,- $2.75,$136.61
+V3900000309,2024-11-27T17:06:00,Payment,Complete,🔧 dryer fix,Sandra Haddad,Northpoint Appliance Repair,+ $92.91,- $1.87,$91.04
+V3900000310,2024-11-08T12:10:00,Payment,Complete,service call,David Ramirez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000311,2024-11-08T09:42:00,Payment,Complete,HCP-14769,Kenneth Johnson,Northpoint Appliance Repair,+ $550.91,- $10.57,$540.34
+V3900000312,2024-11-09T14:34:00,Payment,Complete,HCP-14784,Linda Lopez,Northpoint Appliance Repair,+ $186.90,- $3.65,$183.25
+V3900000313,2024-11-11T14:57:00,Payment,Complete,repair,Tunde Smith,Northpoint Appliance Repair,+ $546.80,- $10.49,$536.31
+V3900000314,2024-11-11T09:10:00,Payment,Complete,HCP-14808,Susan Hall,Northpoint Appliance Repair,+ $696.53,- $13.33,$683.20
+V3900000315,2024-11-17T11:37:00,Payment,Complete,HCP-14812,Tunde Nguyen,Northpoint Appliance Repair,+ $670.47,- $12.84,$657.63
+V3900000316,2024-11-11T13:53:00,Payment,Complete,service call,Susan Garcia,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000317,2024-11-11T11:36:00,Payment,Complete,🔧 dryer fix,Michelle Jackson,Northpoint Appliance Repair,+ $502.85,- $9.65,$493.20
+V3900000318,2024-11-12T10:44:00,Payment,Complete,HCP-14829,Brian Ramirez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000319,2024-11-12T13:35:00,Payment,Complete,service call,Kenneth Thomas,Northpoint Appliance Repair,+ $451.83,- $8.68,$443.15
+V3900000320,2024-11-12T12:29:00,Payment,Complete,🔧 dryer fix,Maria Murphy,Northpoint Appliance Repair,+ $702.58,- $13.45,$689.13
+V3900000321,2024-11-13T18:23:00,Payment,Complete,inv 14859,Yuki Torres,Northpoint Appliance Repair,+ $189.56,- $3.70,$185.86
+V3900000322,2024-11-13T19:11:00,Payment,Complete,HCP-14868,Mateo Reyes,Northpoint Appliance Repair,+ $316.64,- $6.12,$310.52
+V3900000323,2024-11-14T17:58:00,Payment,Complete,🔧 dryer fix,Sofia Moore,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000324,2024-11-15T09:24:00,Payment,Complete,🔧 dryer fix,Carol Walker,Northpoint Appliance Repair,+ $289.44,- $5.60,$283.84
+V3900000325,2024-11-18T16:17:00,Payment,Complete,HCP-14937,Joseph Torres,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000326,2024-11-20T15:41:00,Payment,Complete,repair,Matthew Harris,Northpoint Appliance Repair,+ $456.44,- $8.77,$447.67
+V3900000327,2024-11-21T12:11:00,Payment,Complete,🔧 dryer fix,Susan Martinez,Northpoint Appliance Repair,+ $329.39,- $6.36,$323.03
+V3900000328,2024-11-29T08:42:00,Payment,Complete,inv 15017,Tunde Patel,Northpoint Appliance Repair,+ $35.60,- $0.78,$34.82
+V3900000329,2024-11-23T10:42:00,Payment,Complete,service call,Liam Rivera,Northpoint Appliance Repair,+ $245.83,- $4.77,$241.06
+V3900000330,2024-11-25T11:32:00,Payment,Complete,HCP-15077,Jessica Rodriguez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000331,2024-12-06T12:36:00,Payment,Complete,HCP-15088,Patricia Miller,Northpoint Appliance Repair,+ $162.91,- $3.20,$159.71
+V3900000332,2024-11-25T09:01:00,Payment,Complete,repair,Raj Perez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000333,2024-11-25T09:46:00,Payment,Complete,repair,Jessica Kowalski,Northpoint Appliance Repair,+ $394.78,- $7.60,$387.18
+V3900000334,2024-11-29T14:21:00,Payment,Complete,🔧 dryer fix,Jennifer Singh,Northpoint Appliance Repair,+ $755.07,- $14.45,$740.62
+V3900000335,2024-11-29T15:25:00,Payment,Complete,HCP-15170,Paul Patel,Northpoint Appliance Repair,+ $401.99,- $7.74,$394.25
+V3900000336,2024-11-29T19:25:00,Payment,Complete,inv 15178,Joshua Gonzalez,Northpoint Appliance Repair,+ $370.22,- $7.13,$363.09
+V3900000337,2024-11-30T09:03:00,Payment,Complete,🔧 dryer fix,Sarah Allen,Northpoint Appliance Repair,+ $229.12,- $4.45,$224.67
+V3900000338,2024-12-03T19:30:00,Payment,Complete,🔧 dryer fix,Omar White,Northpoint Appliance Repair,+ $544.52,- $10.45,$534.07
+V3900000339,2024-12-05T09:54:00,Payment,Complete,service call,Michelle Wilson,Northpoint Appliance Repair,+ $359.30,- $6.93,$352.37
+V3900000340,2024-12-11T14:04:00,Payment,Complete,service call,Daniel Thomas,Northpoint Appliance Repair,+ $451.84,- $8.68,$443.16
+V3900000341,2025-01-06T16:59:00,Payment,Complete,inv 15307,Kimberly Rivera,Northpoint Appliance Repair,+ $78.36,- $1.59,$76.77
+V3900000342,2024-12-06T18:03:00,Payment,Complete,service call,Thomas Anderson,Northpoint Appliance Repair,+ $299.53,- $5.79,$293.74
+V3900000343,2024-12-10T19:27:00,Payment,Complete,repair,Charles Sanchez,Northpoint Appliance Repair,+ $549.23,- $10.54,$538.69
+V3900000344,2024-12-10T08:35:00,Payment,Complete,HCP-15355,Ashley Robinson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000345,2024-12-10T18:20:00,Payment,Complete,repair,Mateo Robinson,Northpoint Appliance Repair,+ $417.62,- $8.03,$409.59
+V3900000346,2024-12-11T12:44:00,Payment,Complete,repair,Carlos Tanaka,Northpoint Appliance Repair,+ $597.10,- $11.44,$585.66
+V3900000347,2024-12-12T11:02:00,Payment,Complete,repair,Matthew Cruz,Northpoint Appliance Repair,+ $453.36,- $8.71,$444.65
+V3900000348,2024-12-12T10:56:00,Payment,Complete,repair,Richard Green,Northpoint Appliance Repair,+ $318.74,- $6.16,$312.58
+V3900000349,2024-12-12T19:15:00,Payment,Complete,🔧 dryer fix,Jennifer Lopez,Northpoint Appliance Repair,+ $248.14,- $4.81,$243.33
+V3900000350,2024-12-16T11:09:00,Payment,Complete,repair,Grace Nelson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000351,2024-12-17T19:05:00,Payment,Complete,service call,Lucia Lee,Northpoint Appliance Repair,+ $509.41,- $9.78,$499.63
+V3900000352,2024-12-17T15:59:00,Payment,Complete,service call,Elizabeth Okafor,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000353,2024-12-17T17:46:00,Payment,Complete,repair,Andrew Jackson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000354,2024-12-18T11:02:00,Payment,Complete,repair,Ethan Young,Northpoint Appliance Repair,+ $316.98,- $6.12,$310.86
+V3900000355,2024-12-19T12:23:00,Payment,Complete,HCP-15544,Linda Clark,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000356,2024-12-19T10:29:00,Payment,Complete,HCP-15546,Charles Singh,Northpoint Appliance Repair,+ $689.35,- $13.20,$676.15
+V3900000357,2024-12-28T08:09:00,Payment,Complete,HCP-15570,Hiro Rivera,Northpoint Appliance Repair,+ $345.31,- $6.66,$338.65
+V3900000358,2024-12-23T09:06:00,Payment,Complete,repair,Anthony Cruz,Northpoint Appliance Repair,+ $356.50,- $6.87,$349.63
+V3900000359,2024-12-23T08:36:00,Payment,Complete,HCP-15605,Mark Okafor,Northpoint Appliance Repair,+ $320.69,- $6.19,$314.50
+V3900000360,2024-12-23T15:08:00,Payment,Complete,HCP-15609,Ava Roberts,Northpoint Appliance Repair,+ $418.13,- $8.04,$410.09
+V3900000361,2024-12-23T13:55:00,Payment,Complete,repair,Mark Hill,Northpoint Appliance Repair,+ $311.13,- $6.01,$305.12
+V3900000362,2024-12-24T12:00:00,Payment,Complete,service call,Joseph Brown,Northpoint Appliance Repair,+ $764.13,- $14.62,$749.51
+V3900000363,2025-01-04T12:36:00,Payment,Complete,HCP-15670,Charles Allen,Northpoint Appliance Repair,+ $346.71,- $6.69,$340.02
+V3900000364,2024-12-27T11:25:00,Payment,Complete,HCP-15683,Kenneth Sanchez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000365,2024-12-28T09:22:00,Payment,Complete,repair,Charles Reyes,Northpoint Appliance Repair,+ $542.68,- $10.41,$532.27
+V3900000366,2024-12-30T09:11:00,Payment,Complete,HCP-15736,Charles Carter,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000367,2025-01-02T15:04:00,Payment,Complete,repair,Linda Carter,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000368,2025-01-02T18:38:00,Payment,Complete,🔧 dryer fix,Patricia Torres,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000369,2025-01-11T16:14:00,Payment,Complete,inv 15790,Elizabeth Jackson,Northpoint Appliance Repair,+ $713.73,- $13.66,$700.07
+V3900000370,2025-01-04T09:42:00,Payment,Complete,inv 15801,Charles Sanchez,Northpoint Appliance Repair,+ $344.48,- $6.65,$337.83
+V3900000371,2025-01-04T15:24:00,Payment,Complete,repair,Amara Young,Northpoint Appliance Repair,+ $507.88,- $9.75,$498.13
+V3900000372,2025-01-04T11:19:00,Payment,Complete,HCP-15819,Michael Clark,Northpoint Appliance Repair,+ $259.01,- $5.02,$253.99
+V3900000373,2025-01-06T14:20:00,Payment,Complete,HCP-15823,James White,Northpoint Appliance Repair,+ $216.39,- $4.21,$212.18
+V3900000374,2025-01-07T08:52:00,Payment,Complete,inv 15840,Amara Patel,Northpoint Appliance Repair,+ $518.69,- $9.96,$508.73
+V3900000375,2025-01-07T17:36:00,Payment,Complete,repair,Michelle Allen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000376,2025-01-08T11:19:00,Payment,Complete,🔧 dryer fix,Noah Garcia,Northpoint Appliance Repair,+ $269.89,- $5.23,$264.66
+V3900000377,2025-01-09T17:00:00,Payment,Complete,HCP-15886,Sarah Chen,Northpoint Appliance Repair,+ $271.14,- $5.25,$265.89
+V3900000378,2025-01-20T12:16:00,Payment,Complete,HCP-15929,Raj Martinez,Northpoint Appliance Repair,+ $220.20,- $4.28,$215.92
+V3900000379,2025-01-13T15:21:00,Payment,Complete,service call,Steven Anderson,Northpoint Appliance Repair,+ $348.56,- $6.72,$341.84
+V3900000380,2025-01-13T09:33:00,Payment,Complete,repair,James Martin,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000381,2025-01-14T17:08:00,Payment,Complete,HCP-15971,Fatima Patel,Northpoint Appliance Repair,+ $201.90,- $3.94,$197.96
+V3900000382,2025-01-15T11:53:00,Payment,Complete,repair,Liam Allen,Northpoint Appliance Repair,+ $395.35,- $7.61,$387.74
+V3900000383,2025-01-15T12:05:00,Payment,Complete,HCP-15987,Sandra Nguyen,Northpoint Appliance Repair,+ $572.83,- $10.98,$561.85
+V3900000384,2025-01-15T14:51:00,Payment,Complete,inv 15993,David Patel,Northpoint Appliance Repair,+ $353.17,- $6.81,$346.36
+V3900000385,2025-01-16T17:01:00,Payment,Complete,inv 15995,Betty Jackson,Northpoint Appliance Repair,+ $435.80,- $8.38,$427.42
+V3900000386,2025-01-16T11:35:00,Payment,Complete,🔧 dryer fix,Grace Walker,Northpoint Appliance Repair,+ $389.88,- $7.51,$382.37
+V3900000387,2025-01-16T15:09:00,Payment,Complete,repair,Hiro Young,Northpoint Appliance Repair,+ $362.27,- $6.98,$355.29
+V3900000388,2025-01-16T18:49:00,Payment,Complete,inv 16010,Ava Wilson,Northpoint Appliance Repair,+ $532.10,- $10.21,$521.89
+V3900000389,2025-01-17T10:07:00,Payment,Complete,🔧 dryer fix,Carol Brown,Northpoint Appliance Repair,+ $335.06,- $6.47,$328.59
+V3900000390,2025-01-18T16:43:00,Payment,Complete,inv 16035,Tunde Jackson,Northpoint Appliance Repair,+ $420.04,- $8.08,$411.96
+V3900000391,2025-01-20T12:40:00,Payment,Complete,inv 16038,Betty Johnson,Northpoint Appliance Repair,+ $515.26,- $9.89,$505.37
+V3900000392,2025-01-21T19:22:00,Payment,Complete,repair,Noah Clark,Northpoint Appliance Repair,+ $518.09,- $9.94,$508.15
+V3900000393,2025-01-21T16:51:00,Payment,Complete,repair,Liam Baker,Northpoint Appliance Repair,+ $622.54,- $11.93,$610.61
+V3900000394,2025-01-22T09:36:00,Payment,Complete,🔧 dryer fix,Matthew Chen,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000395,2025-01-30T15:07:00,Payment,Complete,repair,Raj Lee,Northpoint Appliance Repair,+ $176.67,- $3.46,$173.21
+V3900000396,2025-01-24T08:27:00,Payment,Complete,repair,Kevin Brown,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000397,2025-01-24T13:32:00,Payment,Complete,repair,Patricia Garcia,Northpoint Appliance Repair,+ $232.68,- $4.52,$228.16
+V3900000398,2025-01-26T14:44:00,Payment,Complete,service call,Elizabeth Campbell,Northpoint Appliance Repair,+ $658.57,- $12.61,$645.96
+V3900000399,2025-01-25T08:16:00,Payment,Complete,🔧 dryer fix,Joshua Hernandez,Northpoint Appliance Repair,+ $414.36,- $7.97,$406.39
+V3900000400,2025-01-25T12:51:00,Payment,Complete,🔧 dryer fix,Karen Clark,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000401,2025-01-25T08:34:00,Payment,Complete,repair,Steven Clark,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000402,2025-01-27T14:51:00,Payment,Complete,repair,Jennifer Walker,Northpoint Appliance Repair,+ $527.72,- $10.13,$517.59
+V3900000403,2025-01-27T12:02:00,Payment,Complete,inv 16191,Amanda Nelson,Northpoint Appliance Repair,+ $386.02,- $7.43,$378.59
+V3900000404,2025-02-07T08:49:00,Payment,Complete,repair,Olivia Johnson,Northpoint Appliance Repair,+ $743.04,- $14.22,$728.82
+V3900000405,2025-01-28T13:03:00,Payment,Complete,HCP-16221,Andrew Baker,Northpoint Appliance Repair,+ $775.99,- $14.84,$761.15
+V3900000406,2025-01-29T14:46:00,Payment,Complete,🔧 dryer fix,Betty Adams,Northpoint Appliance Repair,+ $674.67,- $12.92,$661.75
+V3900000407,2025-01-29T14:21:00,Payment,Complete,🔧 dryer fix,Mei Tanaka,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000408,2025-01-29T19:33:00,Payment,Complete,service call,Nancy Torres,Northpoint Appliance Repair,+ $44.50,- $0.95,$43.55
+V3900000409,2025-01-30T12:41:00,Payment,Complete,service call,Olivia Davis,Northpoint Appliance Repair,+ $556.66,- $10.68,$545.98
+V3900000410,2025-01-31T16:04:00,Payment,Complete,inv 16261,Michelle Johnson,Northpoint Appliance Repair,+ $383.10,- $7.38,$375.72
+V3900000411,2025-01-31T08:44:00,Payment,Complete,inv 16272,Olivia King,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000412,2025-01-31T13:13:00,Payment,Complete,🔧 dryer fix,Patricia Haddad,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000413,2025-02-01T13:00:00,Payment,Complete,HCP-16287,Carlos Patel,Northpoint Appliance Repair,+ $334.65,- $6.46,$328.19
+V3900000414,2025-02-01T08:53:00,Payment,Complete,HCP-16293,Carol Taylor,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000415,2025-02-03T12:47:00,Payment,Complete,🔧 dryer fix,Liam Harris,Northpoint Appliance Repair,+ $310.53,- $6.00,$304.53
+V3900000416,2025-02-03T12:01:00,Payment,Complete,HCP-16306,David Lewis,Northpoint Appliance Repair,+ $220.92,- $4.30,$216.62
+V3900000417,2025-02-04T18:15:00,Payment,Complete,repair,Linda Hall,Northpoint Appliance Repair,+ $701.68,- $13.43,$688.25
+V3900000418,2025-02-05T12:41:00,Payment,Complete,HCP-16334,Mateo Smith,Northpoint Appliance Repair,+ $462.05,- $8.88,$453.17
+V3900000419,2025-02-05T08:48:00,Payment,Complete,HCP-16340,Mateo Clark,Northpoint Appliance Repair,+ $494.85,- $9.50,$485.35
+V3900000420,2025-02-05T09:22:00,Payment,Complete,HCP-16341,Lucia Ramirez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000421,2025-02-07T19:20:00,Payment,Complete,service call,Mei Garcia,Northpoint Appliance Repair,+ $534.25,- $10.25,$524.00
+V3900000422,2025-02-08T19:26:00,Payment,Complete,service call,Michael Lee,Northpoint Appliance Repair,+ $408.61,- $7.86,$400.75
+V3900000423,2025-02-10T11:27:00,Payment,Complete,service call,Steven Thompson,Northpoint Appliance Repair,+ $323.49,- $6.25,$317.24
+V3900000424,2025-03-16T09:49:00,Payment,Complete,service call,Steven Thompson,Northpoint Appliance Repair,+ $215.66,- $4.20,$211.46
+V3900000425,2025-02-11T15:24:00,Payment,Complete,HCP-16438,Fatima Scott,Northpoint Appliance Repair,+ $397.08,- $7.64,$389.44
+V3900000426,2025-02-12T10:04:00,Payment,Complete,HCP-16455,Kimberly Thomas,Northpoint Appliance Repair,+ $369.02,- $7.11,$361.91
+V3900000427,2025-02-12T13:22:00,Payment,Complete,inv 16465,Omar Lopez,Northpoint Appliance Repair,+ $461.93,- $8.88,$453.05
+V3900000428,2025-02-14T10:40:00,Payment,Complete,repair,David Taylor,Northpoint Appliance Repair,+ $588.44,- $11.28,$577.16
+V3900000429,2025-02-15T10:29:00,Payment,Complete,service call,Karen Cruz,Northpoint Appliance Repair,+ $320.07,- $6.18,$313.89
+V3900000430,2025-02-15T08:44:00,Payment,Complete,repair,Kevin Robinson,Northpoint Appliance Repair,+ $245.72,- $4.77,$240.95
+V3900000431,2025-02-15T12:10:00,Payment,Complete,🔧 dryer fix,Robert Gonzalez,Northpoint Appliance Repair,+ $377.48,- $7.27,$370.21
+V3900000432,2025-02-17T17:02:00,Payment,Complete,HCP-16538,Robert Murphy,Northpoint Appliance Repair,+ $187.11,- $3.66,$183.45
+V3900000433,2025-02-19T09:59:00,Payment,Complete,service call,Lisa Nelson,Northpoint Appliance Repair,+ $347.26,- $6.70,$340.56
+V3900000434,2025-02-20T14:18:00,Payment,Complete,repair,Richard Martinez,Northpoint Appliance Repair,+ $292.39,- $5.66,$286.73
+V3900000435,2025-02-20T19:39:00,Payment,Complete,HCP-16591,Daniel Lopez,Northpoint Appliance Repair,+ $374.66,- $7.22,$367.44
+V3900000436,2025-02-20T19:00:00,Payment,Complete,service call,Kevin Miller,Northpoint Appliance Repair,+ $406.05,- $7.81,$398.24
+V3900000437,2025-02-20T18:16:00,Payment,Complete,service call,Patricia Patel,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000438,2025-02-28T14:32:00,Payment,Complete,inv 16637,Steven Perez,Northpoint Appliance Repair,+ $398.82,- $7.68,$391.14
+V3900000439,2025-02-22T16:13:00,Payment,Complete,HCP-16640,Hiro Carter,Northpoint Appliance Repair,+ $484.02,- $9.30,$474.72
+V3900000440,2025-02-24T08:55:00,Payment,Complete,service call,Mateo Johnson,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000441,2025-02-25T12:27:00,Payment,Complete,repair,Jennifer Green,Northpoint Appliance Repair,+ $476.22,- $9.15,$467.07
+V3900000442,2025-02-25T15:22:00,Payment,Complete,🔧 dryer fix,Carol Anderson,Northpoint Appliance Repair,+ $482.84,- $9.27,$473.57
+V3900000443,2025-02-25T11:50:00,Payment,Complete,repair,Joshua Jones,Northpoint Appliance Repair,+ $776.62,- $14.86,$761.76
+V3900000444,2025-02-25T08:03:00,Payment,Complete,HCP-16696,Kenneth Young,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000445,2025-02-25T08:46:00,Payment,Complete,HCP-16697,Sandra Jones,Northpoint Appliance Repair,+ $284.53,- $5.51,$279.02
+V3900000446,2025-02-27T15:35:00,Payment,Complete,inv 16727,Elizabeth Adams,Northpoint Appliance Repair,+ $673.97,- $12.91,$661.06
+V3900000447,2025-02-28T16:58:00,Payment,Complete,inv 16741,Hiro Williams,Northpoint Appliance Repair,+ $53.40,- $1.11,$52.29
+V3900000448,2025-02-28T13:24:00,Payment,Complete,inv 16742,Ashley Sanchez,Northpoint Appliance Repair,+ $421.05,- $8.10,$412.95
+V3900000449,2025-02-28T09:11:00,Payment,Complete,repair,Michael White,Northpoint Appliance Repair,+ $621.84,- $11.91,$609.93
+V3900000450,2025-03-01T11:56:00,Payment,Complete,service call,Olivia Rivera,Northpoint Appliance Repair,+ $727.96,- $13.93,$714.03
+V3900000451,2025-03-08T14:30:00,Payment,Complete,repair,Ava Green,Northpoint Appliance Repair,+ $345.89,- $6.67,$339.22
+V3900000452,2025-03-06T10:34:00,Payment,Complete,HCP-16770,Maria Okafor,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000453,2025-03-08T09:36:00,Payment,Complete,repair,Ashley Martin,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000454,2025-03-26T17:54:00,Payment,Complete,repair,Linda Lee,Northpoint Appliance Repair,+ $280.67,- $5.43,$275.24
+V3900000455,2025-03-03T19:22:00,Payment,Complete,repair,Noah Anderson,Northpoint Appliance Repair,+ $575.56,- $11.04,$564.52
+V3900000456,2025-03-04T08:00:00,Payment,Complete,🔧 dryer fix,Raj Taylor,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000457,2025-03-04T08:29:00,Payment,Complete,repair,Ava Allen,Northpoint Appliance Repair,+ $266.31,- $5.16,$261.15
+V3900000458,2025-04-07T18:51:00,Payment,Complete,HCP-16832,Carlos Moore,Northpoint Appliance Repair,+ $187.58,- $3.66,$183.92
+V3900000459,2025-03-05T08:06:00,Payment,Complete,inv 16834,David Patel,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000460,2025-03-05T14:28:00,Payment,Complete,repair,Yuki Sanchez,Northpoint Appliance Repair,+ $339.90,- $6.56,$333.34
+V3900000461,2025-03-06T19:30:00,Payment,Complete,HCP-16851,Joseph Walker,Northpoint Appliance Repair,+ $326.28,- $6.30,$319.98
+V3900000462,2025-03-08T13:11:00,Payment,Complete,HCP-16903,Noah Ramirez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000463,2025-03-10T13:50:00,Payment,Complete,HCP-16912,Mateo Lee,Northpoint Appliance Repair,+ $483.57,- $9.29,$474.28
+V3900000464,2025-03-10T16:57:00,Payment,Complete,repair,Carol Martinez,Northpoint Appliance Repair,+ $480.43,- $9.23,$471.20
+V3900000465,2025-03-15T10:19:00,Payment,Complete,repair,David Harris,Northpoint Appliance Repair,+ $341.10,- $6.58,$334.52
+V3900000466,2025-03-11T14:42:00,Payment,Complete,service call,Sofia Allen,Northpoint Appliance Repair,+ $566.33,- $10.86,$555.47
+V3900000467,2025-03-12T09:36:00,Payment,Complete,service call,Mateo Nguyen,Northpoint Appliance Repair,+ $448.98,- $8.63,$440.35
+V3900000468,2025-03-12T15:30:00,Payment,Complete,service call,Lucia Roberts,Northpoint Appliance Repair,+ $299.41,- $5.79,$293.62
+V3900000469,2025-03-13T14:34:00,Payment,Complete,HCP-16977,Tunde Clark,Northpoint Appliance Repair,+ $580.71,- $11.13,$569.58
+V3900000470,2025-03-13T18:54:00,Payment,Complete,repair,Mei Martin,Northpoint Appliance Repair,+ $330.09,- $6.37,$323.72
+V3900000471,2025-03-23T19:54:00,Payment,Complete,service call,Sarah Harris,Northpoint Appliance Repair,+ $203.55,- $3.97,$199.58
+V3900000472,2025-03-17T19:33:00,Payment,Complete,service call,Olivia Lewis,Northpoint Appliance Repair,+ $328.69,- $6.35,$322.34
+V3900000473,2025-03-17T14:12:00,Payment,Complete,service call,Susan Jones,Northpoint Appliance Repair,+ $186.33,- $3.64,$182.69
+V3900000474,2025-03-18T13:03:00,Payment,Complete,HCP-17056,Matthew Roberts,Northpoint Appliance Repair,+ $282.93,- $5.48,$277.45
+V3900000475,2025-03-18T09:32:00,Payment,Complete,repair,Michael Sanchez,Northpoint Appliance Repair,+ $374.82,- $7.22,$367.60
+V3900000476,2025-03-19T08:21:00,Payment,Complete,🔧 dryer fix,Ava Okafor,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000477,2025-03-20T12:05:00,Payment,Complete,repair,Anthony Sanchez,Northpoint Appliance Repair,+ $240.12,- $4.66,$235.46
+V3900000478,2025-03-21T19:02:00,Payment,Complete,HCP-17122,Amanda Gonzalez,Northpoint Appliance Repair,+ $461.70,- $8.87,$452.83
+V3900000479,2025-03-21T17:32:00,Payment,Complete,HCP-17134,Betty Lopez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000480,2025-03-21T15:00:00,Payment,Complete,HCP-17136,Carol Moore,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000481,2025-03-26T09:32:00,Payment,Complete,HCP-17167,Michelle Baker,Northpoint Appliance Repair,+ $511.75,- $9.82,$501.93
+V3900000482,2025-03-24T17:03:00,Payment,Complete,HCP-17168,Amara Rodriguez,Northpoint Appliance Repair,+ $89.00,- $1.79,$87.21
+V3900000483,2025-03-30T17:22:00,Payment,Complete,service call,James Lee,Northpoint Appliance Repair,+ $372.37,- $7.18,$365.19
+V3900000484,2025-03-26T10:15:00,Payment,Complete,repair,Lucia Garcia,Northpoint Appliance Repair,+ $391.89,- $7.55,$384.34
+V3900000485,2025-03-26T15:18:00,Payment,Complete,service call,David Johnson,Northpoint Appliance Repair,+ $504.00,- $9.68,$494.32
+V3900000486,2025-03-26T16:22:00,Payment,Complete,🔧 dryer fix,Betty Martin,Northpoint Appliance Repair,+ $270.32,- $5.24,$265.08
+V3900000487,2025-03-28T12:32:00,Payment,Complete,🔧 dryer fix,Karen Williams,Northpoint Appliance Repair,+ $374.93,- $7.22,$367.71
+V3900000488,2025-03-28T14:04:00,Payment,Complete,service call,Jessica Mitchell,Northpoint Appliance Repair,+ $237.58,- $4.61,$232.97
+V3900000489,2025-04-01T16:24:00,Payment,Complete,HCP-17310,Elizabeth Garcia,Northpoint Appliance Repair,+ $835.88,- $15.98,$819.90
+V3900000490,2025-04-01T19:11:00,Payment,Complete,HCP-17315,Fatima Moore,Northpoint Appliance Repair,+ $349.97,- $6.75,$343.22
+V3900000491,2025-04-01T11:14:00,Payment,Complete,service call,Ashley Jones,Northpoint Appliance Repair,+ $310.29,- $6.00,$304.29
+V3900000492,2025-04-01T15:12:00,Payment,Complete,inv 17318,Amanda Brown,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000493,2025-04-01T09:45:00,Payment,Complete,service call,Fatima Moore,Northpoint Appliance Repair,+ $348.07,- $6.71,$341.36
+V3900000494,2025-04-01T19:46:00,Payment,Complete,service call,Grace Lee,Northpoint Appliance Repair,+ $292.39,- $5.66,$286.73
+V3900000495,2025-04-01T19:02:00,Payment,Complete,repair,Sarah Allen,Northpoint Appliance Repair,+ $358.49,- $6.91,$351.58
+V3900000496,2025-04-02T15:48:00,Payment,Complete,HCP-17337,Wei Nelson,Northpoint Appliance Repair,+ $264.78,- $5.13,$259.65
+V3900000497,2025-04-03T17:40:00,Payment,Complete,HCP-17360,Carlos Ramirez,Northpoint Appliance Repair,+ $345.67,- $6.67,$339.00
+V3900000498,2025-04-03T16:24:00,Payment,Complete,🔧 dryer fix,Elizabeth Rodriguez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000499,2025-04-04T09:37:00,Payment,Complete,repair,Olivia Lewis,Northpoint Appliance Repair,+ $404.91,- $7.79,$397.12
+V3900000500,2025-04-05T09:47:00,Payment,Complete,service call,Joseph White,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000501,2025-04-08T10:45:00,Payment,Complete,🔧 dryer fix,Thomas Green,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000502,2025-04-08T16:55:00,Payment,Complete,repair,Joshua Robinson,Northpoint Appliance Repair,+ $475.53,- $9.14,$466.39
+V3900000503,2025-04-08T18:07:00,Payment,Complete,inv 17442,Daniel Campbell,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000504,2025-04-09T10:35:00,Payment,Complete,HCP-17449,Sofia Okafor,Northpoint Appliance Repair,+ $657.39,- $12.59,$644.80
+V3900000505,2025-04-09T18:47:00,Payment,Complete,HCP-17450,Lisa Wright,Northpoint Appliance Repair,+ $285.72,- $5.53,$280.19
+V3900000506,2025-04-19T19:23:00,Payment,Complete,repair,Yuki Williams,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000507,2025-04-11T16:00:00,Payment,Complete,service call,Ashley Lee,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000508,2025-04-28T14:17:00,Payment,Complete,🔧 dryer fix,Fatima Perez,Northpoint Appliance Repair,+ $138.51,- $2.73,$135.78
+V3900000509,2025-04-12T11:58:00,Payment,Complete,repair,Michael Baker,Northpoint Appliance Repair,+ $285.22,- $5.52,$279.70
+V3900000510,2025-04-14T17:47:00,Payment,Complete,repair,Olivia Kowalski,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000511,2025-04-16T15:21:00,Payment,Complete,HCP-17554,Mark Thompson,Northpoint Appliance Repair,+ $189.71,- $3.70,$186.01
+V3900000512,2025-04-16T12:32:00,Payment,Complete,service call,Anthony Johnson,Northpoint Appliance Repair,"+ $1,023.64",- $19.55,"$1,004.09"
+V3900000513,2025-04-21T08:49:00,Payment,Complete,inv 17636,Sofia Rivera,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000514,2025-04-22T12:55:00,Payment,Complete,🔧 dryer fix,Jennifer Miller,Northpoint Appliance Repair,+ $636.06,- $12.19,$623.87
+V3900000515,2025-04-24T11:40:00,Payment,Complete,service call,Amanda Mitchell,Northpoint Appliance Repair,+ $540.28,- $10.37,$529.91
+V3900000516,2025-04-24T12:23:00,Payment,Complete,🔧 dryer fix,Sofia Reyes,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000517,2025-05-22T16:17:00,Payment,Complete,repair,Michael Gonzalez,Northpoint Appliance Repair,+ $193.54,- $3.78,$189.76
+V3900000518,2025-04-24T11:52:00,Payment,Complete,repair,Matthew Young,Northpoint Appliance Repair,+ $650.41,- $12.46,$637.95
+V3900000519,2025-05-02T08:00:00,Payment,Complete,🔧 dryer fix,Matthew Okafor,Northpoint Appliance Repair,+ $39.60,- $0.85,$38.75
+V3900000520,2025-04-24T17:35:00,Payment,Complete,HCP-17731,Thomas Perez,Northpoint Appliance Repair,+ $391.41,- $7.54,$383.87
+V3900000521,2025-04-25T14:45:00,Payment,Complete,HCP-17746,Noah Reyes,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000522,2025-04-26T19:27:00,Payment,Complete,service call,Raj Campbell,Northpoint Appliance Repair,+ $301.25,- $5.82,$295.43
+V3900000523,2025-04-28T17:53:00,Payment,Complete,HCP-17797,Amanda Hernandez,Northpoint Appliance Repair,+ $423.14,- $8.14,$415.00
+V3900000524,2025-04-28T17:32:00,Payment,Complete,HCP-17798,Steven Green,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000525,2025-05-03T18:35:00,Payment,Complete,service call,Charles White,Northpoint Appliance Repair,+ $717.22,- $13.73,$703.49
+V3900000526,2025-05-03T08:41:00,Payment,Complete,HCP-17907,Raj Jackson,Northpoint Appliance Repair,+ $510.67,- $9.80,$500.87
+V3900000527,2025-05-03T08:04:00,Payment,Complete,🔧 dryer fix,Nancy Flores,Northpoint Appliance Repair,+ $440.60,- $8.47,$432.13
+V3900000528,2025-05-06T17:58:00,Payment,Complete,repair,Patricia Allen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000529,2025-05-31T09:32:00,Payment,Complete,HCP-17941,Charles Campbell,Northpoint Appliance Repair,+ $39.60,- $0.85,$38.75
+V3900000530,2025-05-06T08:50:00,Payment,Complete,HCP-17950,Maria Davis,Northpoint Appliance Repair,+ $456.30,- $8.77,$447.53
+V3900000531,2025-05-06T19:57:00,Payment,Complete,HCP-17962,James Singh,Northpoint Appliance Repair,+ $128.37,- $2.54,$125.83
+V3900000532,2025-05-09T17:36:00,Payment,Complete,HCP-18030,Omar Brown,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000533,2025-05-10T14:40:00,Payment,Complete,HCP-18044,Charles Singh,Northpoint Appliance Repair,+ $463.94,- $8.91,$455.03
+V3900000534,2025-05-12T13:25:00,Payment,Complete,repair,Richard Lee,Northpoint Appliance Repair,+ $291.08,- $5.63,$285.45
+V3900000535,2025-05-19T11:12:00,Payment,Complete,service call,Grace Hernandez,Northpoint Appliance Repair,+ $424.39,- $8.16,$416.23
+V3900000536,2025-05-13T19:37:00,Payment,Complete,repair,Jessica Mitchell,Northpoint Appliance Repair,+ $324.44,- $6.26,$318.18
+V3900000537,2025-05-14T18:10:00,Payment,Complete,service call,Omar Ramirez,Northpoint Appliance Repair,+ $259.81,- $5.04,$254.77
+V3900000538,2025-05-14T16:48:00,Payment,Complete,🔧 dryer fix,Jennifer Mitchell,Northpoint Appliance Repair,+ $385.78,- $7.43,$378.35
+V3900000539,2025-05-15T08:11:00,Payment,Complete,service call,Robert Baker,Northpoint Appliance Repair,+ $226.72,- $4.41,$222.31
+V3900000540,2025-05-26T08:59:00,Payment,Complete,🔧 dryer fix,Robert Baker,Northpoint Appliance Repair,+ $97.16,- $1.95,$95.21
+V3900000541,2025-05-15T18:01:00,Payment,Complete,HCP-18153,Maria Walker,Northpoint Appliance Repair,+ $704.19,- $13.48,$690.71
+V3900000542,2025-05-15T15:33:00,Payment,Complete,🔧 dryer fix,Jennifer Hernandez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000543,2025-05-16T14:51:00,Payment,Complete,repair,Mei Mitchell,Northpoint Appliance Repair,+ $623.50,- $11.95,$611.55
+V3900000544,2025-05-16T13:08:00,Payment,Complete,repair,Omar Kowalski,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000545,2025-05-17T11:53:00,Payment,Complete,repair,Donna Miller,Northpoint Appliance Repair,+ $517.13,- $9.93,$507.20
+V3900000546,2025-05-23T19:12:00,Payment,Complete,HCP-18235,Anita Young,Northpoint Appliance Repair,+ $399.21,- $7.68,$391.53
+V3900000547,2025-05-20T16:02:00,Payment,Complete,repair,Steven Perez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000548,2025-05-20T12:57:00,Payment,Complete,HCP-18259,Thomas Lopez,Northpoint Appliance Repair,+ $566.30,- $10.86,$555.44
+V3900000549,2025-05-21T11:56:00,Payment,Complete,repair,Joseph Johnson,Northpoint Appliance Repair,+ $437.49,- $8.41,$429.08
+V3900000550,2025-05-21T10:20:00,Payment,Complete,🔧 dryer fix,Anita Williams,Northpoint Appliance Repair,+ $469.05,- $9.01,$460.04
+V3900000551,2025-05-22T15:10:00,Payment,Complete,service call,Joshua Reyes,Northpoint Appliance Repair,+ $277.75,- $5.38,$272.37
+V3900000552,2025-05-23T19:02:00,Payment,Complete,HCP-18316,Donna Thompson,Northpoint Appliance Repair,+ $446.84,- $8.59,$438.25
+V3900000553,2025-05-28T19:28:00,Payment,Complete,repair,Nancy Williams,Northpoint Appliance Repair,+ $491.91,- $9.45,$482.46
+V3900000554,2025-05-23T09:34:00,Payment,Complete,service call,Jessica Nelson,Northpoint Appliance Repair,+ $539.23,- $10.35,$528.88
+V3900000555,2025-05-24T13:47:00,Payment,Complete,repair,Robert Rodriguez,Northpoint Appliance Repair,+ $625.71,- $11.99,$613.72
+V3900000556,2025-05-26T08:25:00,Payment,Complete,repair,Richard Carter,Northpoint Appliance Repair,+ $312.18,- $6.03,$306.15
+V3900000557,2025-05-26T18:44:00,Payment,Complete,service call,Noah Martinez,Northpoint Appliance Repair,+ $460.21,- $8.84,$451.37
+V3900000558,2025-05-27T08:25:00,Payment,Complete,HCP-18401,Anita Jackson,Northpoint Appliance Repair,+ $809.82,- $15.49,$794.33
+V3900000559,2025-05-27T14:19:00,Payment,Complete,service call,Sarah Rodriguez,Northpoint Appliance Repair,+ $432.68,- $8.32,$424.36
+V3900000560,2025-05-28T18:30:00,Payment,Complete,service call,Sarah Torres,Northpoint Appliance Repair,+ $371.15,- $7.15,$364.00
+V3900000561,2025-06-02T08:39:00,Payment,Complete,repair,Amanda Johnson,Northpoint Appliance Repair,+ $501.11,- $9.62,$491.49
+V3900000562,2025-05-29T11:52:00,Payment,Complete,service call,Joshua Miller,Northpoint Appliance Repair,+ $259.09,- $5.02,$254.07
+V3900000563,2025-06-15T16:14:00,Payment,Complete,🔧 dryer fix,Joshua Miller,Northpoint Appliance Repair,+ $172.73,- $3.38,$169.35
+V3900000564,2025-05-30T10:37:00,Payment,Complete,inv 18467,Jennifer Cruz,Northpoint Appliance Repair,+ $298.18,- $5.77,$292.41
+V3900000565,2025-05-31T11:58:00,Payment,Complete,🔧 dryer fix,Paul Torres,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000566,2025-06-09T13:27:00,Payment,Complete,repair,Anita Garcia,Northpoint Appliance Repair,+ $409.19,- $7.87,$401.32
+V3900000567,2025-05-31T10:12:00,Payment,Complete,repair,Charles Patel,Northpoint Appliance Repair,+ $217.74,- $4.24,$213.50
+V3900000568,2025-05-31T10:07:00,Payment,Complete,🔧 dryer fix,Lisa Lewis,Northpoint Appliance Repair,+ $433.14,- $8.33,$424.81
+V3900000569,2025-05-31T12:10:00,Payment,Complete,service call,Hiro Martin,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000570,2025-06-02T12:01:00,Payment,Complete,inv 18508,Hiro Scott,Northpoint Appliance Repair,+ $406.22,- $7.82,$398.40
+V3900000571,2025-06-02T13:04:00,Payment,Complete,service call,Kevin Thomas,Northpoint Appliance Repair,+ $255.80,- $4.96,$250.84
+V3900000572,2025-06-03T08:05:00,Payment,Complete,HCP-18560,Paul Green,Northpoint Appliance Repair,+ $707.97,- $13.55,$694.42
+V3900000573,2025-06-03T08:38:00,Payment,Complete,inv 18568,Steven Baker,Northpoint Appliance Repair,+ $389.26,- $7.50,$381.76
+V3900000574,2025-06-06T08:19:00,Payment,Complete,service call,Ava Wilson,Northpoint Appliance Repair,+ $459.37,- $8.83,$450.54
+V3900000575,2025-06-22T19:51:00,Payment,Complete,service call,Sandra Robinson,Northpoint Appliance Repair,+ $216.97,- $4.22,$212.75
+V3900000576,2025-06-10T10:55:00,Payment,Complete,service call,Jessica Wilson,Northpoint Appliance Repair,+ $437.71,- $8.42,$429.29
+V3900000577,2025-06-11T19:32:00,Payment,Complete,HCP-18727,Emily Murphy,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000578,2025-06-11T12:37:00,Payment,Complete,service call,Elizabeth Okafor,Northpoint Appliance Repair,+ $434.84,- $8.36,$426.48
+V3900000579,2025-06-11T14:09:00,Payment,Complete,service call,Joshua Hall,Northpoint Appliance Repair,+ $536.59,- $10.30,$526.29
+V3900000580,2025-06-12T13:09:00,Payment,Complete,service call,Anthony Perez,Northpoint Appliance Repair,+ $632.78,- $12.12,$620.66
+V3900000581,2025-06-12T15:59:00,Payment,Complete,🔧 dryer fix,Elizabeth Young,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000582,2025-07-08T08:42:00,Payment,Complete,HCP-18743,Hiro Campbell,Northpoint Appliance Repair,+ $217.88,- $4.24,$213.64
+V3900000583,2025-06-12T08:58:00,Payment,Complete,service call,Yuki Campbell,Northpoint Appliance Repair,+ $332.69,- $6.42,$326.27
+V3900000584,2025-06-12T11:17:00,Payment,Complete,repair,Hiro Roberts,Northpoint Appliance Repair,+ $359.46,- $6.93,$352.53
+V3900000585,2025-06-13T10:34:00,Payment,Complete,inv 18775,Joseph Adams,Northpoint Appliance Repair,+ $360.42,- $6.95,$353.47
+V3900000586,2025-07-16T10:15:00,Payment,Complete,🔧 dryer fix,Mateo Lee,Northpoint Appliance Repair,+ $166.06,- $3.26,$162.80
+V3900000587,2025-06-16T19:11:00,Payment,Complete,HCP-18804,Amara Nelson,Northpoint Appliance Repair,+ $632.99,- $12.13,$620.86
+V3900000588,2025-06-16T11:41:00,Payment,Complete,🔧 dryer fix,Charles Singh,Northpoint Appliance Repair,+ $496.76,- $9.54,$487.22
+V3900000589,2025-06-24T14:16:00,Payment,Complete,service call,Ashley Patel,Northpoint Appliance Repair,+ $522.69,- $10.03,$512.66
+V3900000590,2025-06-21T10:57:00,Payment,Complete,HCP-18826,Yuki Scott,Northpoint Appliance Repair,+ $364.72,- $7.03,$357.69
+V3900000591,2025-06-18T16:30:00,Payment,Complete,service call,Mei Torres,Northpoint Appliance Repair,+ $300.53,- $5.81,$294.72
+V3900000592,2025-06-19T16:35:00,Payment,Complete,repair,Joshua Thompson,Northpoint Appliance Repair,+ $551.57,- $10.58,$540.99
+V3900000593,2025-06-20T09:42:00,Payment,Complete,HCP-18903,Mei Young,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000594,2025-06-20T12:33:00,Payment,Complete,🔧 dryer fix,Kevin Baker,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000595,2025-06-20T14:59:00,Payment,Complete,HCP-18916,James Thomas,Northpoint Appliance Repair,+ $383.39,- $7.38,$376.01
+V3900000596,2025-06-21T08:11:00,Payment,Complete,inv 18931,Maria Taylor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000597,2025-06-24T14:02:00,Payment,Complete,repair,Jennifer Green,Northpoint Appliance Repair,+ $497.65,- $9.56,$488.09
+V3900000598,2025-07-03T10:08:00,Payment,Complete,service call,Sandra Allen,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000599,2025-06-25T15:03:00,Payment,Complete,inv 19015,Sandra Rodriguez,Northpoint Appliance Repair,+ $357.41,- $6.89,$350.52
+V3900000600,2025-06-25T13:15:00,Payment,Complete,HCP-19016,Paul Allen,Northpoint Appliance Repair,+ $349.32,- $6.74,$342.58
+V3900000601,2025-06-25T12:23:00,Payment,Complete,repair,Betty Kowalski,Northpoint Appliance Repair,+ $261.90,- $5.08,$256.82
+V3900000602,2025-06-26T14:37:00,Payment,Complete,repair,Grace Harris,Northpoint Appliance Repair,+ $684.65,- $13.11,$671.54
+V3900000603,2025-07-15T18:49:00,Payment,Complete,HCP-19032,Nancy Garcia,Northpoint Appliance Repair,+ $307.04,- $5.93,$301.11
+V3900000604,2025-06-28T18:06:00,Payment,Complete,🔧 dryer fix,Carlos Davis,Northpoint Appliance Repair,+ $244.27,- $4.74,$239.53
+V3900000605,2025-06-26T15:09:00,Payment,Complete,repair,Yuki Jackson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000606,2025-06-27T17:26:00,Payment,Complete,🔧 dryer fix,Noah Nguyen,Northpoint Appliance Repair,+ $577.48,- $11.07,$566.41
+V3900000607,2025-06-27T09:44:00,Payment,Complete,service call,Mark Jackson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000608,2025-06-28T19:29:00,Payment,Complete,inv 19069,Liam Carter,Northpoint Appliance Repair,+ $773.54,- $14.80,$758.74
+V3900000609,2025-06-30T19:16:00,Payment,Complete,HCP-19093,Mei Thomas,Northpoint Appliance Repair,+ $543.28,- $10.42,$532.86
+V3900000610,2025-07-01T19:10:00,Payment,Complete,🔧 dryer fix,Linda Campbell,Northpoint Appliance Repair,+ $357.25,- $6.89,$350.36
+V3900000611,2025-07-01T18:17:00,Payment,Complete,HCP-19144,Patricia Johnson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000612,2025-07-02T11:13:00,Payment,Complete,HCP-19156,Ethan Williams,Northpoint Appliance Repair,+ $390.98,- $7.53,$383.45
+V3900000613,2025-07-02T15:51:00,Payment,Complete,HCP-19173,Mei Allen,Northpoint Appliance Repair,+ $479.96,- $9.22,$470.74
+V3900000614,2025-07-02T17:20:00,Payment,Complete,service call,Nancy Nguyen,Northpoint Appliance Repair,+ $69.30,- $1.42,$67.88
+V3900000615,2025-07-03T18:10:00,Payment,Complete,inv 19221,Joseph Gonzalez,Northpoint Appliance Repair,+ $569.86,- $10.93,$558.93
+V3900000616,2025-07-09T09:23:00,Payment,Complete,repair,Jessica Young,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000617,2025-07-05T10:17:00,Payment,Complete,HCP-19233,Charles Reyes,Northpoint Appliance Repair,+ $361.42,- $6.97,$354.45
+V3900000618,2025-07-07T16:37:00,Payment,Complete,HCP-19268,Jessica Perez,Northpoint Appliance Repair,+ $538.15,- $10.32,$527.83
+V3900000619,2025-07-07T10:45:00,Payment,Complete,inv 19271,Olivia Torres,Northpoint Appliance Repair,+ $344.15,- $6.64,$337.51
+V3900000620,2025-07-07T14:26:00,Payment,Complete,repair,Kevin Mitchell,Northpoint Appliance Repair,+ $488.50,- $9.38,$479.12
+V3900000621,2025-07-08T10:03:00,Payment,Complete,service call,Lucia Sanchez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000622,2025-07-08T10:49:00,Payment,Complete,service call,Amara Taylor,Northpoint Appliance Repair,+ $887.66,- $16.97,$870.69
+V3900000623,2025-07-08T16:40:00,Payment,Complete,repair,Mateo Flores,Northpoint Appliance Repair,+ $527.45,- $10.12,$517.33
+V3900000624,2025-07-10T19:15:00,Payment,Complete,service call,Patricia Nguyen,Northpoint Appliance Repair,+ $418.60,- $8.05,$410.55
+V3900000625,2025-07-11T16:11:00,Payment,Complete,repair,Noah Wright,Northpoint Appliance Repair,+ $605.65,- $11.61,$594.04
+V3900000626,2025-07-11T16:50:00,Payment,Complete,inv 19381,Maria Scott,Northpoint Appliance Repair,+ $525.01,- $10.08,$514.93
+V3900000627,2025-07-14T11:25:00,Payment,Complete,service call,Daniel Lewis,Northpoint Appliance Repair,+ $569.29,- $10.92,$558.37
+V3900000628,2025-07-22T11:35:00,Payment,Complete,repair,Tunde Young,Northpoint Appliance Repair,+ $322.14,- $6.22,$315.92
+V3900000629,2025-07-15T08:47:00,Payment,Complete,service call,Yuki Torres,Northpoint Appliance Repair,+ $319.13,- $6.16,$312.97
+V3900000630,2025-07-15T10:40:00,Payment,Complete,HCP-19478,Linda Lee,Northpoint Appliance Repair,+ $408.06,- $7.85,$400.21
+V3900000631,2025-07-16T18:29:00,Payment,Complete,HCP-19488,Paul Green,Northpoint Appliance Repair,+ $343.49,- $6.63,$336.86
+V3900000632,2025-07-22T19:40:00,Payment,Complete,HCP-19489,Michael Smith,Northpoint Appliance Repair,+ $599.03,- $11.48,$587.55
+V3900000633,2025-07-17T11:57:00,Payment,Complete,repair,Lisa Hernandez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000634,2025-07-17T09:12:00,Payment,Complete,🔧 dryer fix,Steven Allen,Northpoint Appliance Repair,+ $972.51,- $18.58,$953.93
+V3900000635,2025-07-17T12:25:00,Payment,Complete,inv 19538,Amanda Miller,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000636,2025-07-17T13:43:00,Payment,Complete,HCP-19539,Ethan Williams,Northpoint Appliance Repair,+ $294.77,- $5.70,$289.07
+V3900000637,2025-07-19T15:41:00,Payment,Complete,🔧 dryer fix,Susan Hill,Northpoint Appliance Repair,+ $454.60,- $8.74,$445.86
+V3900000638,2025-07-19T12:46:00,Payment,Complete,service call,Charles Singh,Northpoint Appliance Repair,+ $837.57,- $16.01,$821.56
+V3900000639,2025-07-24T11:54:00,Payment,Complete,🔧 dryer fix,Mei White,Northpoint Appliance Repair,+ $462.75,- $8.89,$453.86
+V3900000640,2025-07-22T08:23:00,Payment,Complete,HCP-19643,Betty Williams,Northpoint Appliance Repair,+ $544.71,- $10.45,$534.26
+V3900000641,2025-07-22T12:49:00,Payment,Complete,service call,Ava Torres,Northpoint Appliance Repair,+ $932.87,- $17.82,$915.05
+V3900000642,2025-07-23T14:01:00,Payment,Complete,repair,Nancy Perez,Northpoint Appliance Repair,+ $802.91,- $15.36,$787.55
+V3900000643,2025-07-23T08:27:00,Payment,Complete,🔧 dryer fix,Matthew Moore,Northpoint Appliance Repair,+ $283.69,- $5.49,$278.20
+V3900000644,2025-07-23T08:16:00,Payment,Complete,HCP-19699,Patricia Roberts,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000645,2025-07-24T18:05:00,Payment,Complete,🔧 dryer fix,William Tanaka,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000646,2025-07-24T14:00:00,Payment,Complete,repair,Joshua Chen,Northpoint Appliance Repair,+ $450.11,- $8.65,$441.46
+V3900000647,2025-07-24T11:12:00,Payment,Complete,HCP-19729,Wei Rivera,Northpoint Appliance Repair,+ $684.98,- $13.11,$671.87
+V3900000648,2025-07-25T15:09:00,Payment,Complete,🔧 dryer fix,Sandra Rivera,Northpoint Appliance Repair,+ $730.80,- $13.99,$716.81
+V3900000649,2025-07-25T12:21:00,Payment,Complete,service call,Joshua Lopez,Northpoint Appliance Repair,+ $458.99,- $8.82,$450.17
+V3900000650,2025-07-26T08:51:00,Payment,Complete,repair,Mark Jackson,Northpoint Appliance Repair,+ $446.79,- $8.59,$438.20
+V3900000651,2025-07-26T18:02:00,Payment,Complete,service call,Paul Brown,Northpoint Appliance Repair,+ $797.56,- $15.25,$782.31
+V3900000652,2025-07-29T14:28:00,Payment,Complete,repair,Emily Miller,Northpoint Appliance Repair,+ $287.81,- $5.57,$282.24
+V3900000653,2025-07-29T13:42:00,Payment,Complete,HCP-19848,Steven Harris,Northpoint Appliance Repair,+ $478.11,- $9.18,$468.93
+V3900000654,2025-08-31T11:11:00,Payment,Complete,service call,Karen Clark,Northpoint Appliance Repair,+ $29.70,- $0.66,$29.04
+V3900000655,2025-08-01T13:51:00,Payment,Complete,inv 19940,David Chen,Northpoint Appliance Repair,+ $464.43,- $8.92,$455.51
+V3900000656,2025-08-02T15:57:00,Payment,Complete,service call,Susan Martinez,Northpoint Appliance Repair,+ $778.35,- $14.89,$763.46
+V3900000657,2025-08-04T13:43:00,Payment,Complete,service call,Lisa Campbell,Northpoint Appliance Repair,+ $371.86,- $7.17,$364.69
+V3900000658,2025-08-28T12:00:00,Payment,Complete,service call,Amara Clark,Northpoint Appliance Repair,+ $102.29,- $2.04,$100.25
+V3900000659,2025-08-05T15:36:00,Payment,Complete,HCP-20028,Olivia Moore,Northpoint Appliance Repair,+ $374.96,- $7.22,$367.74
+V3900000660,2025-08-06T10:04:00,Payment,Complete,service call,Michelle Torres,Northpoint Appliance Repair,+ $632.29,- $12.11,$620.18
+V3900000661,2025-08-06T11:01:00,Payment,Complete,🔧 dryer fix,Anthony Jackson,Northpoint Appliance Repair,+ $706.90,- $13.53,$693.37
+V3900000662,2025-08-07T14:07:00,Payment,Complete,service call,Brian Thomas,Northpoint Appliance Repair,+ $185.81,- $3.63,$182.18
+V3900000663,2025-08-13T13:23:00,Payment,Complete,🔧 dryer fix,Lucia Campbell,Northpoint Appliance Repair,+ $610.92,- $11.71,$599.21
+V3900000664,2025-08-09T11:25:00,Payment,Complete,HCP-20103,Grace Green,Northpoint Appliance Repair,+ $283.57,- $5.49,$278.08
+V3900000665,2025-08-08T13:10:00,Payment,Complete,HCP-20119,Tunde Clark,Northpoint Appliance Repair,+ $450.10,- $8.65,$441.45
+V3900000666,2025-08-08T17:29:00,Payment,Complete,inv 20121,Raj Hernandez,Northpoint Appliance Repair,+ $714.87,- $13.68,$701.19
+V3900000667,2025-08-09T16:45:00,Payment,Complete,service call,Thomas Jones,Northpoint Appliance Repair,+ $525.93,- $10.09,$515.84
+V3900000668,2025-08-11T11:19:00,Payment,Complete,🔧 dryer fix,Anthony Carter,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000669,2025-09-06T14:48:00,Payment,Complete,service call,Jessica Taylor,Northpoint Appliance Repair,+ $242.87,- $4.71,$238.16
+V3900000670,2025-08-12T13:42:00,Payment,Complete,HCP-20199,Susan Green,Northpoint Appliance Repair,+ $278.27,- $5.39,$272.88
+V3900000671,2025-08-12T08:55:00,Payment,Complete,🔧 dryer fix,Ethan King,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000672,2025-08-13T11:25:00,Payment,Complete,🔧 dryer fix,Jessica Smith,Northpoint Appliance Repair,+ $406.10,- $7.82,$398.28
+V3900000673,2025-09-16T12:52:00,Payment,Complete,HCP-20242,Kimberly Jackson,Northpoint Appliance Repair,+ $191.16,- $3.73,$187.43
+V3900000674,2025-08-14T15:55:00,Payment,Complete,service call,Kenneth Jones,Northpoint Appliance Repair,+ $502.83,- $9.65,$493.18
+V3900000675,2025-08-15T08:39:00,Payment,Complete,🔧 dryer fix,Betty Anderson,Northpoint Appliance Repair,+ $910.46,- $17.40,$893.06
+V3900000676,2025-08-15T15:00:00,Payment,Complete,service call,Charles Martinez,Northpoint Appliance Repair,+ $328.54,- $6.34,$322.20
+V3900000677,2025-08-15T10:49:00,Payment,Complete,🔧 dryer fix,Joseph Mitchell,Northpoint Appliance Repair,+ $765.08,- $14.64,$750.44
+V3900000678,2025-08-16T11:44:00,Payment,Complete,🔧 dryer fix,Joshua Moore,Northpoint Appliance Repair,+ $442.86,- $8.51,$434.35
+V3900000679,2025-08-18T18:33:00,Payment,Complete,inv 20325,Joseph Chen,Northpoint Appliance Repair,+ $234.82,- $4.56,$230.26
+V3900000680,2025-08-19T09:26:00,Payment,Complete,repair,Tunde Clark,Northpoint Appliance Repair,+ $434.99,- $8.36,$426.63
+V3900000681,2025-08-20T19:08:00,Payment,Complete,HCP-20413,Anthony Gonzalez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000682,2025-08-22T18:54:00,Payment,Complete,HCP-20480,James Torres,Northpoint Appliance Repair,+ $503.23,- $9.66,$493.57
+V3900000683,2025-08-23T14:21:00,Payment,Complete,HCP-20491,James Clark,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000684,2025-08-23T15:37:00,Payment,Complete,repair,Sofia White,Northpoint Appliance Repair,+ $340.74,- $6.57,$334.17
+V3900000685,2025-08-25T19:57:00,Payment,Complete,service call,Carlos Martin,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000686,2025-08-25T18:54:00,Payment,Complete,HCP-20518,Andrew Torres,Northpoint Appliance Repair,+ $827.60,- $15.82,$811.78
+V3900000687,2025-08-26T18:46:00,Payment,Complete,repair,Steven Flores,Northpoint Appliance Repair,+ $515.72,- $9.90,$505.82
+V3900000688,2025-08-26T14:43:00,Payment,Complete,repair,Amanda Tanaka,Northpoint Appliance Repair,+ $294.19,- $5.69,$288.50
+V3900000689,2025-08-26T15:25:00,Payment,Complete,🔧 dryer fix,Matthew Campbell,Northpoint Appliance Repair,+ $447.86,- $8.61,$439.25
+V3900000690,2025-08-26T12:34:00,Payment,Complete,inv 20578,Maria Harris,Northpoint Appliance Repair,+ $436.97,- $8.40,$428.57
+V3900000691,2025-08-27T18:03:00,Payment,Complete,HCP-20585,Betty Jackson,Northpoint Appliance Repair,+ $256.97,- $4.98,$251.99
+V3900000692,2025-08-28T08:50:00,Payment,Complete,HCP-20613,Carlos Okafor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000693,2025-08-29T17:47:00,Payment,Complete,inv 20627,Carol Taylor,Northpoint Appliance Repair,+ $463.61,- $8.91,$454.70
+V3900000694,2025-08-28T10:16:00,Payment,Complete,HCP-20649,Richard Johnson,Northpoint Appliance Repair,+ $273.75,- $5.30,$268.45
+V3900000695,2025-08-29T17:46:00,Payment,Complete,repair,Liam Lee,Northpoint Appliance Repair,+ $425.93,- $8.19,$417.74
+V3900000696,2025-08-29T14:56:00,Payment,Complete,🔧 dryer fix,Brian Green,Northpoint Appliance Repair,+ $272.30,- $5.27,$267.03
+V3900000697,2025-08-30T12:46:00,Payment,Complete,service call,Richard Nguyen,Northpoint Appliance Repair,+ $428.45,- $8.24,$420.21
+V3900000698,2025-09-01T11:02:00,Payment,Complete,HCP-20726,Raj Wright,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000699,2025-09-02T19:33:00,Payment,Complete,HCP-20735,Joshua Taylor,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000700,2025-09-02T11:55:00,Payment,Complete,repair,Anita Moore,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000701,2025-09-02T18:37:00,Payment,Complete,HCP-20748,Joshua Allen,Northpoint Appliance Repair,+ $659.81,- $12.64,$647.17
+V3900000702,2025-09-03T10:28:00,Payment,Complete,service call,Mateo Okafor,Northpoint Appliance Repair,+ $436.23,- $8.39,$427.84
+V3900000703,2025-09-03T12:49:00,Payment,Complete,service call,Charles Jones,Northpoint Appliance Repair,+ $469.89,- $9.03,$460.86
+V3900000704,2025-09-04T10:04:00,Payment,Complete,service call,Paul Jackson,Northpoint Appliance Repair,+ $216.63,- $4.22,$212.41
+V3900000705,2025-09-04T14:21:00,Payment,Complete,repair,Omar Cruz,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000706,2025-09-05T08:02:00,Payment,Complete,HCP-20826,Andrew Roberts,Northpoint Appliance Repair,+ $316.79,- $6.12,$310.67
+V3900000707,2025-09-05T09:13:00,Payment,Complete,HCP-20835,Yuki King,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000708,2025-09-06T10:45:00,Payment,Complete,inv 20844,Amara Hall,Northpoint Appliance Repair,+ $645.39,- $12.36,$633.03
+V3900000709,2025-09-06T11:17:00,Payment,Complete,inv 20847,Carol Sanchez,Northpoint Appliance Repair,+ $172.24,- $3.37,$168.87
+V3900000710,2025-09-06T08:53:00,Payment,Complete,repair,Steven Mitchell,Northpoint Appliance Repair,+ $741.44,- $14.19,$727.25
+V3900000711,2025-09-08T11:58:00,Payment,Complete,HCP-20872,Brian Wright,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000712,2025-09-09T16:57:00,Payment,Complete,service call,Anthony Taylor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000713,2025-09-12T19:36:00,Payment,Complete,repair,Sarah Okafor,Northpoint Appliance Repair,+ $643.17,- $12.32,$630.85
+V3900000714,2025-09-10T12:19:00,Payment,Complete,HCP-20925,Anita Sanchez,Northpoint Appliance Repair,+ $471.42,- $9.06,$462.36
+V3900000715,2025-09-10T17:25:00,Payment,Complete,HCP-20926,Richard Rodriguez,Northpoint Appliance Repair,+ $319.17,- $6.16,$313.01
+V3900000716,2025-10-02T13:30:00,Payment,Complete,service call,Amara Hill,Northpoint Appliance Repair,+ $134.97,- $2.66,$132.31
+V3900000717,2025-09-12T09:49:00,Payment,Complete,HCP-20984,Nancy Rivera,Northpoint Appliance Repair,+ $441.03,- $8.48,$432.55
+V3900000718,2025-09-12T11:44:00,Payment,Complete,HCP-20991,Michelle Clark,Northpoint Appliance Repair,+ $469.94,- $9.03,$460.91
+V3900000719,2025-09-20T08:55:00,Payment,Complete,repair,Charles Harris,Northpoint Appliance Repair,+ $526.76,- $10.11,$516.65
+V3900000720,2025-09-13T08:08:00,Payment,Complete,repair,Daniel Lewis,Northpoint Appliance Repair,+ $549.54,- $10.54,$539.00
+V3900000721,2025-09-15T16:52:00,Payment,Complete,service call,Fatima Brown,Northpoint Appliance Repair,+ $467.07,- $8.97,$458.10
+V3900000722,2025-09-24T17:41:00,Payment,Complete,inv 21034,Matthew Martinez,Northpoint Appliance Repair,+ $405.86,- $7.81,$398.05
+V3900000723,2025-09-16T08:48:00,Payment,Complete,service call,Mark Smith,Northpoint Appliance Repair,+ $513.16,- $9.85,$503.31
+V3900000724,2025-09-16T18:41:00,Payment,Complete,repair,Carlos Young,Northpoint Appliance Repair,+ $606.42,- $11.62,$594.80
+V3900000725,2025-09-17T10:17:00,Payment,Complete,🔧 dryer fix,Ethan Thomas,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000726,2025-09-26T18:12:00,Payment,Complete,🔧 dryer fix,Mei Martinez,Northpoint Appliance Repair,+ $299.07,- $5.78,$293.29
+V3900000727,2025-09-18T12:30:00,Payment,Complete,HCP-21129,Michelle Brown,Northpoint Appliance Repair,+ $435.00,- $8.37,$426.63
+V3900000728,2025-09-28T19:31:00,Payment,Complete,repair,Raj Moore,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000729,2025-09-18T16:01:00,Payment,Complete,HCP-21142,Yuki Carter,Northpoint Appliance Repair,+ $582.92,- $11.18,$571.74
+V3900000730,2025-09-19T12:52:00,Payment,Complete,service call,Liam Lopez,Northpoint Appliance Repair,+ $495.16,- $9.51,$485.65
+V3900000731,2025-09-19T18:10:00,Payment,Complete,repair,Jennifer Mitchell,Northpoint Appliance Repair,+ $427.52,- $8.22,$419.30
+V3900000732,2025-10-19T08:46:00,Payment,Complete,🔧 dryer fix,Michael Chen,Northpoint Appliance Repair,+ $49.50,- $1.04,$48.46
+V3900000733,2025-09-19T18:48:00,Payment,Complete,service call,Betty Roberts,Northpoint Appliance Repair,+ $273.39,- $5.29,$268.10
+V3900000734,2025-09-25T16:31:00,Payment,Complete,repair,Joseph Allen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000735,2025-09-20T16:16:00,Payment,Complete,repair,Emily Anderson,Northpoint Appliance Repair,+ $402.91,- $7.76,$395.15
+V3900000736,2025-09-23T16:48:00,Payment,Complete,service call,Susan Chen,Northpoint Appliance Repair,+ $504.28,- $9.68,$494.60
+V3900000737,2025-09-24T11:44:00,Payment,Complete,service call,Patricia Miller,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000738,2025-09-30T12:04:00,Payment,Complete,🔧 dryer fix,Betty Martin,Northpoint Appliance Repair,+ $587.86,- $11.27,$576.59
+V3900000739,2025-09-24T18:02:00,Payment,Complete,service call,Tunde Flores,Northpoint Appliance Repair,+ $603.92,- $11.57,$592.35
+V3900000740,2025-09-24T13:44:00,Payment,Complete,🔧 dryer fix,Hiro Martin,Northpoint Appliance Repair,+ $347.11,- $6.70,$340.41
+V3900000741,2025-09-25T16:09:00,Payment,Complete,service call,Paul Robinson,Northpoint Appliance Repair,+ $372.49,- $7.18,$365.31
+V3900000742,2025-09-25T14:01:00,Payment,Complete,inv 21333,Mark Wilson,Northpoint Appliance Repair,+ $432.21,- $8.31,$423.90
+V3900000743,2025-09-25T14:52:00,Payment,Complete,HCP-21335,Daniel Young,Northpoint Appliance Repair,+ $138.87,- $2.74,$136.13
+V3900000744,2025-10-10T10:25:00,Payment,Complete,repair,Daniel Young,Northpoint Appliance Repair,+ $138.87,- $2.74,$136.13
+V3900000745,2025-10-04T14:56:00,Payment,Complete,🔧 dryer fix,David Hill,Northpoint Appliance Repair,+ $503.67,- $9.67,$494.00
+V3900000746,2025-09-27T15:40:00,Payment,Complete,service call,Karen Brown,Northpoint Appliance Repair,+ $562.75,- $10.79,$551.96
+V3900000747,2025-09-29T12:34:00,Payment,Complete,HCP-21387,Fatima Robinson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000748,2025-09-29T16:58:00,Payment,Complete,HCP-21393,Daniel Brown,Northpoint Appliance Repair,+ $476.67,- $9.16,$467.51
+V3900000749,2025-09-29T08:57:00,Payment,Complete,repair,Tunde Scott,Northpoint Appliance Repair,+ $372.59,- $7.18,$365.41
+V3900000750,2025-09-29T13:10:00,Payment,Complete,service call,Wei Lewis,Northpoint Appliance Repair,+ $474.81,- $9.12,$465.69
+V3900000751,2025-09-29T15:49:00,Payment,Complete,🔧 dryer fix,Anthony Moore,Northpoint Appliance Repair,+ $539.08,- $10.34,$528.74
+V3900000752,2025-09-29T15:42:00,Payment,Complete,🔧 dryer fix,Paul Moore,Northpoint Appliance Repair,+ $459.88,- $8.84,$451.04
+V3900000753,2025-09-30T08:03:00,Payment,Complete,HCP-21421,Anthony Allen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000754,2025-09-30T11:55:00,Payment,Complete,🔧 dryer fix,Anita Reyes,Northpoint Appliance Repair,+ $668.04,- $12.79,$655.25
+V3900000755,2025-10-01T10:27:00,Payment,Complete,repair,Liam Hall,Northpoint Appliance Repair,+ $346.64,- $6.69,$339.95
+V3900000756,2025-10-01T18:40:00,Payment,Complete,service call,Patricia Thomas,Northpoint Appliance Repair,+ $436.60,- $8.40,$428.20
+V3900000757,2025-10-01T13:01:00,Payment,Complete,🔧 dryer fix,Nancy Rivera,Northpoint Appliance Repair,+ $449.36,- $8.64,$440.72
+V3900000758,2025-10-02T14:43:00,Payment,Complete,repair,Joshua Davis,Northpoint Appliance Repair,+ $323.64,- $6.25,$317.39
+V3900000759,2025-10-02T17:37:00,Payment,Complete,repair,Matthew Chen,Northpoint Appliance Repair,+ $361.66,- $6.97,$354.69
+V3900000760,2025-10-02T18:31:00,Payment,Complete,repair,Sandra Tanaka,Northpoint Appliance Repair,+ $535.58,- $10.28,$525.30
+V3900000761,2025-10-04T16:44:00,Payment,Complete,repair,Anita Taylor,Northpoint Appliance Repair,+ $268.74,- $5.21,$263.53
+V3900000762,2025-10-06T16:41:00,Payment,Complete,HCP-21549,Charles Rodriguez,Northpoint Appliance Repair,+ $533.36,- $10.23,$523.13
+V3900000763,2025-10-06T12:37:00,Payment,Complete,service call,Emily Young,Northpoint Appliance Repair,+ $417.17,- $8.03,$409.14
+V3900000764,2025-10-06T14:21:00,Payment,Complete,HCP-21565,Omar Mitchell,Northpoint Appliance Repair,+ $349.37,- $6.74,$342.63
+V3900000765,2025-10-06T11:36:00,Payment,Complete,repair,Jessica Smith,Northpoint Appliance Repair,+ $309.46,- $5.98,$303.48
+V3900000766,2025-10-07T11:21:00,Payment,Complete,service call,Olivia Carter,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000767,2025-10-08T17:07:00,Payment,Complete,inv 21611,Kenneth Singh,Northpoint Appliance Repair,+ $896.70,- $17.14,$879.56
+V3900000768,2025-10-08T18:32:00,Payment,Complete,service call,Noah Rivera,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000769,2025-10-08T14:14:00,Payment,Complete,repair,Anthony Patel,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000770,2025-10-08T17:50:00,Payment,Complete,service call,Matthew Perez,Northpoint Appliance Repair,+ $348.53,- $6.72,$341.81
+V3900000771,2025-10-09T18:57:00,Payment,Complete,service call,Brian Gonzalez,Northpoint Appliance Repair,+ $564.42,- $10.82,$553.60
+V3900000772,2025-10-09T15:05:00,Payment,Complete,HCP-21655,Sofia Clark,Northpoint Appliance Repair,+ $314.66,- $6.08,$308.58
+V3900000773,2025-10-10T10:16:00,Payment,Complete,HCP-21663,Carlos King,Northpoint Appliance Repair,+ $364.72,- $7.03,$357.69
+V3900000774,2025-10-10T15:53:00,Payment,Complete,repair,Carol Campbell,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000775,2025-10-10T16:34:00,Payment,Complete,repair,Betty Allen,Northpoint Appliance Repair,+ $527.05,- $10.11,$516.94
+V3900000776,2025-10-11T10:42:00,Payment,Complete,repair,Hiro Jones,Northpoint Appliance Repair,+ $402.51,- $7.75,$394.76
+V3900000777,2025-10-11T19:25:00,Payment,Complete,🔧 dryer fix,Amara Johnson,Northpoint Appliance Repair,+ $567.10,- $10.87,$556.23
+V3900000778,2025-10-13T16:41:00,Payment,Complete,HCP-21719,Kevin Chen,Northpoint Appliance Repair,+ $567.07,- $10.87,$556.20
+V3900000779,2025-10-13T10:20:00,Payment,Complete,repair,Michael Wright,Northpoint Appliance Repair,+ $578.53,- $11.09,$567.44
+V3900000780,2025-10-13T17:47:00,Payment,Complete,repair,Ethan Haddad,Northpoint Appliance Repair,+ $268.14,- $5.19,$262.95
+V3900000781,2025-10-13T08:51:00,Payment,Complete,service call,Thomas Garcia,Northpoint Appliance Repair,+ $414.73,- $7.98,$406.75
+V3900000782,2025-10-13T13:35:00,Payment,Complete,inv 21738,Joseph Clark,Northpoint Appliance Repair,+ $399.65,- $7.69,$391.96
+V3900000783,2025-10-14T17:23:00,Payment,Complete,🔧 dryer fix,Paul Torres,Northpoint Appliance Repair,+ $375.65,- $7.24,$368.41
+V3900000784,2025-11-18T18:05:00,Payment,Complete,service call,Betty Carter,Northpoint Appliance Repair,+ $138.93,- $2.74,$136.19
+V3900000785,2025-10-15T10:22:00,Payment,Complete,service call,Steven Lopez,Northpoint Appliance Repair,+ $59.40,- $1.23,$58.17
+V3900000786,2025-10-15T18:31:00,Payment,Complete,repair,Raj Smith,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000787,2025-10-17T09:16:00,Payment,Complete,HCP-21838,Charles Patel,Northpoint Appliance Repair,+ $340.37,- $6.57,$333.80
+V3900000788,2025-10-17T13:09:00,Payment,Complete,service call,Yuki Green,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000789,2025-10-17T09:21:00,Payment,Complete,HCP-21855,Elizabeth Mitchell,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000790,2025-10-17T10:03:00,Payment,Complete,🔧 dryer fix,Joseph Hernandez,Northpoint Appliance Repair,+ $495.18,- $9.51,$485.67
+V3900000791,2025-10-20T09:18:00,Payment,Complete,HCP-21901,Daniel Taylor,Northpoint Appliance Repair,+ $402.45,- $7.75,$394.70
+V3900000792,2025-10-21T17:00:00,Payment,Complete,HCP-21935,Amara Tanaka,Northpoint Appliance Repair,+ $456.89,- $8.78,$448.11
+V3900000793,2025-10-22T14:25:00,Payment,Complete,HCP-21963,Betty Lopez,Northpoint Appliance Repair,+ $322.47,- $6.23,$316.24
+V3900000794,2025-10-23T13:34:00,Payment,Complete,🔧 dryer fix,Daniel Thomas,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000795,2025-10-26T09:13:00,Payment,Complete,🔧 dryer fix,Brian Singh,Northpoint Appliance Repair,+ $560.76,- $10.75,$550.01
+V3900000796,2025-10-23T19:00:00,Payment,Complete,repair,Mark Wilson,Northpoint Appliance Repair,+ $388.22,- $7.48,$380.74
+V3900000797,2025-10-24T14:43:00,Payment,Complete,HCP-22008,Olivia Smith,Northpoint Appliance Repair,+ $840.31,- $16.07,$824.24
+V3900000798,2025-10-24T18:02:00,Payment,Complete,service call,Jessica Wright,Northpoint Appliance Repair,+ $452.81,- $8.70,$444.11
+V3900000799,2025-11-17T09:24:00,Payment,Complete,service call,Anthony Sanchez,Northpoint Appliance Repair,+ $222.41,- $4.33,$218.08
+V3900000800,2025-10-27T19:35:00,Payment,Complete,HCP-22067,Thomas Sanchez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000801,2025-10-27T09:26:00,Payment,Complete,🔧 dryer fix,Charles Kowalski,Northpoint Appliance Repair,+ $370.24,- $7.13,$363.11
+V3900000802,2025-11-27T09:33:00,Payment,Complete,service call,Kenneth Kowalski,Northpoint Appliance Repair,+ $44.70,- $0.95,$43.75
+V3900000803,2025-10-27T09:52:00,Payment,Complete,🔧 dryer fix,Tunde Clark,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000804,2025-10-28T09:37:00,Payment,Complete,🔧 dryer fix,Karen Martinez,Northpoint Appliance Repair,+ $212.67,- $4.14,$208.53
+V3900000805,2025-10-28T16:26:00,Payment,Complete,HCP-22102,Lucia Taylor,Northpoint Appliance Repair,+ $391.36,- $7.54,$383.82
+V3900000806,2025-10-28T16:33:00,Payment,Complete,inv 22104,Ashley Jackson,Northpoint Appliance Repair,+ $316.63,- $6.12,$310.51
+V3900000807,2025-10-29T09:35:00,Payment,Complete,HCP-22114,Carlos Young,Northpoint Appliance Repair,+ $447.34,- $8.60,$438.74
+V3900000808,2025-10-29T18:06:00,Payment,Complete,HCP-22122,Jennifer Thompson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000809,2025-10-29T12:12:00,Payment,Complete,service call,Andrew Lopez,Northpoint Appliance Repair,+ $470.81,- $9.05,$461.76
+V3900000810,2025-10-30T16:09:00,Payment,Complete,repair,Robert Clark,Northpoint Appliance Repair,+ $532.19,- $10.21,$521.98
+V3900000811,2025-11-28T17:13:00,Payment,Complete,🔧 dryer fix,Thomas Sanchez,Northpoint Appliance Repair,+ $303.88,- $5.87,$298.01
+V3900000812,2025-11-03T18:20:00,Payment,Complete,repair,Noah Haddad,Northpoint Appliance Repair,+ $586.68,- $11.25,$575.43
+V3900000813,2025-11-03T14:39:00,Payment,Complete,HCP-22223,Donna Hernandez,Northpoint Appliance Repair,+ $406.54,- $7.82,$398.72
+V3900000814,2025-11-03T17:56:00,Payment,Complete,service call,Robert Moore,Northpoint Appliance Repair,+ $296.40,- $5.73,$290.67
+V3900000815,2025-11-09T12:06:00,Payment,Complete,🔧 dryer fix,Kevin Campbell,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000816,2025-11-09T14:55:00,Payment,Complete,repair,Robert Moore,Northpoint Appliance Repair,+ $627.76,- $12.03,$615.73
+V3900000817,2025-11-04T10:41:00,Payment,Complete,HCP-22255,Michelle Lopez,Northpoint Appliance Repair,+ $548.02,- $10.51,$537.51
+V3900000818,2025-11-12T19:27:00,Payment,Complete,🔧 dryer fix,Lucia Ramirez,Northpoint Appliance Repair,+ $528.88,- $10.15,$518.73
+V3900000819,2025-11-05T12:07:00,Payment,Complete,🔧 dryer fix,Mateo Garcia,Northpoint Appliance Repair,+ $368.22,- $7.10,$361.12
+V3900000820,2025-11-06T11:47:00,Payment,Complete,HCP-22328,Thomas Chen,Northpoint Appliance Repair,+ $591.98,- $11.35,$580.63
+V3900000821,2025-11-08T17:42:00,Payment,Complete,service call,Jennifer Haddad,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000822,2025-11-10T13:16:00,Payment,Complete,repair,Sarah Young,Northpoint Appliance Repair,+ $704.07,- $13.48,$690.59
+V3900000823,2025-11-10T08:12:00,Payment,Complete,repair,Wei Allen,Northpoint Appliance Repair,+ $418.97,- $8.06,$410.91
+V3900000824,2025-11-10T18:55:00,Payment,Complete,service call,Charles Allen,Northpoint Appliance Repair,+ $407.62,- $7.84,$399.78
+V3900000825,2025-11-10T09:08:00,Payment,Complete,repair,Amanda Robinson,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000826,2025-11-11T19:08:00,Payment,Complete,HCP-22472,Carlos Patel,Northpoint Appliance Repair,+ $504.84,- $9.69,$495.15
+V3900000827,2025-11-12T13:12:00,Payment,Complete,HCP-22490,Linda Davis,Northpoint Appliance Repair,+ $667.46,- $12.78,$654.68
+V3900000828,2025-11-12T15:11:00,Payment,Complete,🔧 dryer fix,Kevin Walker,Northpoint Appliance Repair,+ $324.24,- $6.26,$317.98
+V3900000829,2025-11-12T18:56:00,Payment,Complete,repair,William Okafor,Northpoint Appliance Repair,+ $446.34,- $8.58,$437.76
+V3900000830,2025-11-13T16:51:00,Payment,Complete,repair,Sandra Wright,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000831,2025-11-17T09:03:00,Payment,Complete,inv 22550,Maria Mitchell,Northpoint Appliance Repair,+ $409.49,- $7.88,$401.61
+V3900000832,2025-11-14T16:06:00,Payment,Complete,🔧 dryer fix,Jennifer Walker,Northpoint Appliance Repair,+ $381.90,- $7.36,$374.54
+V3900000833,2025-11-14T12:28:00,Payment,Complete,service call,Brian Robinson,Northpoint Appliance Repair,+ $535.78,- $10.28,$525.50
+V3900000834,2025-11-18T14:29:00,Payment,Complete,HCP-22630,Fatima Jackson,Northpoint Appliance Repair,+ $388.80,- $7.49,$381.31
+V3900000835,2025-11-26T19:03:00,Payment,Complete,inv 22688,Mei Brown,Northpoint Appliance Repair,+ $387.22,- $7.46,$379.76
+V3900000836,2025-11-19T13:00:00,Payment,Complete,HCP-22690,Steven Walker,Northpoint Appliance Repair,+ $463.95,- $8.92,$455.03
+V3900000837,2025-11-19T12:43:00,Payment,Complete,🔧 dryer fix,Lisa Gonzalez,Northpoint Appliance Repair,+ $499.25,- $9.59,$489.66
+V3900000838,2025-11-19T15:53:00,Payment,Complete,HCP-22704,Ashley Wright,Northpoint Appliance Repair,+ $309.65,- $5.98,$303.67
+V3900000839,2025-11-20T18:15:00,Payment,Complete,inv 22707,James Williams,Northpoint Appliance Repair,+ $275.62,- $5.34,$270.28
+V3900000840,2025-11-20T17:19:00,Payment,Complete,🔧 dryer fix,Noah Sanchez,Northpoint Appliance Repair,+ $474.87,- $9.12,$465.75
+V3900000841,2025-11-21T12:12:00,Payment,Complete,HCP-22741,Daniel Hernandez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000842,2025-11-21T10:35:00,Payment,Complete,HCP-22758,James Allen,Northpoint Appliance Repair,+ $373.45,- $7.20,$366.25
+V3900000843,2025-11-26T17:25:00,Payment,Complete,service call,Sandra Wilson,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000844,2025-12-04T18:00:00,Payment,Complete,HCP-22780,Carol Jones,Northpoint Appliance Repair,+ $356.91,- $6.88,$350.03
+V3900000845,2025-11-24T12:17:00,Payment,Complete,repair,Kevin Campbell,Northpoint Appliance Repair,+ $713.70,- $13.66,$700.04
+V3900000846,2025-11-25T16:03:00,Payment,Complete,repair,Thomas Jones,Northpoint Appliance Repair,+ $761.95,- $14.58,$747.37
+V3900000847,2025-11-25T19:40:00,Payment,Complete,service call,Patricia Miller,Northpoint Appliance Repair,+ $525.45,- $10.08,$515.37
+V3900000848,2025-12-06T18:14:00,Payment,Complete,repair,Nancy Perez,Northpoint Appliance Repair,+ $183.57,- $3.59,$179.98
+V3900000849,2025-11-26T13:56:00,Payment,Complete,HCP-22841,Anita Rivera,Northpoint Appliance Repair,+ $319.93,- $6.18,$313.75
+V3900000850,2025-11-26T09:20:00,Payment,Complete,service call,Elizabeth Okafor,Northpoint Appliance Repair,+ $399.78,- $7.70,$392.08
+V3900000851,2025-11-26T13:26:00,Payment,Complete,inv 22852,Elizabeth Williams,Northpoint Appliance Repair,+ $387.62,- $7.46,$380.16
+V3900000852,2025-11-28T19:33:00,Payment,Complete,service call,Linda Hill,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000853,2025-11-28T15:41:00,Payment,Complete,🔧 dryer fix,Carol Haddad,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000854,2025-12-13T12:11:00,Payment,Complete,repair,David Reyes,Northpoint Appliance Repair,+ $49.50,- $1.04,$48.46
+V3900000855,2025-11-29T11:50:00,Payment,Complete,repair,Raj Patel,Northpoint Appliance Repair,+ $519.10,- $9.96,$509.14
+V3900000856,2025-12-03T13:22:00,Payment,Complete,service call,Kevin Scott,Northpoint Appliance Repair,+ $240.15,- $4.66,$235.49
+V3900000857,2025-12-05T10:59:00,Payment,Complete,repair,Wei Miller,Northpoint Appliance Repair,+ $554.37,- $10.63,$543.74
+V3900000858,2025-12-05T16:59:00,Payment,Complete,inv 23036,Hiro Chen,Northpoint Appliance Repair,+ $664.21,- $12.72,$651.49
+V3900000859,2025-12-05T16:37:00,Payment,Complete,repair,Steven Perez,Northpoint Appliance Repair,+ $664.36,- $12.72,$651.64
+V3900000860,2025-12-06T09:26:00,Payment,Complete,service call,Jessica Wright,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000861,2025-12-06T16:35:00,Payment,Complete,repair,Michelle Cruz,Northpoint Appliance Repair,+ $390.10,- $7.51,$382.59
+V3900000862,2025-12-08T17:04:00,Payment,Complete,HCP-23075,Wei Green,Northpoint Appliance Repair,+ $438.09,- $8.42,$429.67
+V3900000863,2025-12-08T08:38:00,Payment,Complete,HCP-23093,Robert Williams,Northpoint Appliance Repair,+ $502.33,- $9.64,$492.69
+V3900000864,2025-12-08T14:16:00,Payment,Complete,🔧 dryer fix,Kevin Murphy,Northpoint Appliance Repair,+ $226.67,- $4.41,$222.26
+V3900000865,2025-12-08T10:51:00,Payment,Complete,HCP-23104,Joshua Young,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000866,2025-12-09T13:33:00,Payment,Complete,repair,Kenneth Smith,Northpoint Appliance Repair,+ $405.87,- $7.81,$398.06
+V3900000867,2025-12-09T12:52:00,Payment,Complete,repair,Raj Torres,Northpoint Appliance Repair,+ $303.70,- $5.87,$297.83
+V3900000868,2025-12-10T09:38:00,Payment,Complete,repair,Joshua Lopez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000869,2025-12-10T14:54:00,Payment,Complete,HCP-23146,Amara Scott,Northpoint Appliance Repair,+ $342.96,- $6.62,$336.34
+V3900000870,2025-12-11T18:11:00,Payment,Complete,repair,Nancy Perez,Northpoint Appliance Repair,+ $290.73,- $5.62,$285.11
+V3900000871,2025-12-18T14:24:00,Payment,Complete,HCP-23178,Kevin Nguyen,Northpoint Appliance Repair,+ $321.67,- $6.21,$315.46
+V3900000872,2025-12-15T09:36:00,Payment,Complete,HCP-23233,Nancy Allen,Northpoint Appliance Repair,+ $328.37,- $6.34,$322.03
+V3900000873,2025-12-17T10:14:00,Payment,Complete,service call,Brian Wilson,Northpoint Appliance Repair,+ $386.03,- $7.43,$378.60
+V3900000874,2025-12-17T10:55:00,Payment,Complete,repair,Susan Robinson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000875,2025-12-18T10:09:00,Payment,Complete,inv 23332,Wei Green,Northpoint Appliance Repair,+ $532.33,- $10.21,$522.12
+V3900000876,2025-12-19T19:02:00,Payment,Complete,🔧 dryer fix,Michelle Mitchell,Northpoint Appliance Repair,+ $366.22,- $7.06,$359.16
+V3900000877,2025-12-23T16:11:00,Payment,Complete,inv 23417,Brian Green,Northpoint Appliance Repair,+ $331.31,- $6.39,$324.92
+V3900000878,2025-12-23T16:18:00,Payment,Complete,repair,Carol Scott,Northpoint Appliance Repair,+ $398.88,- $7.68,$391.20
+V3900000879,2025-12-23T10:39:00,Payment,Complete,HCP-23453,Linda Brown,Northpoint Appliance Repair,+ $511.51,- $9.82,$501.69
+V3900000880,2025-12-24T15:01:00,Payment,Complete,service call,Yuki Okafor,Northpoint Appliance Repair,+ $388.26,- $7.48,$380.78
+V3900000881,2025-12-26T10:06:00,Payment,Complete,repair,Mei Martinez,Northpoint Appliance Repair,+ $441.28,- $8.48,$432.80
+V3900000882,2025-12-28T14:00:00,Payment,Complete,HCP-23535,Anita Thomas,Northpoint Appliance Repair,+ $286.85,- $5.55,$281.30
+V3900000883,2025-12-29T12:21:00,Payment,Complete,repair,Sandra Hill,Northpoint Appliance Repair,+ $319.10,- $6.16,$312.94
+V3900000884,2025-12-29T12:52:00,Payment,Complete,inv 23564,Carlos Moore,Northpoint Appliance Repair,+ $319.26,- $6.17,$313.09
+V3900000885,2025-12-30T18:23:00,Payment,Complete,🔧 dryer fix,Ethan Harris,Northpoint Appliance Repair,+ $427.71,- $8.23,$419.48
+V3900000886,2026-01-05T19:27:00,Payment,Complete,🔧 dryer fix,Charles Jackson,Northpoint Appliance Repair,+ $343.66,- $6.63,$337.03
+V3900000887,2025-12-30T19:24:00,Payment,Complete,service call,Jessica Perez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000888,2025-12-31T15:31:00,Payment,Complete,repair,Yuki Hernandez,Northpoint Appliance Repair,+ $558.02,- $10.70,$547.32
+V3900000889,2026-01-02T17:39:00,Payment,Complete,HCP-23644,Donna Lewis,Northpoint Appliance Repair,+ $389.93,- $7.51,$382.42
+V3900000890,2026-01-06T16:29:00,Payment,Complete,🔧 dryer fix,William Nguyen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000891,2026-01-06T15:08:00,Payment,Complete,service call,Patricia Williams,Northpoint Appliance Repair,+ $326.18,- $6.30,$319.88
+V3900000892,2026-01-08T13:35:00,Payment,Complete,HCP-23752,Karen Wright,Northpoint Appliance Repair,+ $886.90,- $16.95,$869.95
+V3900000893,2026-01-08T19:42:00,Payment,Complete,service call,Ava Murphy,Northpoint Appliance Repair,+ $314.41,- $6.07,$308.34
+V3900000894,2026-01-09T08:20:00,Payment,Complete,service call,Yuki Kowalski,Northpoint Appliance Repair,+ $499.55,- $9.59,$489.96
+V3900000895,2026-01-09T10:16:00,Payment,Complete,HCP-23795,Ashley Adams,Northpoint Appliance Repair,+ $492.82,- $9.46,$483.36
+V3900000896,2026-01-10T17:27:00,Payment,Complete,🔧 dryer fix,Thomas Scott,Northpoint Appliance Repair,+ $286.07,- $5.54,$280.53
+V3900000897,2026-01-12T10:01:00,Payment,Complete,service call,William Anderson,Northpoint Appliance Repair,+ $607.00,- $11.63,$595.37
+V3900000898,2026-01-14T08:22:00,Payment,Complete,repair,Jennifer Cruz,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000899,2026-01-14T11:44:00,Payment,Complete,repair,Sarah Thompson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000900,2026-01-14T08:23:00,Payment,Complete,inv 23894,Kenneth Williams,Northpoint Appliance Repair,+ $556.18,- $10.67,$545.51
+V3900000901,2026-01-15T10:23:00,Payment,Complete,service call,Olivia Haddad,Northpoint Appliance Repair,+ $437.33,- $8.41,$428.92
+V3900000902,2026-01-15T19:36:00,Payment,Complete,repair,Ashley Robinson,Northpoint Appliance Repair,+ $283.02,- $5.48,$277.54
+V3900000903,2026-01-16T09:15:00,Payment,Complete,🔧 dryer fix,Yuki Scott,Northpoint Appliance Repair,+ $765.69,- $14.65,$751.04
+V3900000904,2026-01-16T09:13:00,Payment,Complete,inv 23958,Raj Anderson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000905,2026-01-17T08:54:00,Payment,Complete,inv 23972,Jennifer Singh,Northpoint Appliance Repair,+ $428.32,- $8.24,$420.08
+V3900000906,2026-01-19T16:06:00,Payment,Complete,🔧 dryer fix,Wei Murphy,Northpoint Appliance Repair,+ $324.23,- $6.26,$317.97
+V3900000907,2026-01-20T13:21:00,Payment,Complete,repair,Sofia Singh,Northpoint Appliance Repair,+ $499.56,- $9.59,$489.97
+V3900000908,2026-01-20T11:32:00,Payment,Complete,repair,Linda Nelson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000909,2026-01-20T19:06:00,Payment,Complete,inv 24033,Tunde Thompson,Northpoint Appliance Repair,+ $463.45,- $8.91,$454.54
+V3900000910,2026-01-20T16:18:00,Payment,Complete,🔧 dryer fix,Raj Young,Northpoint Appliance Repair,+ $315.24,- $6.09,$309.15
+V3900000911,2026-01-21T10:09:00,Payment,Complete,HCP-24049,Kimberly Roberts,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000912,2026-01-21T10:07:00,Payment,Complete,repair,Patricia Miller,Northpoint Appliance Repair,+ $344.88,- $6.65,$338.23
+V3900000913,2026-01-21T12:21:00,Payment,Complete,inv 24052,Nancy Okafor,Northpoint Appliance Repair,+ $287.65,- $5.57,$282.08
+V3900000914,2026-01-21T18:21:00,Payment,Complete,HCP-24065,Karen Nelson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000915,2026-01-22T11:09:00,Payment,Complete,inv 24107,Paul Jones,Northpoint Appliance Repair,+ $382.24,- $7.36,$374.88
+V3900000916,2026-01-23T13:44:00,Payment,Complete,HCP-24115,Michael Hall,Northpoint Appliance Repair,+ $231.98,- $4.51,$227.47
+V3900000917,2026-01-23T11:13:00,Payment,Complete,service call,Sarah Miller,Northpoint Appliance Repair,+ $526.13,- $10.10,$516.03
+V3900000918,2026-01-24T11:36:00,Payment,Complete,service call,Karen Carter,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000919,2026-01-26T15:50:00,Payment,Complete,repair,Tunde Carter,Northpoint Appliance Repair,+ $317.67,- $6.14,$311.53
+V3900000920,2026-01-26T13:06:00,Payment,Complete,inv 24172,Karen Perez,Northpoint Appliance Repair,+ $380.21,- $7.32,$372.89
+V3900000921,2026-01-26T08:25:00,Payment,Complete,inv 24178,Tunde Baker,Northpoint Appliance Repair,+ $273.23,- $5.29,$267.94
+V3900000922,2026-01-27T09:45:00,Payment,Complete,HCP-24209,Omar Torres,Northpoint Appliance Repair,+ $465.55,- $8.95,$456.60
+V3900000923,2026-01-28T09:21:00,Payment,Complete,HCP-24218,Kenneth Tanaka,Northpoint Appliance Repair,+ $940.48,- $17.97,$922.51
+V3900000924,2026-02-06T14:51:00,Payment,Complete,HCP-24232,Liam White,Northpoint Appliance Repair,+ $209.42,- $4.08,$205.34
+V3900000925,2026-01-28T15:33:00,Payment,Complete,service call,Richard Flores,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000926,2026-01-29T16:14:00,Payment,Complete,service call,Amara Jackson,Northpoint Appliance Repair,+ $374.31,- $7.21,$367.10
+V3900000927,2026-01-29T16:27:00,Payment,Complete,service call,Olivia Taylor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000928,2026-01-29T11:05:00,Payment,Complete,HCP-24280,Sarah Sanchez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000929,2026-01-29T13:15:00,Payment,Complete,repair,Lucia Scott,Northpoint Appliance Repair,+ $408.80,- $7.87,$400.93
+V3900000930,2026-02-02T14:52:00,Payment,Complete,repair,Sofia Patel,Northpoint Appliance Repair,+ $371.84,- $7.16,$364.68
+V3900000931,2026-02-03T17:46:00,Payment,Complete,inv 24360,Elizabeth Cruz,Northpoint Appliance Repair,+ $492.55,- $9.46,$483.09
+V3900000932,2026-02-04T08:31:00,Payment,Complete,HCP-24394,Michael Davis,Northpoint Appliance Repair,+ $461.19,- $8.86,$452.33
+V3900000933,2026-02-05T13:07:00,Payment,Complete,service call,Matthew Gonzalez,Northpoint Appliance Repair,+ $428.78,- $8.25,$420.53
+V3900000934,2026-02-05T11:07:00,Payment,Complete,HCP-24407,Paul Chen,Northpoint Appliance Repair,+ $514.02,- $9.87,$504.15
+V3900000935,2026-02-05T08:44:00,Payment,Complete,repair,Brian Young,Northpoint Appliance Repair,+ $505.61,- $9.71,$495.90
+V3900000936,2026-02-06T11:15:00,Payment,Complete,repair,Michelle Thomas,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000937,2026-02-09T08:51:00,Payment,Complete,HCP-24462,Liam Torres,Northpoint Appliance Repair,+ $704.47,- $13.48,$690.99
+V3900000938,2026-02-09T11:06:00,Payment,Complete,repair,Mei Young,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000939,2026-02-09T17:16:00,Payment,Complete,repair,Tunde Mitchell,Northpoint Appliance Repair,+ $235.67,- $4.58,$231.09
+V3900000940,2026-02-09T19:30:00,Payment,Complete,🔧 dryer fix,Nancy Jones,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000941,2026-02-18T15:01:00,Payment,Complete,repair,Anita King,Northpoint Appliance Repair,+ $312.13,- $6.03,$306.10
+V3900000942,2026-02-16T10:07:00,Payment,Complete,repair,Ashley Wright,Northpoint Appliance Repair,+ $477.12,- $9.17,$467.95
+V3900000943,2026-02-10T19:48:00,Payment,Complete,HCP-24509,Ethan Rivera,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000944,2026-02-10T12:56:00,Payment,Complete,repair,Noah Miller,Northpoint Appliance Repair,+ $385.67,- $7.43,$378.24
+V3900000945,2026-02-10T16:52:00,Payment,Complete,repair,Linda Nelson,Northpoint Appliance Repair,+ $539.18,- $10.34,$528.84
+V3900000946,2026-02-11T09:56:00,Payment,Complete,repair,Brian Walker,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000947,2026-02-12T17:19:00,Payment,Complete,service call,Joshua King,Northpoint Appliance Repair,+ $432.64,- $8.32,$424.32
+V3900000948,2026-02-13T17:05:00,Payment,Complete,HCP-24612,Liam Wright,Northpoint Appliance Repair,+ $365.83,- $7.05,$358.78
+V3900000949,2026-03-09T09:15:00,Payment,Complete,service call,Charles Flores,Northpoint Appliance Repair,+ $135.44,- $2.67,$132.77
+V3900000950,2026-02-24T09:06:00,Payment,Complete,inv 24634,Wei Scott,Northpoint Appliance Repair,+ $579.65,- $11.11,$568.54
+V3900000951,2026-02-16T11:09:00,Payment,Complete,HCP-24650,Joseph Nguyen,Northpoint Appliance Repair,+ $310.73,- $6.00,$304.73
+V3900000952,2026-02-18T09:49:00,Payment,Complete,HCP-24704,Anthony Davis,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000953,2026-02-18T14:17:00,Payment,Complete,🔧 dryer fix,Tunde Okafor,Northpoint Appliance Repair,+ $862.46,- $16.49,$845.97
+V3900000954,2026-02-18T09:26:00,Payment,Complete,repair,Mark Lewis,Northpoint Appliance Repair,+ $488.58,- $9.38,$479.20
+V3900000955,2026-02-18T16:23:00,Payment,Complete,inv 24716,Joseph Perez,Northpoint Appliance Repair,+ $342.45,- $6.61,$335.84
+V3900000956,2026-03-16T12:27:00,Payment,Complete,🔧 dryer fix,Amanda Hall,Northpoint Appliance Repair,+ $129.96,- $2.57,$127.39
+V3900000957,2026-02-20T12:58:00,Payment,Complete,🔧 dryer fix,Michelle Johnson,Northpoint Appliance Repair,+ $442.24,- $8.50,$433.74
+V3900000958,2026-02-23T08:55:00,Payment,Complete,repair,Lisa Lopez,Northpoint Appliance Repair,+ $356.27,- $6.87,$349.40
+V3900000959,2026-02-23T13:11:00,Payment,Complete,HCP-24808,Carlos Moore,Northpoint Appliance Repair,+ $639.79,- $12.26,$627.53
+V3900000960,2026-03-01T10:37:00,Payment,Complete,service call,Ethan Johnson,Northpoint Appliance Repair,+ $345.84,- $6.67,$339.17
+V3900000961,2026-02-25T18:03:00,Payment,Complete,HCP-24868,Liam Wilson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000962,2026-02-26T15:48:00,Payment,Complete,🔧 dryer fix,Robert Hall,Northpoint Appliance Repair,+ $644.19,- $12.34,$631.85
+V3900000963,2026-02-27T11:17:00,Payment,Complete,repair,Richard Smith,Northpoint Appliance Repair,+ $588.36,- $11.28,$577.08
+V3900000964,2026-02-28T15:30:00,Payment,Complete,inv 24941,Robert Jackson,Northpoint Appliance Repair,+ $544.72,- $10.45,$534.27
+V3900000965,2026-03-02T12:07:00,Payment,Complete,🔧 dryer fix,Mateo Taylor,Northpoint Appliance Repair,+ $428.27,- $8.24,$420.03
+V3900000966,2026-03-07T10:00:00,Payment,Complete,repair,Yuki Taylor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000967,2026-03-03T15:50:00,Payment,Complete,repair,Susan Martin,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000968,2026-03-03T09:01:00,Payment,Complete,HCP-25017,Tunde Hill,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000969,2026-03-05T12:22:00,Payment,Complete,repair,Daniel Reyes,Northpoint Appliance Repair,+ $317.81,- $6.14,$311.67
+V3900000970,2026-03-05T15:05:00,Payment,Complete,service call,Wei Green,Northpoint Appliance Repair,+ $334.48,- $6.46,$328.02
+V3900000971,2026-03-06T19:42:00,Payment,Complete,🔧 dryer fix,Karen Kowalski,Northpoint Appliance Repair,+ $443.67,- $8.53,$435.14
+V3900000972,2026-03-06T10:57:00,Payment,Complete,HCP-25098,Jessica Tanaka,Northpoint Appliance Repair,+ $325.48,- $6.28,$319.20
+V3900000973,2026-03-07T10:15:00,Payment,Complete,repair,Liam Thomas,Northpoint Appliance Repair,+ $455.02,- $8.75,$446.27
+V3900000974,2026-03-07T13:37:00,Payment,Complete,🔧 dryer fix,Emily Adams,Northpoint Appliance Repair,+ $396.31,- $7.63,$388.68
+V3900000975,2026-03-09T18:08:00,Payment,Complete,🔧 dryer fix,Amanda Torres,Northpoint Appliance Repair,+ $445.10,- $8.56,$436.54
+V3900000976,2026-03-09T14:57:00,Payment,Complete,inv 25160,Patricia Jackson,Northpoint Appliance Repair,+ $400.60,- $7.71,$392.89
+V3900000977,2026-03-10T14:01:00,Payment,Complete,🔧 dryer fix,Sofia Murphy,Northpoint Appliance Repair,+ $329.68,- $6.36,$323.32
+V3900000978,2026-03-10T17:57:00,Payment,Complete,service call,Daniel Flores,Northpoint Appliance Repair,+ $503.19,- $9.66,$493.53
+V3900000979,2026-03-11T08:58:00,Payment,Complete,HCP-25203,Nancy Clark,Northpoint Appliance Repair,+ $371.19,- $7.15,$364.04
+V3900000980,2026-03-11T16:26:00,Payment,Complete,HCP-25214,Richard Young,Northpoint Appliance Repair,+ $443.51,- $8.53,$434.98
+V3900000981,2026-03-12T10:13:00,Payment,Complete,service call,Joshua Jackson,Northpoint Appliance Repair,+ $288.21,- $5.58,$282.63
+V3900000982,2026-03-12T12:43:00,Payment,Complete,repair,Ava Murphy,Northpoint Appliance Repair,+ $767.47,- $14.68,$752.79
+V3900000983,2026-03-12T15:33:00,Payment,Complete,🔧 dryer fix,Sandra Perez,Northpoint Appliance Repair,+ $265.41,- $5.14,$260.27
+V3900000984,2026-03-13T10:53:00,Payment,Complete,🔧 dryer fix,Steven Chen,Northpoint Appliance Repair,+ $443.71,- $8.53,$435.18
+V3900000985,2026-03-13T18:26:00,Payment,Complete,service call,James Young,Northpoint Appliance Repair,+ $598.21,- $11.47,$586.74
+V3900000986,2026-03-14T12:21:00,Payment,Complete,HCP-25305,Grace Flores,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000987,2026-03-14T12:44:00,Payment,Complete,repair,David Martinez,Northpoint Appliance Repair,+ $587.15,- $11.26,$575.89
+V3900000988,2026-03-17T14:08:00,Payment,Complete,🔧 dryer fix,Grace Harris,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000989,2026-03-17T08:51:00,Payment,Complete,HCP-25365,Thomas Thompson,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000990,2026-03-20T17:09:00,Payment,Complete,HCP-25377,Charles Cruz,Northpoint Appliance Repair,+ $811.67,- $15.52,$796.15
+V3900000991,2026-03-18T14:35:00,Payment,Complete,inv 25407,Kenneth Garcia,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000992,2026-03-30T14:51:00,Payment,Complete,service call,Linda Rivera,Northpoint Appliance Repair,+ $401.75,- $7.73,$394.02
+V3900000993,2026-03-21T15:31:00,Payment,Complete,repair,Ethan Clark,Northpoint Appliance Repair,+ $427.08,- $8.21,$418.87
+V3900000994,2026-03-28T14:33:00,Payment,Complete,🔧 dryer fix,Sarah Flores,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900000995,2026-03-23T08:32:00,Payment,Complete,inv 25515,Elizabeth Lee,Northpoint Appliance Repair,+ $267.01,- $5.17,$261.84
+V3900000996,2026-03-23T09:56:00,Payment,Complete,repair,Ashley Tanaka,Northpoint Appliance Repair,+ $339.76,- $6.56,$333.20
+V3900000997,2026-03-24T18:41:00,Payment,Complete,HCP-25533,Paul Johnson,Northpoint Appliance Repair,+ $639.64,- $12.25,$627.39
+V3900000998,2026-03-24T18:29:00,Payment,Complete,repair,William Allen,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900000999,2026-03-24T17:39:00,Payment,Complete,HCP-25541,Michelle Hall,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001000,2026-03-24T10:30:00,Payment,Complete,🔧 dryer fix,Patricia Gonzalez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001001,2026-04-01T13:05:00,Payment,Complete,service call,Carol Cruz,Northpoint Appliance Repair,+ $829.30,- $15.86,$813.44
+V3900001002,2026-03-25T08:21:00,Payment,Complete,service call,Donna Baker,Northpoint Appliance Repair,+ $395.07,- $7.61,$387.46
+V3900001003,2026-04-02T19:23:00,Payment,Complete,repair,Amara Johnson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001004,2026-03-28T16:15:00,Payment,Complete,service call,Matthew Williams,Northpoint Appliance Repair,+ $343.57,- $6.63,$336.94
+V3900001005,2026-03-27T14:56:00,Payment,Complete,HCP-25621,Emily Moore,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001006,2026-03-27T08:08:00,Payment,Complete,service call,Mei Mitchell,Northpoint Appliance Repair,+ $345.24,- $6.66,$338.58
+V3900001007,2026-04-04T08:57:00,Payment,Complete,service call,Grace Rivera,Northpoint Appliance Repair,+ $525.00,- $10.08,$514.92
+V3900001008,2026-03-28T09:53:00,Payment,Complete,HCP-25656,Carol Harris,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001009,2026-03-28T13:32:00,Payment,Complete,🔧 dryer fix,Jessica Hill,Northpoint Appliance Repair,+ $289.50,- $5.60,$283.90
+V3900001010,2026-03-30T10:29:00,Payment,Complete,🔧 dryer fix,Wei Sanchez,Northpoint Appliance Repair,+ $497.41,- $9.55,$487.86
+V3900001011,2026-03-30T08:09:00,Payment,Complete,🔧 dryer fix,Elizabeth Murphy,Northpoint Appliance Repair,+ $434.67,- $8.36,$426.31
+V3900001012,2026-03-30T15:42:00,Payment,Complete,inv 25705,Kenneth Lee,Northpoint Appliance Repair,+ $348.95,- $6.73,$342.22
+V3900001013,2026-03-31T12:14:00,Payment,Complete,🔧 dryer fix,Steven Thomas,Northpoint Appliance Repair,+ $365.17,- $7.04,$358.13
+V3900001014,2026-04-20T11:41:00,Payment,Complete,inv 25715,Steven Thomas,Northpoint Appliance Repair,+ $243.45,- $4.73,$238.72
+V3900001015,2026-04-08T12:16:00,Payment,Complete,🔧 dryer fix,Tunde Lopez,Northpoint Appliance Repair,+ $320.04,- $6.18,$313.86
+V3900001016,2026-04-01T11:27:00,Payment,Complete,HCP-25764,Kimberly Hernandez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001017,2026-04-02T19:01:00,Payment,Complete,🔧 dryer fix,Steven Tanaka,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001018,2026-04-03T11:47:00,Payment,Complete,service call,Carol Adams,Northpoint Appliance Repair,+ $401.22,- $7.72,$393.50
+V3900001019,2026-04-03T12:28:00,Payment,Complete,service call,James Williams,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001020,2026-04-04T10:44:00,Payment,Complete,HCP-25841,Mark Martin,Northpoint Appliance Repair,+ $361.31,- $6.96,$354.35
+V3900001021,2026-04-06T11:12:00,Payment,Complete,repair,Steven Murphy,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001022,2026-05-07T18:27:00,Payment,Complete,HCP-25880,Michelle Perez,Northpoint Appliance Repair,+ $82.70,- $1.67,$81.03
+V3900001023,2026-04-07T19:01:00,Payment,Complete,inv 25903,Jennifer Torres,Northpoint Appliance Repair,+ $625.80,- $11.99,$613.81
+V3900001024,2026-04-07T13:37:00,Payment,Complete,repair,Nancy Thompson,Northpoint Appliance Repair,+ $582.59,- $11.17,$571.42
+V3900001025,2026-04-08T18:07:00,Payment,Complete,🔧 dryer fix,Betty Hall,Northpoint Appliance Repair,+ $386.45,- $7.44,$379.01
+V3900001026,2026-04-08T13:17:00,Payment,Complete,repair,Anita Smith,Northpoint Appliance Repair,+ $613.06,- $11.75,$601.31
+V3900001027,2026-04-09T16:42:00,Payment,Complete,service call,Richard Flores,Northpoint Appliance Repair,+ $419.00,- $8.06,$410.94
+V3900001028,2026-04-10T10:50:00,Payment,Complete,repair,Ava Adams,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001029,2026-04-15T11:05:00,Payment,Complete,🔧 dryer fix,Patricia Kowalski,Northpoint Appliance Repair,+ $322.96,- $6.24,$316.72
+V3900001030,2026-04-10T09:28:00,Payment,Complete,inv 26021,Elizabeth Rivera,Northpoint Appliance Repair,+ $680.77,- $13.03,$667.74
+V3900001031,2026-04-10T11:47:00,Payment,Complete,inv 26029,Lucia Allen,Northpoint Appliance Repair,+ $263.81,- $5.11,$258.70
+V3900001032,2026-04-11T16:49:00,Payment,Complete,service call,Hiro Cruz,Northpoint Appliance Repair,+ $450.72,- $8.66,$442.06
+V3900001033,2026-04-11T14:17:00,Payment,Complete,service call,Michelle Reyes,Northpoint Appliance Repair,+ $769.48,- $14.72,$754.76
+V3900001034,2026-04-18T13:47:00,Payment,Complete,repair,Mark Cruz,Northpoint Appliance Repair,+ $396.74,- $7.64,$389.10
+V3900001035,2026-04-13T19:47:00,Payment,Complete,🔧 dryer fix,Mateo Robinson,Northpoint Appliance Repair,+ $278.23,- $5.39,$272.84
+V3900001036,2026-04-13T18:24:00,Payment,Complete,service call,William Harris,Northpoint Appliance Repair,+ $301.81,- $5.83,$295.98
+V3900001037,2026-04-13T09:55:00,Payment,Complete,HCP-26082,Betty Smith,Northpoint Appliance Repair,+ $750.21,- $14.35,$735.86
+V3900001038,2026-04-14T09:15:00,Payment,Complete,service call,Anthony Scott,Northpoint Appliance Repair,+ $476.62,- $9.16,$467.46
+V3900001039,2026-04-14T19:50:00,Payment,Complete,repair,Joseph Torres,Northpoint Appliance Repair,+ $310.47,- $6.00,$304.47
+V3900001040,2026-04-14T19:59:00,Payment,Complete,service call,Richard Campbell,Northpoint Appliance Repair,+ $755.27,- $14.45,$740.82
+V3900001041,2026-04-15T18:44:00,Payment,Complete,repair,Jessica Mitchell,Northpoint Appliance Repair,+ $411.84,- $7.92,$403.92
+V3900001042,2026-04-16T14:42:00,Payment,Complete,service call,Ashley Lee,Northpoint Appliance Repair,+ $347.50,- $6.70,$340.80
+V3900001043,2026-04-16T08:19:00,Payment,Complete,HCP-26180,Robert Lopez,Northpoint Appliance Repair,+ $410.33,- $7.90,$402.43
+V3900001044,2026-04-16T16:53:00,Payment,Complete,HCP-26192,Ava Anderson,Northpoint Appliance Repair,+ $632.72,- $12.12,$620.60
+V3900001045,2026-04-17T10:30:00,Payment,Complete,HCP-26207,Susan Chen,Northpoint Appliance Repair,+ $546.78,- $10.49,$536.29
+V3900001046,2026-04-17T14:29:00,Payment,Complete,repair,Ashley Walker,Northpoint Appliance Repair,+ $274.62,- $5.32,$269.30
+V3900001047,2026-05-08T18:17:00,Payment,Complete,service call,Jennifer Murphy,Northpoint Appliance Repair,+ $169.29,- $3.32,$165.97
+V3900001048,2026-04-20T18:47:00,Payment,Complete,repair,Grace Lee,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001049,2026-04-20T18:43:00,Payment,Complete,HCP-26282,Joseph White,Northpoint Appliance Repair,+ $283.92,- $5.49,$278.43
+V3900001050,2026-04-21T15:36:00,Payment,Complete,HCP-26285,Hiro Williams,Northpoint Appliance Repair,+ $452.69,- $8.70,$443.99
+V3900001051,2026-04-24T17:14:00,Payment,Complete,repair,Ava Kowalski,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001052,2026-04-21T19:48:00,Payment,Complete,repair,James Torres,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001053,2026-04-21T08:16:00,Payment,Complete,repair,Amanda Rodriguez,Northpoint Appliance Repair,+ $406.77,- $7.83,$398.94
+V3900001054,2026-04-21T11:12:00,Payment,Complete,HCP-26322,Carlos Green,Northpoint Appliance Repair,+ $300.34,- $5.81,$294.53
+V3900001055,2026-04-22T08:46:00,Payment,Complete,repair,Hiro Robinson,Northpoint Appliance Repair,+ $444.69,- $8.55,$436.14
+V3900001056,2026-04-22T10:39:00,Payment,Complete,HCP-26350,Yuki Rodriguez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001057,2026-04-23T18:44:00,Payment,Complete,service call,Emily Rodriguez,Northpoint Appliance Repair,+ $317.02,- $6.12,$310.90
+V3900001058,2026-04-23T16:18:00,Payment,Complete,repair,Andrew Martin,Northpoint Appliance Repair,+ $411.71,- $7.92,$403.79
+V3900001059,2026-04-23T18:21:00,Payment,Complete,repair,Emily Taylor,Northpoint Appliance Repair,+ $283.51,- $5.49,$278.02
+V3900001060,2026-04-23T18:06:00,Payment,Complete,HCP-26378,Mark Wright,Northpoint Appliance Repair,+ $793.12,- $15.17,$777.95
+V3900001061,2026-04-24T18:15:00,Payment,Complete,service call,Ava Mitchell,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001062,2026-04-27T16:34:00,Payment,Complete,inv 26444,Hiro Scott,Northpoint Appliance Repair,+ $340.41,- $6.57,$333.84
+V3900001063,2026-04-27T19:32:00,Payment,Complete,🔧 dryer fix,Hiro Brown,Northpoint Appliance Repair,+ $434.43,- $8.35,$426.08
+V3900001064,2026-04-27T09:18:00,Payment,Complete,service call,Lisa Carter,Northpoint Appliance Repair,+ $248.39,- $4.82,$243.57
+V3900001065,2026-05-26T13:54:00,Payment,Complete,repair,Maria Hall,Northpoint Appliance Repair,+ $200.28,- $3.91,$196.37
+V3900001066,2026-04-27T16:05:00,Payment,Complete,🔧 dryer fix,Mei Williams,Northpoint Appliance Repair,+ $424.25,- $8.16,$416.09
+V3900001067,2026-04-27T08:42:00,Payment,Complete,service call,Daniel Carter,Northpoint Appliance Repair,+ $346.80,- $6.69,$340.11
+V3900001068,2026-04-29T15:43:00,Payment,Complete,HCP-26517,William Scott,Northpoint Appliance Repair,+ $409.72,- $7.88,$401.84
+V3900001069,2026-04-29T19:15:00,Payment,Complete,HCP-26525,Brian Harris,Northpoint Appliance Repair,+ $322.42,- $6.23,$316.19
+V3900001070,2026-05-01T19:36:00,Payment,Complete,service call,Andrew Green,Northpoint Appliance Repair,+ $320.72,- $6.19,$314.53
+V3900001071,2026-04-30T13:50:00,Payment,Complete,service call,Mateo Roberts,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001072,2026-04-30T18:47:00,Payment,Complete,repair,Kenneth Clark,Northpoint Appliance Repair,+ $446.66,- $8.59,$438.07
+V3900001073,2026-05-01T13:39:00,Payment,Complete,HCP-26601,Lucia Miller,Northpoint Appliance Repair,+ $246.17,- $4.78,$241.39
+V3900001074,2026-05-09T16:02:00,Payment,Complete,HCP-26643,Raj Patel,Northpoint Appliance Repair,+ $416.81,- $8.02,$408.79
+V3900001075,2026-05-04T15:06:00,Payment,Complete,service call,Andrew Green,Northpoint Appliance Repair,+ $457.47,- $8.79,$448.68
+V3900001076,2026-05-04T15:45:00,Payment,Complete,service call,Linda Carter,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001077,2026-05-14T16:38:00,Payment,Complete,inv 26662,Grace Wright,Northpoint Appliance Repair,+ $660.45,- $12.65,$647.80
+V3900001078,2026-05-04T14:12:00,Payment,Complete,HCP-26666,Emily Harris,Northpoint Appliance Repair,+ $240.40,- $4.67,$235.73
+V3900001079,2026-05-04T10:24:00,Payment,Complete,HCP-26668,Mark Smith,Northpoint Appliance Repair,+ $675.64,- $12.94,$662.70
+V3900001080,2026-05-05T16:45:00,Payment,Complete,service call,Yuki Martin,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001081,2026-05-05T15:46:00,Payment,Complete,repair,Andrew Wright,Northpoint Appliance Repair,+ $254.35,- $4.93,$249.42
+V3900001082,2026-05-12T12:02:00,Payment,Complete,inv 26742,Joseph Green,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001083,2026-05-06T15:09:00,Payment,Complete,service call,Nancy Carter,Northpoint Appliance Repair,+ $262.11,- $5.08,$257.03
+V3900001084,2026-05-07T19:23:00,Payment,Complete,HCP-26777,Elizabeth Carter,Northpoint Appliance Repair,+ $430.11,- $8.27,$421.84
+V3900001085,2026-05-07T18:25:00,Payment,Complete,service call,Joshua Anderson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001086,2026-05-07T09:53:00,Payment,Complete,repair,Fatima Roberts,Northpoint Appliance Repair,+ $308.34,- $5.96,$302.38
+V3900001087,2026-05-09T15:24:00,Payment,Complete,repair,Lucia Ramirez,Northpoint Appliance Repair,+ $296.64,- $5.74,$290.90
+V3900001088,2026-05-12T11:28:00,Payment,Complete,🔧 dryer fix,Sandra Rivera,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001089,2026-05-21T11:14:00,Payment,Complete,HCP-26883,Carol Haddad,Northpoint Appliance Repair,+ $618.02,- $11.84,$606.18
+V3900001090,2026-05-12T17:52:00,Payment,Complete,service call,Susan Miller,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001091,2026-05-12T13:33:00,Payment,Complete,repair,Sandra Cruz,Northpoint Appliance Repair,+ $400.30,- $7.71,$392.59
+V3900001092,2026-05-12T11:15:00,Payment,Complete,repair,Amara Green,Northpoint Appliance Repair,+ $644.20,- $12.34,$631.86
+V3900001093,2026-05-12T09:02:00,Payment,Complete,HCP-26915,Nancy Hill,Northpoint Appliance Repair,+ $433.96,- $8.35,$425.61
+V3900001094,2026-05-13T10:40:00,Payment,Complete,inv 26947,Carol Jones,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001095,2026-05-13T19:44:00,Payment,Complete,service call,Hiro Nguyen,Northpoint Appliance Repair,+ $467.02,- $8.97,$458.05
+V3900001096,2026-05-14T12:40:00,Payment,Complete,repair,Sarah Rivera,Northpoint Appliance Repair,+ $288.79,- $5.59,$283.20
+V3900001097,2026-05-14T12:56:00,Payment,Complete,🔧 dryer fix,Kevin Thompson,Northpoint Appliance Repair,+ $432.63,- $8.32,$424.31
+V3900001098,2026-05-14T18:46:00,Payment,Complete,HCP-26986,Paul Carter,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001099,2026-05-15T10:53:00,Payment,Complete,inv 27001,Sofia Lewis,Northpoint Appliance Repair,+ $375.23,- $7.23,$368.00
+V3900001100,2026-05-15T09:49:00,Payment,Complete,repair,Linda Brown,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001101,2026-05-15T12:23:00,Payment,Complete,repair,Betty Moore,Northpoint Appliance Repair,+ $272.86,- $5.28,$267.58
+V3900001102,2026-05-16T12:56:00,Payment,Complete,service call,Lucia Torres,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001103,2026-05-16T12:36:00,Payment,Complete,HCP-27030,Kimberly Allen,Northpoint Appliance Repair,+ $548.65,- $10.52,$538.13
+V3900001104,2026-05-18T17:35:00,Payment,Complete,🔧 dryer fix,Robert Anderson,Northpoint Appliance Repair,+ $615.08,- $11.79,$603.29
+V3900001105,2026-05-18T08:49:00,Payment,Complete,HCP-27054,Noah Martin,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001106,2026-05-19T19:38:00,Payment,Complete,HCP-27071,Liam King,Northpoint Appliance Repair,+ $445.06,- $8.56,$436.50
+V3900001107,2026-05-20T16:41:00,Payment,Complete,HCP-27113,Sarah Chen,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001108,2026-05-20T13:22:00,Payment,Complete,🔧 dryer fix,Amanda Rodriguez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001109,2026-06-20T08:15:00,Payment,Complete,🔧 dryer fix,Anthony Torres,Northpoint Appliance Repair,+ $39.60,- $0.85,$38.75
+V3900001110,2026-05-21T17:45:00,Payment,Complete,🔧 dryer fix,Anthony Hall,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001111,2026-05-21T12:55:00,Payment,Complete,🔧 dryer fix,Joshua Green,Northpoint Appliance Repair,+ $326.23,- $6.30,$319.93
+V3900001112,2026-05-28T08:04:00,Payment,Complete,service call,Raj Hill,Northpoint Appliance Repair,+ $558.38,- $10.71,$547.67
+V3900001113,2026-05-22T12:41:00,Payment,Complete,repair,Richard Lee,Northpoint Appliance Repair,+ $485.24,- $9.32,$475.92
+V3900001114,2026-05-22T14:52:00,Payment,Complete,inv 27216,Fatima Mitchell,Northpoint Appliance Repair,+ $581.45,- $11.15,$570.30
+V3900001115,2026-05-23T17:13:00,Payment,Complete,inv 27259,Karen Miller,Northpoint Appliance Repair,+ $418.58,- $8.05,$410.53
+V3900001116,2026-05-26T10:24:00,Payment,Complete,service call,Susan Clark,Northpoint Appliance Repair,+ $344.70,- $6.65,$338.05
+V3900001117,2026-05-26T12:12:00,Payment,Complete,HCP-27315,Sarah Rodriguez,Northpoint Appliance Repair,+ $252.64,- $4.90,$247.74
+V3900001118,2026-05-26T16:44:00,Payment,Complete,🔧 dryer fix,Steven Lewis,Northpoint Appliance Repair,+ $279.69,- $5.41,$274.28
+V3900001119,2026-05-27T15:02:00,Payment,Complete,HCP-27353,Betty Carter,Northpoint Appliance Repair,+ $466.47,- $8.96,$457.51
+V3900001120,2026-05-27T18:39:00,Payment,Complete,repair,Grace Martinez,Northpoint Appliance Repair,+ $297.83,- $5.76,$292.07
+V3900001121,2026-05-28T14:14:00,Payment,Complete,service call,Mei Chen,Northpoint Appliance Repair,+ $436.43,- $8.39,$428.04
+V3900001122,2026-05-28T11:45:00,Payment,Complete,service call,Nancy Nguyen,Northpoint Appliance Repair,"+ $1,206.33",- $23.02,"$1,183.31"
+V3900001123,2026-05-28T12:56:00,Payment,Complete,repair,Joshua Torres,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001124,2026-05-28T10:47:00,Payment,Complete,repair,Sandra Kowalski,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001125,2026-05-28T16:26:00,Payment,Complete,HCP-27405,Olivia Flores,Northpoint Appliance Repair,+ $247.65,- $4.81,$242.84
+V3900001126,2026-05-28T09:40:00,Payment,Complete,service call,Mark Hernandez,Northpoint Appliance Repair,+ $937.48,- $17.91,$919.57
+V3900001127,2026-05-29T17:04:00,Payment,Complete,HCP-27436,Daniel Harris,Northpoint Appliance Repair,+ $416.32,- $8.01,$408.31
+V3900001128,2026-05-29T18:37:00,Payment,Complete,service call,Sarah Lewis,Northpoint Appliance Repair,+ $473.09,- $9.09,$464.00
+V3900001129,2026-06-05T14:08:00,Payment,Complete,HCP-27469,Anthony Martinez,Northpoint Appliance Repair,+ $387.43,- $7.46,$379.97
+V3900001130,2026-05-30T15:36:00,Payment,Complete,🔧 dryer fix,Lucia Torres,Northpoint Appliance Repair,+ $528.29,- $10.14,$518.15
+V3900001131,2026-06-01T13:06:00,Payment,Complete,HCP-27494,Ashley Lee,Northpoint Appliance Repair,+ $322.93,- $6.24,$316.69
+V3900001132,2026-06-01T12:22:00,Payment,Complete,inv 27497,Sandra Green,Northpoint Appliance Repair,+ $486.17,- $9.34,$476.83
+V3900001133,2026-06-01T18:44:00,Payment,Complete,service call,Susan Mitchell,Northpoint Appliance Repair,+ $311.74,- $6.02,$305.72
+V3900001134,2026-06-02T17:30:00,Payment,Complete,service call,Fatima Johnson,Northpoint Appliance Repair,+ $579.10,- $11.10,$568.00
+V3900001135,2026-06-02T16:14:00,Payment,Complete,service call,Grace Anderson,Northpoint Appliance Repair,+ $404.26,- $7.78,$396.48
+V3900001136,2026-06-03T11:22:00,Payment,Complete,service call,Anita Allen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001137,2026-06-03T15:32:00,Payment,Complete,🔧 dryer fix,Amara Haddad,Northpoint Appliance Repair,+ $700.59,- $13.41,$687.18
+V3900001138,2026-06-03T08:41:00,Payment,Complete,HCP-27603,Carlos Carter,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001139,2026-06-04T11:55:00,Payment,Complete,HCP-27646,Patricia White,Northpoint Appliance Repair,+ $851.25,- $16.27,$834.98
+V3900001140,2026-06-04T13:36:00,Payment,Complete,repair,David Thompson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001141,2026-06-05T09:37:00,Payment,Complete,repair,Lisa Murphy,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001142,2026-06-05T17:59:00,Payment,Complete,service call,Carol Baker,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001143,2026-06-24T12:56:00,Payment,Complete,repair,Donna Cruz,Northpoint Appliance Repair,+ $205.41,- $4.00,$201.41
+V3900001144,2026-06-13T09:15:00,Payment,Complete,service call,Daniel Roberts,Northpoint Appliance Repair,+ $613.56,- $11.76,$601.80
+V3900001145,2026-06-05T16:34:00,Payment,Complete,repair,Karen Miller,Northpoint Appliance Repair,+ $905.54,- $17.31,$888.23
+V3900001146,2026-06-08T17:02:00,Payment,Complete,service call,Kevin Jackson,Northpoint Appliance Repair,+ $603.14,- $11.56,$591.58
+V3900001147,2026-06-08T14:08:00,Payment,Complete,HCP-27752,Tunde Okafor,Northpoint Appliance Repair,+ $306.42,- $5.92,$300.50
+V3900001148,2026-06-09T18:21:00,Payment,Complete,HCP-27794,Mark Torres,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001149,2026-06-10T12:26:00,Payment,Complete,repair,Amara Rodriguez,Northpoint Appliance Repair,+ $437.91,- $8.42,$429.49
+V3900001150,2026-06-10T11:47:00,Payment,Complete,HCP-27815,Joshua Thomas,Northpoint Appliance Repair,+ $626.16,- $12.00,$614.16
+V3900001151,2026-06-10T19:32:00,Payment,Complete,HCP-27818,David Roberts,Northpoint Appliance Repair,+ $405.26,- $7.80,$397.46
+V3900001152,2026-06-15T12:02:00,Payment,Complete,inv 27845,Lisa Nelson,Northpoint Appliance Repair,+ $465.87,- $8.95,$456.92
+V3900001153,2026-06-11T13:35:00,Payment,Complete,HCP-27852,Elizabeth Tanaka,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001154,2026-06-11T15:52:00,Payment,Complete,repair,Mateo Clark,Northpoint Appliance Repair,+ $268.57,- $5.20,$263.37
+V3900001155,2026-06-13T12:30:00,Payment,Complete,HCP-27878,Daniel Reyes,Northpoint Appliance Repair,+ $284.39,- $5.50,$278.89
+V3900001156,2026-06-12T09:48:00,Payment,Complete,HCP-27885,Lucia Okafor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001157,2026-06-12T09:44:00,Payment,Complete,inv 27896,Mei Lopez,Northpoint Appliance Repair,+ $526.79,- $10.11,$516.68
+V3900001158,2026-06-26T10:41:00,Payment,Complete,🔧 dryer fix,Robert Robinson,Northpoint Appliance Repair,+ $128.40,- $2.54,$125.86
+V3900001159,2026-06-12T14:09:00,Payment,Complete,repair,Tunde King,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001160,2026-06-13T12:21:00,Payment,Complete,repair,Amara Williams,Northpoint Appliance Repair,+ $348.79,- $6.73,$342.06
+V3900001161,2026-06-13T13:41:00,Payment,Complete,repair,Amanda Rodriguez,Northpoint Appliance Repair,+ $425.63,- $8.19,$417.44
+V3900001162,2026-06-13T17:40:00,Payment,Complete,🔧 dryer fix,Lucia White,Northpoint Appliance Repair,+ $294.71,- $5.70,$289.01
+V3900001163,2026-06-15T19:59:00,Payment,Complete,repair,Anita Walker,Northpoint Appliance Repair,+ $461.34,- $8.87,$452.47
+V3900001164,2026-06-15T08:02:00,Payment,Complete,repair,Wei Jones,Northpoint Appliance Repair,+ $447.26,- $8.60,$438.66
+V3900001165,2026-06-22T08:17:00,Payment,Complete,inv 27968,Wei Jones,Northpoint Appliance Repair,+ $447.25,- $8.60,$438.65
+V3900001166,2026-06-16T12:15:00,Payment,Complete,HCP-27994,Ava Clark,Northpoint Appliance Repair,+ $339.49,- $6.55,$332.94
+V3900001167,2026-06-16T18:47:00,Payment,Complete,HCP-28041,Sandra Ramirez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001168,2026-06-17T17:23:00,Payment,Complete,repair,Michael Lee,Northpoint Appliance Repair,+ $409.61,- $7.88,$401.73
+V3900001169,2026-06-17T14:33:00,Payment,Complete,service call,Carol Nguyen,Northpoint Appliance Repair,+ $403.91,- $7.77,$396.14
+V3900001170,2026-06-18T16:40:00,Payment,Complete,repair,Susan King,Northpoint Appliance Repair,+ $303.58,- $5.87,$297.71
+V3900001171,2026-06-18T18:52:00,Payment,Complete,🔧 dryer fix,Michelle Roberts,Northpoint Appliance Repair,+ $665.17,- $12.74,$652.43
+V3900001172,2026-06-18T11:43:00,Payment,Complete,repair,Maria Cruz,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001173,2026-06-19T18:59:00,Payment,Complete,🔧 dryer fix,Betty Scott,Northpoint Appliance Repair,+ $343.56,- $6.63,$336.93
+V3900001174,2026-06-21T08:11:00,Payment,Complete,repair,Mei Lewis,Northpoint Appliance Repair,+ $561.57,- $10.77,$550.80
+V3900001175,2026-06-20T14:36:00,Payment,Complete,HCP-28169,Richard Chen,Northpoint Appliance Repair,+ $292.94,- $5.67,$287.27
+V3900001176,2026-06-22T11:36:00,Payment,Complete,HCP-28207,Fatima Wright,Northpoint Appliance Repair,+ $561.46,- $10.77,$550.69
+V3900001177,2026-06-23T13:12:00,Payment,Complete,service call,Paul Moore,Northpoint Appliance Repair,+ $423.34,- $8.14,$415.20
+V3900001178,2026-06-24T10:32:00,Payment,Complete,service call,Betty Scott,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001179,2026-06-24T11:29:00,Payment,Complete,HCP-28276,Michelle Garcia,Northpoint Appliance Repair,+ $283.88,- $5.49,$278.39
+V3900001180,2026-07-04T12:11:00,Payment,Complete,repair,David Wilson,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001181,2026-06-25T08:17:00,Payment,Complete,repair,Olivia Taylor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001182,2026-06-26T10:22:00,Payment,Complete,🔧 dryer fix,Carol Wilson,Northpoint Appliance Repair,+ $619.66,- $11.87,$607.79
+V3900001183,2026-07-06T13:07:00,Payment,Complete,HCP-28407,Anita Brown,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001184,2026-06-29T12:04:00,Payment,Complete,HCP-28413,Betty Lopez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001185,2026-07-01T14:08:00,Payment,Complete,repair,Mei Wilson,Northpoint Appliance Repair,+ $468.82,- $9.01,$459.81
+V3900001186,2026-06-30T17:14:00,Payment,Complete,🔧 dryer fix,Maria Murphy,Northpoint Appliance Repair,+ $499.10,- $9.58,$489.52
+V3900001187,2026-06-30T17:33:00,Payment,Complete,repair,Kenneth Smith,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001188,2026-06-30T12:50:00,Payment,Complete,repair,Michelle Walker,Northpoint Appliance Repair,+ $783.14,- $14.98,$768.16
+V3900001189,2026-06-30T14:53:00,Payment,Complete,repair,Jessica Anderson,Northpoint Appliance Repair,+ $384.55,- $7.41,$377.14
+V3900001190,2026-07-01T13:06:00,Payment,Complete,repair,Ashley Jackson,Northpoint Appliance Repair,+ $235.53,- $4.58,$230.95
+V3900001191,2026-07-01T09:38:00,Payment,Complete,HCP-28515,Kimberly Baker,Northpoint Appliance Repair,+ $438.43,- $8.43,$430.00
+V3900001192,2026-07-01T19:09:00,Payment,Complete,inv 28531,Ashley Rodriguez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001193,2026-07-02T08:01:00,Payment,Complete,repair,Hiro Okafor,Northpoint Appliance Repair,"+ $1,056.51",- $20.17,"$1,036.34"
+V3900001194,2026-07-02T11:51:00,Payment,Complete,HCP-28584,Karen Lee,Northpoint Appliance Repair,+ $464.63,- $8.93,$455.70
+V3900001195,2026-07-03T13:18:00,Payment,Complete,HCP-28594,Jennifer Chen,Northpoint Appliance Repair,+ $711.80,- $13.62,$698.18
+V3900001196,2026-07-03T11:30:00,Payment,Complete,service call,Susan Wilson,Northpoint Appliance Repair,+ $251.47,- $4.88,$246.59
+V3900001197,2026-07-03T13:57:00,Payment,Complete,🔧 dryer fix,Raj Davis,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001198,2026-07-03T09:02:00,Payment,Complete,repair,Brian Nelson,Northpoint Appliance Repair,+ $245.74,- $4.77,$240.97
+V3900001199,2026-07-03T12:51:00,Payment,Complete,service call,Elizabeth Williams,Northpoint Appliance Repair,+ $365.94,- $7.05,$358.89
+V3900001200,2026-07-03T08:46:00,Payment,Complete,inv 28616,Amara White,Northpoint Appliance Repair,+ $584.34,- $11.20,$573.14
+V3900001201,2026-07-06T19:01:00,Payment,Complete,repair,Paul Baker,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001202,2026-07-06T09:46:00,Payment,Complete,service call,Jessica Mitchell,Northpoint Appliance Repair,+ $447.96,- $8.61,$439.35
+V3900001203,2026-07-06T13:52:00,Payment,Complete,repair,Michael Anderson,Northpoint Appliance Repair,+ $886.92,- $16.95,$869.97
+V3900001204,2026-07-07T11:52:00,Payment,Complete,🔧 dryer fix,Maria Hill,Northpoint Appliance Repair,+ $525.48,- $10.08,$515.40
+V3900001205,2026-07-07T17:00:00,Payment,Complete,HCP-28694,Fatima Smith,Northpoint Appliance Repair,+ $250.75,- $4.86,$245.89
+V3900001206,2026-07-13T17:09:00,Payment,Complete,repair,Yuki Kowalski,Northpoint Appliance Repair,+ $235.81,- $4.58,$231.23
+V3900001207,2026-07-08T12:29:00,Payment,Complete,repair,Patricia Martinez,Northpoint Appliance Repair,+ $870.48,- $16.64,$853.84
+V3900001208,2026-07-08T12:24:00,Payment,Complete,HCP-28730,James Baker,Northpoint Appliance Repair,+ $298.49,- $5.77,$292.72
+V3900001209,2026-07-09T19:04:00,Payment,Complete,repair,Karen Harris,Northpoint Appliance Repair,+ $437.63,- $8.41,$429.22
+V3900001210,2026-08-01T09:26:00,Payment,Complete,repair,Wei Jones,Northpoint Appliance Repair,+ $163.34,- $3.20,$160.14
+V3900001211,2026-07-11T10:36:00,Payment,Complete,🔧 dryer fix,Carlos Torres,Northpoint Appliance Repair,+ $607.30,- $11.64,$595.66
+V3900001212,2026-07-13T13:12:00,Payment,Complete,repair,Patricia Martinez,Northpoint Appliance Repair,+ $571.54,- $10.96,$560.58
+V3900001213,2026-07-13T12:52:00,Payment,Complete,HCP-28895,Mark Rivera,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001214,2026-07-16T19:28:00,Payment,Complete,🔧 dryer fix,Karen Nguyen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001215,2026-07-14T18:05:00,Payment,Complete,HCP-28907,Daniel Jackson,Northpoint Appliance Repair,+ $335.31,- $6.47,$328.84
+V3900001216,2026-07-14T17:52:00,Payment,Complete,service call,Steven Wright,Northpoint Appliance Repair,+ $404.07,- $7.78,$396.29
+V3900001217,2026-08-01T13:12:00,Payment,Complete,inv 28938,Amanda Mitchell,Northpoint Appliance Repair,+ $49.50,- $1.04,$48.46
+V3900001218,2026-07-15T09:58:00,Payment,Complete,HCP-28957,Yuki Lopez,Northpoint Appliance Repair,+ $559.51,- $10.73,$548.78
+V3900001219,2026-07-15T09:49:00,Payment,Complete,HCP-28958,Anita Tanaka,Northpoint Appliance Repair,+ $461.14,- $8.86,$452.28
+V3900001220,2026-07-17T18:43:00,Payment,Complete,HCP-29011,Jessica Cruz,Northpoint Appliance Repair,+ $307.26,- $5.94,$301.32
+V3900001221,2026-07-17T15:37:00,Payment,Complete,HCP-29040,Linda Robinson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001222,2026-07-17T08:25:00,Payment,Complete,HCP-29056,Donna Scott,Northpoint Appliance Repair,+ $466.95,- $8.97,$457.98
+V3900001223,2026-07-22T11:29:00,Payment,Complete,🔧 dryer fix,Noah Hall,Northpoint Appliance Repair,+ $475.00,- $9.13,$465.87
+V3900001224,2026-07-18T11:04:00,Payment,Complete,HCP-29084,David Lopez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001225,2026-07-21T15:06:00,Payment,Complete,repair,Richard Roberts,Northpoint Appliance Repair,+ $647.29,- $12.40,$634.89
+V3900001226,2026-07-21T18:50:00,Payment,Complete,HCP-29155,Maria Green,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001227,2026-07-22T15:08:00,Payment,Complete,🔧 dryer fix,Robert Allen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001228,2026-07-22T17:18:00,Payment,Complete,inv 29184,Paul Thomas,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001229,2026-07-22T14:12:00,Payment,Complete,inv 29185,Mei Patel,Northpoint Appliance Repair,+ $237.36,- $4.61,$232.75
+V3900001230,2026-07-22T18:13:00,Payment,Complete,repair,Robert Roberts,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001231,2026-07-22T12:00:00,Payment,Complete,inv 29194,Olivia Haddad,Northpoint Appliance Repair,"+ $1,220.51",- $23.29,"$1,197.22"
+V3900001232,2026-07-23T19:50:00,Payment,Complete,🔧 dryer fix,Anthony Lewis,Northpoint Appliance Repair,+ $230.04,- $4.47,$225.57
+V3900001233,2026-07-23T19:19:00,Payment,Complete,🔧 dryer fix,Nancy Flores,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001234,2026-07-24T13:56:00,Payment,Complete,repair,Grace Miller,Northpoint Appliance Repair,+ $379.07,- $7.30,$371.77
+V3900001235,2026-07-24T11:46:00,Payment,Complete,HCP-29298,Karen Rodriguez,Northpoint Appliance Repair,+ $434.62,- $8.36,$426.26
+V3900001236,2026-08-06T09:19:00,Payment,Complete,🔧 dryer fix,Nancy Thomas,Northpoint Appliance Repair,+ $231.70,- $4.50,$227.20
+V3900001237,2026-07-24T18:35:00,Payment,Complete,service call,Sandra Baker,Northpoint Appliance Repair,+ $244.39,- $4.74,$239.65
+V3900001238,2026-07-24T18:25:00,Payment,Complete,inv 29305,Mark Hall,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001239,2026-07-24T08:17:00,Payment,Complete,HCP-29306,Amanda Nguyen,Northpoint Appliance Repair,+ $356.76,- $6.88,$349.88
+V3900001240,2026-07-24T14:37:00,Payment,Complete,service call,Noah Adams,Northpoint Appliance Repair,+ $230.58,- $4.48,$226.10
+V3900001241,2026-07-29T11:46:00,Payment,Complete,repair,Robert Patel,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001242,2026-08-04T12:11:00,Payment,Complete,HCP-29422,Amanda Young,Northpoint Appliance Repair,+ $236.26,- $4.59,$231.67
+V3900001243,2026-07-29T15:59:00,Payment,Complete,service call,Robert Singh,Northpoint Appliance Repair,+ $260.13,- $5.04,$255.09
+V3900001244,2026-07-29T14:45:00,Payment,Complete,HCP-29434,Sofia Wright,Northpoint Appliance Repair,+ $559.85,- $10.74,$549.11
+V3900001245,2026-07-29T08:51:00,Payment,Complete,HCP-29440,Susan Kowalski,Northpoint Appliance Repair,+ $389.45,- $7.50,$381.95
+V3900001246,2026-07-29T17:15:00,Payment,Complete,service call,Olivia White,Northpoint Appliance Repair,+ $294.73,- $5.70,$289.03
+V3900001247,2026-07-30T16:01:00,Payment,Complete,🔧 dryer fix,Karen Lee,Northpoint Appliance Repair,+ $432.52,- $8.32,$424.20
+V3900001248,2026-07-30T09:55:00,Payment,Complete,HCP-29482,Kimberly Moore,Northpoint Appliance Repair,+ $420.60,- $8.09,$412.51
+V3900001249,2026-08-16T18:55:00,Payment,Complete,repair,Robert Ramirez,Northpoint Appliance Repair,+ $262.96,- $5.10,$257.86
+V3900001250,2026-07-30T19:31:00,Payment,Complete,service call,Anthony Ramirez,Northpoint Appliance Repair,+ $398.45,- $7.67,$390.78
+V3900001251,2026-08-03T14:49:00,Payment,Complete,repair,David Perez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001252,2026-09-01T10:20:00,Payment,Complete,HCP-29581,Lisa Allen,Northpoint Appliance Repair,+ $258.98,- $5.02,$253.96
+V3900001253,2026-08-04T16:32:00,Payment,Complete,HCP-29612,Ava Flores,Northpoint Appliance Repair,+ $352.99,- $6.81,$346.18
+V3900001254,2026-08-04T16:56:00,Payment,Complete,service call,Brian Williams,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001255,2026-08-04T19:39:00,Payment,Complete,HCP-29627,Hiro Singh,Northpoint Appliance Repair,+ $358.27,- $6.91,$351.36
+V3900001256,2026-08-05T18:52:00,Payment,Complete,inv 29640,Raj Moore,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001257,2026-08-04T11:57:00,Payment,Complete,HCP-29642,Daniel Carter,Northpoint Appliance Repair,+ $583.78,- $11.19,$572.59
+V3900001258,2026-08-05T13:13:00,Payment,Complete,inv 29654,Carlos Davis,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001259,2026-08-24T15:00:00,Payment,Complete,service call,Maria Garcia,Northpoint Appliance Repair,+ $275.97,- $5.34,$270.63
+V3900001260,2026-08-05T13:42:00,Payment,Complete,repair,Jennifer Okafor,Northpoint Appliance Repair,+ $291.36,- $5.64,$285.72
+V3900001261,2026-08-06T14:39:00,Payment,Complete,HCP-29721,Olivia Adams,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001262,2026-08-07T16:14:00,Payment,Complete,HCP-29776,Amara Lee,Northpoint Appliance Repair,+ $462.89,- $8.89,$454.00
+V3900001263,2026-08-10T08:22:00,Payment,Complete,🔧 dryer fix,Andrew Ramirez,Northpoint Appliance Repair,+ $481.12,- $9.24,$471.88
+V3900001264,2026-08-22T08:22:00,Payment,Complete,HCP-29845,Amanda Patel,Northpoint Appliance Repair,+ $233.55,- $4.54,$229.01
+V3900001265,2026-08-11T13:04:00,Payment,Complete,HCP-29858,Tunde Kowalski,Northpoint Appliance Repair,+ $615.65,- $11.80,$603.85
+V3900001266,2026-08-28T18:13:00,Payment,Complete,service call,Charles Williams,Northpoint Appliance Repair,+ $29.70,- $0.66,$29.04
+V3900001267,2026-08-13T08:11:00,Payment,Complete,HCP-29941,Mei Martin,Northpoint Appliance Repair,+ $321.25,- $6.20,$315.05
+V3900001268,2026-08-18T16:03:00,Payment,Complete,HCP-29968,Donna Lee,Northpoint Appliance Repair,+ $645.39,- $12.36,$633.03
+V3900001269,2026-08-14T15:10:00,Payment,Complete,HCP-29969,Brian Okafor,Northpoint Appliance Repair,+ $612.87,- $11.74,$601.13
+V3900001270,2026-08-14T12:40:00,Payment,Complete,repair,Liam Reyes,Northpoint Appliance Repair,+ $399.66,- $7.69,$391.97
+V3900001271,2026-08-14T11:41:00,Payment,Complete,repair,Tunde Smith,Northpoint Appliance Repair,+ $279.74,- $5.42,$274.32
+V3900001272,2026-08-14T12:51:00,Payment,Complete,🔧 dryer fix,Maria Miller,Northpoint Appliance Repair,+ $391.62,- $7.54,$384.08
+V3900001273,2026-08-15T08:35:00,Payment,Complete,HCP-30026,Jessica White,Northpoint Appliance Repair,+ $414.01,- $7.97,$406.04
+V3900001274,2026-08-15T18:59:00,Payment,Complete,HCP-30041,Carol Robinson,Northpoint Appliance Repair,+ $477.57,- $9.17,$468.40
+V3900001275,2026-08-17T19:00:00,Payment,Complete,inv 30055,Fatima Okafor,Northpoint Appliance Repair,+ $251.53,- $4.88,$246.65
+V3900001276,2026-08-18T11:24:00,Payment,Complete,HCP-30086,Amanda Thompson,Northpoint Appliance Repair,+ $770.06,- $14.73,$755.33
+V3900001277,2026-08-18T10:45:00,Payment,Complete,repair,Karen Lee,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001278,2026-08-18T16:58:00,Payment,Complete,🔧 dryer fix,Ethan Thompson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001279,2026-09-10T11:36:00,Payment,Complete,service call,Lucia Ramirez,Northpoint Appliance Repair,+ $96.83,- $1.94,$94.89
+V3900001280,2026-08-19T08:15:00,Payment,Complete,🔧 dryer fix,Charles Davis,Northpoint Appliance Repair,+ $293.62,- $5.68,$287.94
+V3900001281,2026-08-19T14:53:00,Payment,Complete,repair,Robert Clark,Northpoint Appliance Repair,+ $267.96,- $5.19,$262.77
+V3900001282,2026-08-19T17:51:00,Payment,Complete,HCP-30144,Daniel Brown,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001283,2026-08-19T15:56:00,Payment,Complete,HCP-30155,David White,Northpoint Appliance Repair,+ $682.93,- $13.08,$669.85
+V3900001284,2026-08-19T11:50:00,Payment,Complete,🔧 dryer fix,Carlos Lewis,Northpoint Appliance Repair,+ $388.42,- $7.48,$380.94
+V3900001285,2026-08-29T10:16:00,Payment,Complete,🔧 dryer fix,Anthony Campbell,Northpoint Appliance Repair,+ $394.30,- $7.59,$386.71
+V3900001286,2026-08-20T08:52:00,Payment,Complete,service call,Karen Reyes,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001287,2026-08-21T09:20:00,Payment,Complete,🔧 dryer fix,Ashley Thompson,Northpoint Appliance Repair,+ $580.90,- $11.14,$569.76
+V3900001288,2026-09-04T15:24:00,Payment,Complete,HCP-30229,Steven Haddad,Northpoint Appliance Repair,+ $49.50,- $1.04,$48.46
+V3900001289,2026-09-11T12:38:00,Payment,Complete,repair,Olivia Robinson,Northpoint Appliance Repair,+ $133.55,- $2.64,$130.91
+V3900001290,2026-08-22T08:12:00,Payment,Complete,🔧 dryer fix,Thomas Hill,Northpoint Appliance Repair,+ $654.51,- $12.54,$641.97
+V3900001291,2026-08-29T11:11:00,Payment,Complete,inv 30299,Thomas Rodriguez,Northpoint Appliance Repair,+ $629.85,- $12.07,$617.78
+V3900001292,2026-08-22T09:57:00,Payment,Complete,service call,Lucia Scott,Northpoint Appliance Repair,+ $445.79,- $8.57,$437.22
+V3900001293,2026-08-22T19:40:00,Payment,Complete,inv 30302,Joseph Singh,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001294,2026-08-24T16:30:00,Payment,Complete,inv 30318,Emily Baker,Northpoint Appliance Repair,+ $925.27,- $17.68,$907.59
+V3900001295,2026-08-24T13:17:00,Payment,Complete,HCP-30322,Paul Perez,Northpoint Appliance Repair,+ $670.62,- $12.84,$657.78
+V3900001296,2026-08-24T13:23:00,Payment,Complete,🔧 dryer fix,Elizabeth Lee,Northpoint Appliance Repair,+ $398.29,- $7.67,$390.62
+V3900001297,2026-08-24T10:04:00,Payment,Complete,HCP-30338,Carol Davis,Northpoint Appliance Repair,+ $294.20,- $5.69,$288.51
+V3900001298,2026-08-24T10:29:00,Payment,Complete,repair,Thomas Hall,Northpoint Appliance Repair,+ $445.47,- $8.56,$436.91
+V3900001299,2026-08-24T13:52:00,Payment,Complete,🔧 dryer fix,Amanda Moore,Northpoint Appliance Repair,+ $963.29,- $18.40,$944.89
+V3900001300,2026-08-26T13:03:00,Payment,Complete,inv 30401,Hiro Flores,Northpoint Appliance Repair,+ $539.10,- $10.34,$528.76
+V3900001301,2026-08-26T18:24:00,Payment,Complete,service call,Kimberly Lopez,Northpoint Appliance Repair,+ $371.91,- $7.17,$364.74
+V3900001302,2026-08-27T16:55:00,Payment,Complete,repair,Linda Scott,Northpoint Appliance Repair,+ $346.11,- $6.68,$339.43
+V3900001303,2026-08-27T15:33:00,Payment,Complete,HCP-30481,Fatima Reyes,Northpoint Appliance Repair,+ $671.86,- $12.87,$658.99
+V3900001304,2026-08-28T18:21:00,Payment,Complete,inv 30488,Omar Moore,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001305,2026-08-28T16:07:00,Payment,Complete,repair,Carol Sanchez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001306,2026-08-29T13:20:00,Payment,Complete,HCP-30499,Raj Miller,Northpoint Appliance Repair,+ $718.64,- $13.75,$704.89
+V3900001307,2026-08-28T15:28:00,Payment,Complete,service call,Michael Carter,Northpoint Appliance Repair,+ $410.57,- $7.90,$402.67
+V3900001308,2026-09-20T15:04:00,Payment,Complete,service call,Daniel Robinson,Northpoint Appliance Repair,+ $226.89,- $4.41,$222.48
+V3900001309,2026-08-29T19:38:00,Payment,Complete,HCP-30563,Betty Rodriguez,Northpoint Appliance Repair,+ $477.48,- $9.17,$468.31
+V3900001310,2026-09-03T18:50:00,Payment,Complete,HCP-30617,Kenneth Robinson,Northpoint Appliance Repair,+ $319.31,- $6.17,$313.14
+V3900001311,2026-09-06T19:36:00,Payment,Complete,service call,Carol Sanchez,Northpoint Appliance Repair,+ $309.46,- $5.98,$303.48
+V3900001312,2026-09-21T18:26:00,Payment,Complete,HCP-30698,Steven Lewis,Northpoint Appliance Repair,+ $74.50,- $1.52,$72.98
+V3900001313,2026-09-04T11:24:00,Payment,Complete,service call,Betty Hill,Northpoint Appliance Repair,+ $648.03,- $12.41,$635.62
+V3900001314,2026-09-04T18:38:00,Payment,Complete,HCP-30731,Anthony Harris,Northpoint Appliance Repair,+ $542.22,- $10.40,$531.82
+V3900001315,2026-09-04T15:36:00,Payment,Complete,HCP-30734,Susan Taylor,Northpoint Appliance Repair,+ $351.41,- $6.78,$344.63
+V3900001316,2026-09-05T15:40:00,Payment,Complete,repair,Lisa Martinez,Northpoint Appliance Repair,+ $321.87,- $6.22,$315.65
+V3900001317,2026-09-07T15:56:00,Payment,Complete,service call,Fatima Lopez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001318,2026-09-07T15:59:00,Payment,Complete,service call,Jennifer Flores,Northpoint Appliance Repair,+ $353.33,- $6.81,$346.52
+V3900001319,2026-09-12T15:13:00,Payment,Complete,repair,Ava Sanchez,Northpoint Appliance Repair,+ $239.50,- $4.65,$234.85
+V3900001320,2026-09-08T12:32:00,Payment,Complete,HCP-30847,Emily Thompson,Northpoint Appliance Repair,+ $354.20,- $6.83,$347.37
+V3900001321,2026-09-08T09:03:00,Payment,Complete,repair,Sofia Thompson,Northpoint Appliance Repair,+ $597.58,- $11.45,$586.13
+V3900001322,2026-09-09T10:41:00,Payment,Complete,🔧 dryer fix,Mei Moore,Northpoint Appliance Repair,+ $441.81,- $8.49,$433.32
+V3900001323,2026-09-09T13:05:00,Payment,Complete,repair,Amara Thompson,Northpoint Appliance Repair,+ $596.84,- $11.44,$585.40
+V3900001324,2026-09-09T13:34:00,Payment,Complete,repair,Amanda Baker,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001325,2026-09-09T13:15:00,Payment,Complete,🔧 dryer fix,Joseph Jones,Northpoint Appliance Repair,+ $448.72,- $8.63,$440.09
+V3900001326,2026-09-10T14:07:00,Payment,Complete,repair,Karen Gonzalez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001327,2026-09-19T15:49:00,Payment,Complete,repair,Mateo Adams,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001328,2026-09-11T08:28:00,Payment,Complete,service call,Mateo Martin,Northpoint Appliance Repair,+ $726.10,- $13.90,$712.20
+V3900001329,2026-09-13T19:47:00,Payment,Complete,repair,Mei Cruz,Northpoint Appliance Repair,+ $452.42,- $8.70,$443.72
+V3900001330,2026-10-06T11:05:00,Payment,Complete,HCP-30990,Wei Lee,Northpoint Appliance Repair,+ $241.75,- $4.69,$237.06
+V3900001331,2026-09-11T08:54:00,Payment,Complete,inv 30996,Tunde Hill,Northpoint Appliance Repair,+ $304.32,- $5.88,$298.44
+V3900001332,2026-09-15T18:58:00,Payment,Complete,HCP-31089,Ava Gonzalez,Northpoint Appliance Repair,+ $521.79,- $10.01,$511.78
+V3900001333,2026-09-16T19:07:00,Payment,Complete,HCP-31112,Anthony Patel,Northpoint Appliance Repair,+ $370.65,- $7.14,$363.51
+V3900001334,2026-09-16T16:12:00,Payment,Complete,service call,Daniel Hall,Northpoint Appliance Repair,+ $324.66,- $6.27,$318.39
+V3900001335,2026-09-16T13:52:00,Payment,Complete,repair,Carlos Jackson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001336,2026-09-16T08:46:00,Payment,Complete,service call,Maria Allen,Northpoint Appliance Repair,+ $324.96,- $6.27,$318.69
+V3900001337,2026-09-16T17:14:00,Payment,Complete,repair,Grace Cruz,Northpoint Appliance Repair,+ $430.23,- $8.27,$421.96
+V3900001338,2026-09-16T14:48:00,Payment,Complete,🔧 dryer fix,Steven Brown,Northpoint Appliance Repair,+ $612.13,- $11.73,$600.40
+V3900001339,2026-09-17T17:13:00,Payment,Complete,repair,Maria Green,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001340,2026-09-17T09:00:00,Payment,Complete,🔧 dryer fix,Maria Rodriguez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001341,2026-09-18T17:41:00,Payment,Complete,repair,Mateo King,Northpoint Appliance Repair,+ $370.23,- $7.13,$363.10
+V3900001342,2026-09-18T10:19:00,Payment,Complete,service call,Kimberly Singh,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001343,2026-10-15T16:57:00,Payment,Complete,inv 31219,Mateo Moore,Northpoint Appliance Repair,+ $221.25,- $4.30,$216.95
+V3900001344,2026-09-18T12:03:00,Payment,Complete,HCP-31224,James Robinson,Northpoint Appliance Repair,+ $302.54,- $5.85,$296.69
+V3900001345,2026-09-18T18:45:00,Payment,Complete,HCP-31227,Lisa Martinez,Northpoint Appliance Repair,+ $510.59,- $9.80,$500.79
+V3900001346,2026-09-18T13:41:00,Payment,Complete,repair,Raj Adams,Northpoint Appliance Repair,+ $570.48,- $10.94,$559.54
+V3900001347,2026-09-18T19:59:00,Payment,Complete,inv 31232,Karen Smith,Northpoint Appliance Repair,+ $212.26,- $4.13,$208.13
+V3900001348,2026-09-19T11:29:00,Payment,Complete,service call,Amanda Martinez,Northpoint Appliance Repair,+ $452.45,- $8.70,$443.75
+V3900001349,2026-09-19T11:55:00,Payment,Complete,service call,Kevin Johnson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001350,2026-09-21T18:54:00,Payment,Complete,repair,Richard Nelson,Northpoint Appliance Repair,+ $330.46,- $6.38,$324.08
+V3900001351,2026-09-22T19:39:00,Payment,Complete,service call,Patricia Baker,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001352,2026-09-22T11:38:00,Payment,Complete,HCP-31302,Lucia Ramirez,Northpoint Appliance Repair,+ $617.32,- $11.83,$605.49
+V3900001353,2026-09-23T13:23:00,Payment,Complete,service call,Andrew Martin,Northpoint Appliance Repair,+ $335.60,- $6.48,$329.12
+V3900001354,2026-09-23T18:49:00,Payment,Complete,HCP-31351,Brian Hernandez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001355,2026-09-24T15:15:00,Payment,Complete,HCP-31385,Michael Carter,Northpoint Appliance Repair,+ $676.58,- $12.96,$663.62
+V3900001356,2026-09-26T11:47:00,Payment,Complete,repair,Karen Jackson,Northpoint Appliance Repair,+ $453.64,- $8.72,$444.92
+V3900001357,2026-09-25T15:27:00,Payment,Complete,HCP-31421,Ava Davis,Northpoint Appliance Repair,+ $608.39,- $11.66,$596.73
+V3900001358,2026-09-25T16:33:00,Payment,Complete,repair,Kimberly Gonzalez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001359,2026-09-25T16:54:00,Payment,Complete,HCP-31433,Robert Martin,Northpoint Appliance Repair,+ $444.82,- $8.55,$436.27
+V3900001360,2026-09-25T09:14:00,Payment,Complete,repair,Susan Rodriguez,Northpoint Appliance Repair,+ $519.38,- $9.97,$509.41
+V3900001361,2026-09-26T16:48:00,Payment,Complete,service call,Patricia Sanchez,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001362,2026-09-26T13:11:00,Payment,Complete,HCP-31455,Jennifer Williams,Northpoint Appliance Repair,+ $522.71,- $10.03,$512.68
+V3900001363,2026-09-26T19:19:00,Payment,Complete,🔧 dryer fix,David Hernandez,Northpoint Appliance Repair,+ $593.22,- $11.37,$581.85
+V3900001364,2026-09-28T18:04:00,Payment,Complete,service call,Elizabeth Roberts,Northpoint Appliance Repair,+ $348.61,- $6.72,$341.89
+V3900001365,2026-09-29T19:37:00,Payment,Complete,repair,Ethan Smith,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001366,2026-09-30T12:01:00,Payment,Complete,service call,Michael Walker,Northpoint Appliance Repair,+ $350.12,- $6.75,$343.37
+V3900001367,2026-10-06T13:46:00,Payment,Complete,🔧 dryer fix,Susan Perez,Northpoint Appliance Repair,+ $233.62,- $4.54,$229.08
+V3900001368,2026-09-30T14:49:00,Payment,Complete,repair,Jennifer Garcia,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001369,2026-09-30T08:10:00,Payment,Complete,🔧 dryer fix,Patricia Johnson,Northpoint Appliance Repair,+ $575.04,- $11.03,$564.01
+V3900001370,2026-10-05T14:18:00,Payment,Complete,HCP-31668,Sofia Brown,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001371,2026-10-07T13:11:00,Payment,Complete,🔧 dryer fix,Maria Smith,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001372,2026-10-26T13:05:00,Payment,Complete,repair,Richard Cruz,Northpoint Appliance Repair,+ $202.28,- $3.94,$198.34
+V3900001373,2026-10-28T13:37:00,Payment,Complete,repair,Robert Green,Northpoint Appliance Repair,+ $225.46,- $4.38,$221.08
+V3900001374,2026-10-06T08:14:00,Payment,Complete,service call,Daniel Brown,Northpoint Appliance Repair,+ $512.82,- $9.84,$502.98
+V3900001375,2026-10-07T18:46:00,Payment,Complete,repair,Paul Tanaka,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001376,2026-10-07T19:58:00,Payment,Complete,repair,Ashley Davis,Northpoint Appliance Repair,+ $309.19,- $5.97,$303.22
+V3900001377,2026-10-07T09:42:00,Payment,Complete,service call,William Baker,Northpoint Appliance Repair,+ $447.63,- $8.60,$439.03
+V3900001378,2026-11-03T13:37:00,Payment,Complete,HCP-31776,Amanda Scott,Northpoint Appliance Repair,+ $270.61,- $5.24,$265.37
+V3900001379,2026-10-07T11:23:00,Payment,Complete,HCP-31777,Elizabeth Flores,Northpoint Appliance Repair,+ $238.99,- $4.64,$234.35
+V3900001380,2026-10-07T15:20:00,Payment,Complete,🔧 dryer fix,James Cruz,Northpoint Appliance Repair,+ $513.67,- $9.86,$503.81
+V3900001381,2026-10-08T08:31:00,Payment,Complete,repair,Amanda Hernandez,Northpoint Appliance Repair,+ $855.46,- $16.35,$839.11
+V3900001382,2026-10-08T12:18:00,Payment,Complete,repair,Wei Lee,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001383,2026-10-08T12:02:00,Payment,Complete,HCP-31813,Donna Davis,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001384,2026-10-12T12:48:00,Payment,Complete,HCP-31880,Robert Davis,Northpoint Appliance Repair,+ $370.33,- $7.14,$363.19
+V3900001385,2026-10-12T18:45:00,Payment,Complete,inv 31892,Richard Carter,Northpoint Appliance Repair,+ $514.49,- $9.88,$504.61
+V3900001386,2026-10-13T16:51:00,Payment,Complete,HCP-31921,Lucia Jackson,Northpoint Appliance Repair,+ $293.91,- $5.68,$288.23
+V3900001387,2026-10-13T12:11:00,Payment,Complete,repair,Raj Jackson,Northpoint Appliance Repair,+ $417.08,- $8.02,$409.06
+V3900001388,2026-10-13T19:33:00,Payment,Complete,repair,Brian Williams,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001389,2026-10-14T16:04:00,Payment,Complete,repair,James Patel,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001390,2026-10-14T09:41:00,Payment,Complete,🔧 dryer fix,Steven Davis,Northpoint Appliance Repair,+ $398.37,- $7.67,$390.70
+V3900001391,2026-10-15T10:37:00,Payment,Complete,HCP-31991,Sofia Kowalski,Northpoint Appliance Repair,+ $266.62,- $5.17,$261.45
+V3900001392,2026-10-16T13:37:00,Payment,Complete,service call,Olivia Mitchell,Northpoint Appliance Repair,+ $557.47,- $10.69,$546.78
+V3900001393,2026-11-02T12:59:00,Payment,Complete,HCP-32034,Anita Perez,Northpoint Appliance Repair,+ $82.85,- $1.67,$81.18
+V3900001394,2026-10-16T08:41:00,Payment,Complete,repair,Tunde Johnson,Northpoint Appliance Repair,+ $416.95,- $8.02,$408.93
+V3900001395,2026-10-16T18:40:00,Payment,Complete,HCP-32061,Yuki Garcia,Northpoint Appliance Repair,+ $355.24,- $6.85,$348.39
+V3900001396,2026-10-19T09:15:00,Payment,Complete,service call,Susan Torres,Northpoint Appliance Repair,+ $524.23,- $10.06,$514.17
+V3900001397,2026-10-19T17:02:00,Payment,Complete,HCP-32097,Daniel Reyes,Northpoint Appliance Repair,+ $530.09,- $10.17,$519.92
+V3900001398,2026-10-20T12:17:00,Payment,Complete,service call,Emily Nguyen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001399,2026-11-12T08:17:00,Payment,Complete,repair,Lisa Nguyen,Northpoint Appliance Repair,+ $263.44,- $5.11,$258.33
+V3900001400,2026-10-21T17:48:00,Payment,Complete,🔧 dryer fix,Jessica Roberts,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001401,2026-10-23T15:42:00,Payment,Complete,repair,Emily Hall,Northpoint Appliance Repair,+ $458.95,- $8.82,$450.13
+V3900001402,2026-10-23T10:40:00,Payment,Complete,inv 32231,Thomas Mitchell,Northpoint Appliance Repair,+ $568.04,- $10.89,$557.15
+V3900001403,2026-10-24T12:12:00,Payment,Complete,repair,Joshua Garcia,Northpoint Appliance Repair,+ $413.27,- $7.95,$405.32
+V3900001404,2026-10-24T15:17:00,Payment,Complete,HCP-32265,Daniel Patel,Northpoint Appliance Repair,+ $457.14,- $8.79,$448.35
+V3900001405,2026-10-24T16:25:00,Payment,Complete,HCP-32270,Hiro White,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001406,2026-11-17T16:59:00,Payment,Complete,HCP-32282,Charles Anderson,Northpoint Appliance Repair,+ $29.70,- $0.66,$29.04
+V3900001407,2026-10-27T16:34:00,Payment,Complete,service call,Yuki Young,Northpoint Appliance Repair,+ $252.08,- $4.89,$247.19
+V3900001408,2026-10-27T08:13:00,Payment,Complete,inv 32326,Michelle Allen,Northpoint Appliance Repair,+ $340.86,- $6.58,$334.28
+V3900001409,2026-10-27T10:19:00,Payment,Complete,HCP-32330,Kimberly Mitchell,Northpoint Appliance Repair,+ $476.07,- $9.15,$466.92
+V3900001410,2026-10-27T11:27:00,Payment,Complete,HCP-32331,Matthew Cruz,Northpoint Appliance Repair,+ $546.11,- $10.48,$535.63
+V3900001411,2026-10-27T08:02:00,Payment,Complete,HCP-32342,Ethan Lewis,Northpoint Appliance Repair,+ $465.20,- $8.94,$456.26
+V3900001412,2026-10-28T13:33:00,Payment,Complete,HCP-32364,David Young,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001413,2026-10-28T15:38:00,Payment,Complete,HCP-32373,Anthony Davis,Northpoint Appliance Repair,+ $445.10,- $8.56,$436.54
+V3900001414,2026-10-29T09:42:00,Payment,Complete,repair,Ashley Nguyen,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001415,2026-10-29T18:12:00,Payment,Complete,repair,Nancy Harris,Northpoint Appliance Repair,+ $478.50,- $9.19,$469.31
+V3900001416,2026-10-30T17:23:00,Payment,Complete,HCP-32434,Liam Sanchez,Northpoint Appliance Repair,+ $447.55,- $8.60,$438.95
+V3900001417,2026-10-30T15:32:00,Payment,Complete,🔧 dryer fix,Kenneth Rivera,Northpoint Appliance Repair,+ $560.69,- $10.75,$549.94
+V3900001418,2026-10-31T11:18:00,Payment,Complete,service call,Carol Young,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001419,2026-11-02T16:41:00,Payment,Complete,🔧 dryer fix,Charles Rivera,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001420,2026-11-02T11:15:00,Payment,Complete,inv 32496,Sarah Davis,Northpoint Appliance Repair,+ $165.36,- $3.24,$162.12
+V3900001421,2026-11-02T15:19:00,Payment,Complete,🔧 dryer fix,Sandra Jones,Northpoint Appliance Repair,+ $519.51,- $9.97,$509.54
+V3900001422,2026-11-03T11:44:00,Payment,Complete,repair,Olivia Taylor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001423,2026-11-13T14:35:00,Payment,Complete,repair,Jessica Murphy,Northpoint Appliance Repair,+ $402.84,- $7.75,$395.09
+V3900001424,2026-11-03T08:44:00,Payment,Complete,🔧 dryer fix,Amanda Martinez,Northpoint Appliance Repair,+ $603.62,- $11.57,$592.05
+V3900001425,2026-11-03T11:28:00,Payment,Complete,inv 32549,Joshua Mitchell,Northpoint Appliance Repair,+ $380.01,- $7.32,$372.69
+V3900001426,2026-11-04T12:59:00,Payment,Complete,repair,Betty Clark,Northpoint Appliance Repair,+ $416.22,- $8.01,$408.21
+V3900001427,2026-11-04T19:34:00,Payment,Complete,🔧 dryer fix,Mark Carter,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001428,2026-11-05T18:18:00,Payment,Complete,service call,Elizabeth Kowalski,Northpoint Appliance Repair,+ $276.02,- $5.34,$270.68
+V3900001429,2026-11-06T10:22:00,Payment,Complete,repair,Mateo Allen,Northpoint Appliance Repair,+ $180.22,- $3.52,$176.70
+V3900001430,2026-11-06T14:10:00,Payment,Complete,repair,Karen Walker,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001431,2026-11-06T18:16:00,Payment,Complete,🔧 dryer fix,Sofia King,Northpoint Appliance Repair,+ $205.37,- $4.00,$201.37
+V3900001432,2026-11-07T19:56:00,Payment,Complete,HCP-32683,Liam Murphy,Northpoint Appliance Repair,+ $327.19,- $6.32,$320.87
+V3900001433,2026-11-07T11:17:00,Payment,Complete,🔧 dryer fix,William Haddad,Northpoint Appliance Repair,+ $308.39,- $5.96,$302.43
+V3900001434,2026-11-08T11:46:00,Payment,Complete,repair,Kevin Patel,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001435,2026-11-09T10:01:00,Payment,Complete,service call,William King,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001436,2026-11-09T08:48:00,Payment,Complete,🔧 dryer fix,Daniel Robinson,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001437,2026-11-10T16:56:00,Payment,Complete,HCP-32741,Charles Anderson,Northpoint Appliance Repair,+ $352.78,- $6.80,$345.98
+V3900001438,2026-11-10T18:39:00,Payment,Complete,inv 32748,James Gonzalez,Northpoint Appliance Repair,+ $474.57,- $9.12,$465.45
+V3900001439,2026-11-10T12:26:00,Payment,Complete,HCP-32753,Tunde Hill,Northpoint Appliance Repair,+ $329.40,- $6.36,$323.04
+V3900001440,2026-11-25T09:44:00,Payment,Complete,HCP-32763,Matthew Rivera,Northpoint Appliance Repair,+ $124.89,- $2.47,$122.42
+V3900001441,2026-11-10T10:53:00,Payment,Complete,HCP-32774,Ashley Torres,Northpoint Appliance Repair,+ $398.44,- $7.67,$390.77
+V3900001442,2026-11-11T17:40:00,Payment,Complete,HCP-32793,Charles Gonzalez,Northpoint Appliance Repair,+ $559.97,- $10.74,$549.23
+V3900001443,2026-11-23T16:14:00,Payment,Complete,🔧 dryer fix,Michael Thomas,Northpoint Appliance Repair,+ $143.78,- $2.83,$140.95
+V3900001444,2026-11-12T08:19:00,Payment,Complete,🔧 dryer fix,Kenneth Clark,Northpoint Appliance Repair,+ $531.83,- $10.20,$521.63
+V3900001445,2026-11-12T19:23:00,Payment,Complete,HCP-32857,Nancy Allen,Northpoint Appliance Repair,+ $292.04,- $5.65,$286.39
+V3900001446,2026-11-12T17:51:00,Payment,Complete,🔧 dryer fix,Noah Williams,Northpoint Appliance Repair,+ $367.09,- $7.07,$360.02
+V3900001447,2026-11-13T14:18:00,Payment,Complete,inv 32887,Paul Rodriguez,Northpoint Appliance Repair,+ $310.49,- $6.00,$304.49
+V3900001448,2026-11-13T11:51:00,Payment,Complete,HCP-32894,Mark Okafor,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001449,2026-11-14T15:36:00,Payment,Complete,service call,Jessica Hall,Northpoint Appliance Repair,+ $356.71,- $6.88,$349.83
+V3900001450,2026-11-16T17:57:00,Payment,Complete,🔧 dryer fix,Mei Young,Northpoint Appliance Repair,+ $59.40,- $1.23,$58.17
+V3900001451,2026-11-16T17:27:00,Payment,Complete,repair,Elizabeth Brown,Northpoint Appliance Repair,+ $362.11,- $6.98,$355.13
+V3900001452,2026-11-16T10:13:00,Payment,Complete,🔧 dryer fix,Yuki Carter,Northpoint Appliance Repair,+ $479.22,- $9.21,$470.01
+V3900001453,2026-11-17T18:25:00,Payment,Complete,HCP-32977,Susan Johnson,Northpoint Appliance Repair,+ $425.47,- $8.18,$417.29
+V3900001454,2026-11-17T11:35:00,Payment,Complete,🔧 dryer fix,Anita Cruz,Northpoint Appliance Repair,+ $344.29,- $6.64,$337.65
+V3900001455,2026-11-17T18:47:00,Payment,Complete,HCP-33001,Linda Hill,Northpoint Appliance Repair,+ $308.79,- $5.97,$302.82
+V3900001456,2026-11-19T18:43:00,Payment,Complete,service call,Lucia Lee,Northpoint Appliance Repair,+ $99.00,- $1.98,$97.02
+V3900001457,2026-11-19T17:54:00,Payment,Complete,HCP-33063,Kenneth Lee,Northpoint Appliance Repair,+ $405.09,- $7.80,$397.29
+V3900001458,2026-11-20T12:41:00,Payment,Complete,service call,Ava Clark,Northpoint Appliance Repair,+ $500.94,- $9.62,$491.32
+V3900001459,2026-11-20T16:31:00,Payment,Complete,🔧 dryer fix,Lucia Torres,Northpoint Appliance Repair,+ $469.45,- $9.02,$460.43
+V3900001460,2026-11-20T12:17:00,Payment,Complete,service call,Charles Nguyen,Northpoint Appliance Repair,+ $518.05,- $9.94,$508.11
+V3900001461,2026-11-20T08:24:00,Payment,Complete,service call,Thomas Baker,Northpoint Appliance Repair,+ $367.97,- $7.09,$360.88
+V3900001462,2026-11-23T14:40:00,Payment,Complete,service call,Jessica Perez,Northpoint Appliance Repair,+ $514.01,- $9.87,$504.14
+V3900001463,2026-11-24T10:12:00,Payment,Complete,service call,Paul Hill,Northpoint Appliance Repair,+ $355.78,- $6.86,$348.92
+V3900001464,2026-11-25T08:01:00,Payment,Complete,service call,Jennifer Lee,Northpoint Appliance Repair,+ $400.80,- $7.72,$393.08
+V3900001465,2026-11-27T10:04:00,Payment,Complete,HCP-33276,Michael Lopez,Northpoint Appliance Repair,+ $149.00,- $2.93,$146.07
+V3900001466,2026-11-27T14:33:00,Payment,Complete,repair,Sarah Baker,Northpoint Appliance Repair,+ $508.53,- $9.76,$498.77
+V3900001467,2026-11-27T14:22:00,Payment,Complete,repair,Robert Jackson,Northpoint Appliance Repair,+ $482.38,- $9.27,$473.11

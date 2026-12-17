@@ -1,0 +1,4 @@
+supplier_id,supplier_name,terms,pay_method
+S01,Apex Appliance Parts,Net 30,ACH
+S02,PartsHub Wholesale,Net 30,ACH
+S03,Metro OEM Supply,Net 15,Card

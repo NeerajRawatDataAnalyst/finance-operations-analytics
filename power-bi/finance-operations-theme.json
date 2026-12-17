@@ -1,0 +1,18 @@
+{
+  "name": "Finance Operations (portfolio)",
+  "dataColors": ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"],
+  "good": "#0aac23",
+  "neutral": "#fbb315",
+  "bad": "#dc3c3d",
+  "maximum": "#1757ac",
+  "center": "#efefef",
+  "minimum": "#dc3c3d",
+  "background": "#ffffff",
+  "foreground": "#191919",
+  "tableAccent": "#1f2a44",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#191919"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 9, "color": "#666666"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#191919"}
+  }
+}

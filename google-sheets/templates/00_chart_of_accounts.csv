@@ -1,0 +1,28 @@
+account_code,account_name,pnl_section
+4000,Service Labor Revenue,Revenue
+4010,Service Call Fees,Revenue
+4020,Parts Revenue,Revenue
+4090,Service Discounts,Revenue
+4095,Service Refunds & Credits,Revenue
+4100,Product Sales,Revenue
+4110,Shipping Income,Revenue
+4190,Product Discounts,Revenue
+4195,Returns & Refunds,Revenue
+5000,Parts Cost,Direct Costs
+5010,Technician Commission,Direct Costs
+5100,Product COGS,Direct Costs
+5105,Inventory Write-offs,Direct Costs
+5110,Fulfillment & Postage,Direct Costs
+5120,Payment Processing & Platform Fees,Direct Costs
+6000,Rent & Occupancy,Operating Expenses
+6010,Salaries & Payroll Taxes,Operating Expenses
+6020,Vehicles & Fuel,Operating Expenses
+6030,Insurance,Operating Expenses
+6040,Software & Subscriptions,Operating Expenses
+6050,Advertising & Lead Generation,Operating Expenses
+6060,Creator Content & Commissions,Operating Expenses
+6070,Samples & PR,Operating Expenses
+6080,Professional Fees,Operating Expenses
+6090,Repairs & One-off Costs,Operating Expenses
+6095,Bad Debt Expense,Operating Expenses
+6099,Office Tools & Other,Operating Expenses

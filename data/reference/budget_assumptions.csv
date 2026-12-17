@@ -1,0 +1,13 @@
+entity_id,fiscal_year,scope,growth_vs_prior_year,note
+AR,2025,Revenue,0.32,Organic growth plus Frisco opening (Jul 2025) planned to reach run-rate in 3 months
+AR,2025,Direct Costs,0.32,Parts and commission scale with revenue
+AR,2025,Operating Expenses,0.20,Third location rent + staff; one-off line budgeted separately
+AR,2026,Revenue,0.30,Full year of Frisco + two planned hires
+AR,2026,Direct Costs,0.28,Assumes parts pricing flat (no supplier increase planned)
+AR,2026,Operating Expenses,0.15,
+BB,2025,Revenue,0.45,Creator program scale-up + TikTok Shop launch
+BB,2025,Direct Costs,0.45,
+BB,2025,Operating Expenses,0.30,
+BB,2026,Revenue,0.38,
+BB,2026,Direct Costs,0.36,Assumes 3PL postage increase absorbed
+BB,2026,Operating Expenses,0.25,

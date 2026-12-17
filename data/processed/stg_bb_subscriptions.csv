@@ -1,0 +1,11 @@
+subscription_id,vendor,purpose,billing_cycle,start_date,cancel_date,base_price,seats_purchased,seats_active,owner_team,next_renewal_date
+SUB01,Shopify,E-commerce platform,Monthly,2022-03-01,,105.0,1,1,Ops,2026-12-01
+SUB02,Klaviyo,Email & SMS marketing,Monthly,2022-03-01,,150.0,1,1,Marketing,2026-12-01
+SUB03,Canva Teams,Design,Annual,2023-12-28,,300.0,5,4,Marketing,2026-12-28
+SUB04,CapCut Pro,Video editing,Monthly,2024-02-01,,29.97,3,3,Content,2026-12-01
+SUB05,Later,Social scheduling,Monthly,2023-06-01,2025-09-15,80.0,1,0,Content,
+SUB06,Google Workspace,Email & docs,Monthly,2022-03-01,,14.0,9,7,Ops,2026-12-01
+SUB07,Notion,Wiki & project mgmt,Annual,2024-01-05,,480.0,6,6,Ops,2027-01-05
+SUB08,Gorgias,Customer support helpdesk,Monthly,2023-01-01,,60.0,2,2,CX,2026-12-01
+SUB09,Loox,Product reviews,Monthly,2023-01-01,,39.0,1,1,Marketing,2026-12-01
+SUB10,Triple Pixel Analytics,Attribution analytics,Monthly,2025-03-01,,129.0,1,1,Marketing,2026-12-01

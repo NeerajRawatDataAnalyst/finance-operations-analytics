@@ -1,0 +1,2689 @@
+invoice_number,invoice_date,customer_name,customer_type,tech_id,location_id,invoice_total
+HCP-30606,2026-09-01,Hiro Lewis,Residential,T01,L01,454.47
+HCP-30607,2026-09-01,Richard Patel,Residential,T01,L01,524.24
+HCP-30608,2026-09-01,Andrew Gonzalez,Residential,T02,L01,630.08
+HCP-30609,2026-09-01,Ashley Clark,Residential,T02,L01,384.68
+HCP-30610,2026-09-01,Omar Young,Residential,T03,L02,359.69
+HCP-30611,2026-09-01,Andrew Okafor,Residential,T03,L02,563.09
+HCP-30612,2026-09-01,Kimberly Tanaka,Residential,T03,L02,375.17
+HCP-30613,2026-09-01,Matthew Miller,Residential,T03,L02,437.95
+HCP-30614,2026-09-01,Lucia Mitchell,Residential,T04,L02,327.96
+HCP-30615,2026-09-01,Northlake Asset Mgmt,Property Manager,T04,L02,407.14
+HCP-30616,2026-09-01,Nancy Lopez,Residential,T06,L02,390.86
+HCP-30617,2026-09-01,Kenneth Robinson,Residential,T06,L02,319.31
+HCP-30618,2026-09-01,Northlake Asset Mgmt,Property Manager,T06,L02,99.0
+HCP-30619,2026-09-01,Kenneth Moore,Residential,T07,L01,309.28
+HCP-30620,2026-09-01,Sofia Campbell,Residential,T07,L01,400.14
+HCP-30621,2026-09-01,Anthony Baker,Residential,T07,L01,423.92
+HCP-30622,2026-09-01,Daniel Jackson,Residential,T07,L01,370.33
+HCP-30623,2026-09-01,Robert Nguyen,Residential,T07,L01,280.19
+HCP-30624,2026-09-01,Jennifer Torres,Residential,T08,L01,296.07
+HCP-30625,2026-09-01,Andrew Williams,Residential,T08,L01,99.0
+HCP-30626,2026-09-01,Olivia Miller,Residential,T08,L01,99.0
+HCP-30627,2026-09-01,Steven Williams,Residential,T09,L03,506.33
+HCP-30628,2026-09-01,Anthony Hernandez,Residential,T09,L03,238.48
+HCP-30629,2026-09-01,Jessica Rodriguez,Residential,T09,L03,660.82
+HCP-30630,2026-09-01,Omar Singh,Residential,T09,L03,323.26
+HCP-30631,2026-09-01,Matthew Mitchell,Residential,T09,L03,304.76
+HCP-30632,2026-09-01,Lucia Williams,Residential,T10,L03,388.82
+HCP-30633,2026-09-01,Bluebonnet Living,Property Manager,T10,L03,544.85
+HCP-30634,2026-09-01,Amara Sanchez,Residential,T10,L03,412.71
+HCP-30635,2026-09-01,Matthew Davis,Residential,T10,L03,430.19
+HCP-30636,2026-09-01,Kenneth Jones,Residential,T10,L03,468.57
+HCP-30637,2026-09-01,Amara Nguyen,Residential,T10,L03,376.7
+HCP-30638,2026-09-01,Elizabeth Miller,Residential,T10,L03,99.0
+HCP-30639,2026-09-01,Hiro Murphy,Residential,T10,L03,338.91
+HCP-30640,2026-09-01,Joseph Scott,Residential,T10,L03,914.09
+HCP-30641,2026-09-01,Sarah Harris,Residential,T11,L03,536.96
+HCP-30642,2026-09-01,Ava Gonzalez,Residential,T11,L03,99.0
+HCP-30643,2026-09-01,Carlos White,Residential,T11,L03,99.0
+HCP-30644,2026-09-01,Robert Mitchell,Residential,T12,L02,320.9
+HCP-30645,2026-09-01,Metroplex Homes LLC,Property Manager,T12,L02,149.0
+HCP-30646,2026-09-01,Carlos Mitchell,Residential,T12,L02,99.0
+HCP-30647,2026-09-01,Charles Hall,Residential,T12,L02,326.86
+HCP-30648,2026-09-01,Kenneth Anderson,Residential,T12,L02,262.8
+HCP-30651,2026-09-02,Michael Murphy,Residential,T01,L01,405.85
+HCP-30652,2026-09-02,Kevin Scott,Residential,T01,L01,99.0
+HCP-30653,2026-09-02,Lisa Tanaka,Residential,T01,L01,99.0
+HCP-30654,2026-09-02,Fatima Brown,Residential,T01,L01,304.94
+HCP-30655,2026-09-02,Cedar Ridge HOA Services,Property Manager,T01,L01,272.43
+HCP-30656,2026-09-02,Steven Hernandez,Residential,T01,L01,567.72
+HCP-30657,2026-09-02,Anthony Harris,Residential,T02,L01,570.37
+HCP-30658,2026-09-02,Betty Martin,Residential,T02,L01,346.69
+HCP-30659,2026-09-02,Michelle Clark,Residential,T02,L01,99.0
+HCP-30660,2026-09-02,Metroplex Homes LLC,Property Manager,T02,L01,405.34
+HCP-30661,2026-09-02,Amara Okafor,Residential,T02,L01,401.59
+HCP-30662,2026-09-02,Kevin Rivera,Residential,T03,L02,773.02
+HCP-30663,2026-09-02,Linda Wilson,Residential,T06,L02,1124.29
+HCP-30664,2026-09-02,Yuki Reyes,Residential,T06,L02,458.31
+HCP-30665,2026-09-02,Carol Sanchez,Residential,T07,L01,309.46
+HCP-30666,2026-09-02,Daniel Singh,Residential,T07,L01,246.22
+HCP-30667,2026-09-02,Thomas Cruz,Residential,T09,L03,583.08
+HCP-30668,2026-09-02,Raj Flores,Residential,T09,L03,613.18
+HCP-30669,2026-09-02,Brian Hernandez,Residential,T09,L03,364.25
+HCP-30670,2026-09-02,Sarah Rodriguez,Residential,T09,L03,961.06
+HCP-30671,2026-09-02,Brian Martin,Residential,T10,L03,99.0
+HCP-30672,2026-09-02,Sofia Moore,Residential,T11,L03,497.11
+HCP-30673,2026-09-02,Betty Williams,Residential,T11,L03,255.87
+HCP-30674,2026-09-02,Ethan Lee,Residential,T11,L03,99.0
+HCP-30675,2026-09-02,Mateo Sanchez,Residential,T12,L02,563.21
+HCP-30676,2026-09-02,Charles White,Residential,T12,L02,99.0
+HCP-30677,2026-09-02,William Jones,Residential,T12,L02,554.06
+HCP-30678,2026-09-02,Sarah Young,Residential,T12,L02,99.0
+HCP-30679,2026-09-02,Sandra White,Residential,T12,L02,290.25
+HCP-30680,2026-09-02,Sarah Adams,Residential,T12,L02,149.0
+HCP-30681,2026-09-02,Thomas Nguyen,Residential,T12,L02,323.66
+HCP-30682,2026-09-02,Carlos Carter,Residential,T12,L02,174.74
+HCP-30685,2026-09-03,Fatima Thomas,Residential,T01,L01,99.0
+HCP-30686,2026-09-03,Charles Taylor,Residential,T01,L01,434.89
+HCP-30687,2026-09-03,Paul Wilson,Residential,T01,L01,99.0
+HCP-30688,2026-09-03,Kimberly Okafor,Residential,T01,L01,294.61
+HCP-30689,2026-09-03,Liam Torres,Residential,T01,L01,400.36
+HCP-30690,2026-09-03,Michael Torres,Residential,T01,L01,99.0
+HCP-30691,2026-09-03,Karen Lee,Residential,T02,L01,549.44
+HCP-30692,2026-09-03,Northlake Asset Mgmt,Property Manager,T02,L01,224.35
+HCP-30693,2026-09-03,Joseph Rodriguez,Residential,T03,L02,288.47
+HCP-30694,2026-09-03,Kenneth Okafor,Residential,T04,L02,290.13
+HCP-30695,2026-09-03,Michelle Martinez,Residential,T04,L02,546.85
+HCP-30696,2026-09-03,Paul Torres,Residential,T04,L02,431.97
+HCP-30697,2026-09-03,Michelle Hill,Residential,T04,L02,547.24
+HCP-30698,2026-09-03,Steven Lewis,Residential,T06,L02,149.0
+HCP-30699,2026-09-03,Omar Murphy,Residential,T06,L02,348.99
+HCP-30700,2026-09-03,Trinity Residential Mgmt,Property Manager,T06,L02,343.84
+HCP-30701,2026-09-03,Carol Hernandez,Residential,T06,L02,424.07
+HCP-30702,2026-09-03,Mateo Brown,Residential,T07,L01,512.25
+HCP-30703,2026-09-03,Ashley Scott,Residential,T07,L01,371.1
+HCP-30704,2026-09-03,Wei Chen,Residential,T07,L01,178.18
+HCP-30705,2026-09-03,Kenneth Robinson,Residential,T08,L01,251.85
+HCP-30706,2026-09-03,Maria Nguyen,Residential,T08,L01,1060.56
+HCP-30707,2026-09-03,Northlake Asset Mgmt,Property Manager,T08,L01,285.63
+HCP-30708,2026-09-03,Nancy Gonzalez,Residential,T08,L01,99.0
+HCP-30709,2026-09-03,Amara Ramirez,Residential,T08,L01,459.27
+HCP-30710,2026-09-03,Richard Baker,Residential,T08,L01,457.89
+HCP-30711,2026-09-03,Tunde Baker,Residential,T09,L03,99.0
+HCP-30712,2026-09-03,Tunde Torres,Residential,T09,L03,620.01
+HCP-30713,2026-09-03,Michael Torres,Residential,T10,L03,259.06
+HCP-30714,2026-09-03,Paul Harris,Residential,T10,L03,322.34
+HCP-30715,2026-09-03,Carlos Sanchez,Residential,T10,L03,99.0
+HCP-30716,2026-09-03,Sandra Allen,Residential,T10,L03,99.0
+HCP-30717,2026-09-03,Northlake Asset Mgmt,Property Manager,T10,L03,367.42
+HCP-30718,2026-09-03,David Miller,Residential,T10,L03,527.65
+HCP-30719,2026-09-03,Richard Mitchell,Residential,T11,L03,399.31
+HCP-30720,2026-09-03,Carol Haddad,Residential,T11,L03,332.78
+HCP-30721,2026-09-03,Sarah Okafor,Residential,T11,L03,590.45
+HCP-30722,2026-09-03,Robert Thompson,Residential,T12,L02,99.0
+HCP-30723,2026-09-03,Betty Haddad,Residential,T12,L02,405.99
+HCP-30724,2026-09-03,Paul Roberts,Residential,T12,L02,99.0
+HCP-30727,2026-09-04,Anita Chen,Residential,T01,L01,490.1
+HCP-30728,2026-09-04,Betty Hill,Residential,T01,L01,648.03
+HCP-30729,2026-09-04,Redbud Realty Mgmt,Property Manager,T02,L01,407.32
+HCP-30730,2026-09-04,Raj Young,Residential,T03,L02,324.9
+HCP-30731,2026-09-04,Anthony Harris,Residential,T03,L02,542.22
+HCP-30732,2026-09-04,Lone Star Property Group,Property Manager,T03,L02,99.0
+HCP-30733,2026-09-04,Susan Allen,Residential,T03,L02,249.04
+HCP-30734,2026-09-04,Susan Taylor,Residential,T03,L02,351.41
+HCP-30735,2026-09-04,James Carter,Residential,T04,L02,306.68
+HCP-30736,2026-09-04,Mei Chen,Residential,T04,L02,507.13
+HCP-30737,2026-09-04,Lone Star Property Group,Property Manager,T04,L02,99.0
+HCP-30738,2026-09-04,Amara Haddad,Residential,T04,L02,379.14
+HCP-30739,2026-09-04,Sarah Green,Residential,T04,L02,492.98
+HCP-30740,2026-09-04,Michael Davis,Residential,T04,L02,458.2
+HCP-30741,2026-09-04,Mark Walker,Residential,T04,L02,392.92
+HCP-30742,2026-09-04,Karen Walker,Residential,T06,L02,397.55
+HCP-30743,2026-09-04,Joseph Chen,Residential,T06,L02,537.51
+HCP-30744,2026-09-04,Susan Martin,Residential,T06,L02,453.4
+HCP-30745,2026-09-04,Mei Scott,Residential,T06,L02,374.18
+HCP-30746,2026-09-04,Cedar Ridge HOA Services,Property Manager,T06,L02,778.93
+HCP-30747,2026-09-04,Kimberly Taylor,Residential,T06,L02,222.49
+HCP-30748,2026-09-04,Karen Singh,Residential,T06,L02,612.13
+HCP-30749,2026-09-04,Robert Green,Residential,T06,L02,387.4
+HCP-30750,2026-09-04,Amara Thomas,Residential,T08,L01,297.19
+HCP-30751,2026-09-04,Mark Johnson,Residential,T08,L01,418.54
+HCP-30752,2026-09-04,Kenneth Rivera,Residential,T09,L03,99.0
+HCP-30753,2026-09-04,Jennifer Smith,Residential,T09,L03,351.73
+HCP-30754,2026-09-04,Maria Rodriguez,Residential,T09,L03,530.13
+HCP-30755,2026-09-04,Mei Murphy,Residential,T09,L03,99.0
+HCP-30756,2026-09-04,Susan Jones,Residential,T10,L03,353.72
+HCP-30757,2026-09-04,Liam Johnson,Residential,T10,L03,99.0
+HCP-30758,2026-09-04,Steven White,Residential,T10,L03,342.52
+HCP-30759,2026-09-04,Donna Murphy,Residential,T10,L03,455.63
+HCP-30760,2026-09-04,Andrew Anderson,Residential,T11,L03,536.22
+HCP-30761,2026-09-04,Kimberly Torres,Residential,T11,L03,317.0
+HCP-30762,2026-09-04,James Taylor,Residential,T11,L03,541.48
+HCP-30763,2026-09-04,Emily Flores,Residential,T11,L03,368.77
+HCP-30764,2026-09-04,James Roberts,Residential,T11,L03,99.0
+HCP-30765,2026-09-04,Sandra Smith,Residential,T12,L02,659.43
+HCP-30767,2026-09-05,Lisa Martinez,Residential,T01,L01,321.87
+HCP-30768,2026-09-05,Lisa King,Residential,T02,L01,451.0
+HCP-30769,2026-09-05,Raj Murphy,Residential,T02,L01,471.91
+HCP-30770,2026-09-05,Prairie View Apartments,Property Manager,T03,L02,99.0
+HCP-30771,2026-09-05,Maria Young,Residential,T04,L02,99.0
+HCP-30772,2026-09-05,Ashley Allen,Residential,T04,L02,441.78
+HCP-30773,2026-09-05,Richard Baker,Residential,T04,L02,436.33
+HCP-30774,2026-09-05,Richard Nelson,Residential,T06,L02,389.08
+HCP-30775,2026-09-05,Mateo Reyes,Residential,T06,L02,434.34
+HCP-30776,2026-09-05,Elizabeth Flores,Residential,T06,L02,376.8
+HCP-30777,2026-09-05,Tunde Thompson,Residential,T07,L01,368.84
+HCP-30778,2026-09-05,Carol Young,Residential,T07,L01,441.77
+HCP-30779,2026-09-05,Lisa Chen,Residential,T10,L03,681.46
+HCP-30780,2026-09-05,Tunde Rodriguez,Residential,T12,L02,524.64
+HCP-30781,2026-09-05,Cedar Ridge HOA Services,Property Manager,T12,L02,482.33
+HCP-30782,2026-09-05,Jessica King,Residential,T12,L02,505.07
+HCP-30784,2026-09-07,Michelle Clark,Residential,T01,L01,402.37
+HCP-30785,2026-09-07,Thomas Campbell,Residential,T01,L01,311.47
+HCP-30786,2026-09-07,Andrew Jones,Residential,T01,L01,289.38
+HCP-30787,2026-09-07,Liam Thomas,Residential,T01,L01,410.2
+HCP-30788,2026-09-07,Michael Green,Residential,T01,L01,313.12
+HCP-30789,2026-09-07,Ethan Lewis,Residential,T01,L01,301.12
+HCP-30790,2026-09-07,Fatima Lopez,Residential,T01,L01,99.0
+HCP-30791,2026-09-07,Richard Rodriguez,Residential,T01,L01,99.0
+HCP-30792,2026-09-07,Trinity Residential Mgmt,Property Manager,T01,L01,99.0
+HCP-30793,2026-09-07,Linda Jones,Residential,T01,L01,808.19
+HCP-30794,2026-09-07,Jennifer Flores,Residential,T02,L01,353.33
+HCP-30795,2026-09-07,Robert Kowalski,Residential,T02,L01,99.0
+HCP-30796,2026-09-07,Andrew Davis,Residential,T03,L02,413.85
+HCP-30797,2026-09-07,Robert Anderson,Residential,T03,L02,452.62
+HCP-30798,2026-09-07,Charles Martinez,Residential,T03,L02,720.01
+HCP-30799,2026-09-07,Anita Lopez,Residential,T03,L02,149.0
+HCP-30800,2026-09-07,Brian Baker,Residential,T04,L02,455.03
+HCP-30801,2026-09-07,David Thompson,Residential,T04,L02,526.28
+HCP-30802,2026-09-07,Lone Star Property Group,Property Manager,T04,L02,99.0
+HCP-30803,2026-09-07,Kenneth Lopez,Residential,T06,L02,490.36
+HCP-30804,2026-09-07,Metroplex Homes LLC,Property Manager,T06,L02,472.79
+HCP-30805,2026-09-07,Maria Smith,Residential,T07,L01,99.0
+HCP-30806,2026-09-07,Maria Allen,Residential,T08,L01,455.17
+HCP-30807,2026-09-07,Susan Taylor,Residential,T08,L01,345.64
+HCP-30808,2026-09-07,Amara Cruz,Residential,T08,L01,317.0
+HCP-30809,2026-09-07,Kenneth Wright,Residential,T08,L01,149.0
+HCP-30810,2026-09-07,Tunde Chen,Residential,T08,L01,377.61
+HCP-30811,2026-09-07,Ashley Lee,Residential,T08,L01,644.42
+HCP-30812,2026-09-07,Kimberly Baker,Residential,T08,L01,99.0
+HCP-30813,2026-09-07,Noah Robinson,Residential,T09,L03,99.0
+HCP-30814,2026-09-07,Donna Hernandez,Residential,T09,L03,149.0
+HCP-30815,2026-09-07,William Reyes,Residential,T09,L03,359.75
+HCP-30816,2026-09-07,Carol Scott,Residential,T10,L03,99.0
+HCP-30817,2026-09-07,Ava Jones,Residential,T10,L03,324.65
+HCP-30818,2026-09-07,Fatima Okafor,Residential,T10,L03,447.07
+HCP-30819,2026-09-07,Northlake Asset Mgmt,Property Manager,T10,L03,324.48
+HCP-30820,2026-09-07,William Flores,Residential,T11,L03,319.86
+HCP-30821,2026-09-07,Bluebonnet Living,Property Manager,T11,L03,428.5
+HCP-30822,2026-09-07,Sandra Hernandez,Residential,T11,L03,99.0
+HCP-30823,2026-09-07,Noah Martinez,Residential,T12,L02,459.33
+HCP-30824,2026-09-07,Anita Gonzalez,Residential,T12,L02,638.31
+HCP-30825,2026-09-07,Brian Anderson,Residential,T12,L02,519.75
+HCP-30826,2026-09-08,Wei Miller,Residential,T01,L01,450.65
+HCP-30827,2026-09-08,Ava Sanchez,Residential,T01,L01,239.5
+HCP-30828,2026-09-08,James Singh,Residential,T01,L01,278.88
+HCP-30829,2026-09-08,Amanda King,Residential,T01,L01,549.75
+HCP-30830,2026-09-08,Paul Taylor,Residential,T01,L01,149.0
+HCP-30831,2026-09-08,Jessica Taylor,Residential,T02,L01,99.0
+HCP-30832,2026-09-08,Thomas Murphy,Residential,T02,L01,99.0
+HCP-30833,2026-09-08,Michelle Brown,Residential,T03,L02,455.91
+HCP-30834,2026-09-08,Steven Hernandez,Residential,T03,L02,384.31
+HCP-30835,2026-09-08,Prairie View Apartments,Property Manager,T03,L02,794.08
+HCP-30836,2026-09-08,Mei Nguyen,Residential,T04,L02,736.3
+HCP-30837,2026-09-08,Michelle Scott,Residential,T04,L02,571.3
+HCP-30838,2026-09-08,Tunde Miller,Residential,T04,L02,548.39
+HCP-30839,2026-09-08,Carlos Flores,Residential,T06,L02,273.97
+HCP-30840,2026-09-08,Amanda Moore,Residential,T06,L02,449.39
+HCP-30841,2026-09-08,David Jackson,Residential,T06,L02,531.19
+HCP-30842,2026-09-08,Mei Haddad,Residential,T06,L02,291.02
+HCP-30843,2026-09-08,Prairie View Apartments,Property Manager,T06,L02,287.4
+HCP-30844,2026-09-08,Patricia Baker,Residential,T06,L02,371.1
+HCP-30845,2026-09-08,Joshua Baker,Residential,T07,L01,244.92
+HCP-30846,2026-09-08,Mateo Ramirez,Residential,T07,L01,350.69
+HCP-30847,2026-09-08,Emily Thompson,Residential,T07,L01,354.2
+HCP-30848,2026-09-08,Summit Leasing Co,Property Manager,T07,L01,381.59
+HCP-30849,2026-09-08,Cedar Ridge HOA Services,Property Manager,T08,L01,99.0
+HCP-30850,2026-09-08,Sofia Thompson,Residential,T08,L01,597.58
+HCP-30851,2026-09-08,Brian Johnson,Residential,T09,L03,421.05
+HCP-30852,2026-09-08,William Tanaka,Residential,T09,L03,609.85
+HCP-30853,2026-09-08,Joshua Hill,Residential,T09,L03,99.0
+HCP-30854,2026-09-08,Yuki Ramirez,Residential,T09,L03,461.52
+HCP-30855,2026-09-08,Carlos Green,Residential,T10,L03,289.85
+HCP-30856,2026-09-08,Cedar Ridge HOA Services,Property Manager,T10,L03,626.68
+HCP-30857,2026-09-08,Kenneth Wright,Residential,T10,L03,382.01
+HCP-30858,2026-09-08,Amanda Patel,Residential,T10,L03,99.0
+HCP-30859,2026-09-08,Michael Campbell,Residential,T11,L03,460.3
+HCP-30860,2026-09-08,Charles Martinez,Residential,T11,L03,421.21
+HCP-30861,2026-09-08,Matthew Green,Residential,T11,L03,503.32
+HCP-30862,2026-09-08,Daniel Rivera,Residential,T12,L02,458.81
+HCP-30863,2026-09-08,Omar Roberts,Residential,T12,L02,99.0
+HCP-30866,2026-09-09,Mateo Lewis,Residential,T01,L01,548.59
+HCP-30867,2026-09-09,Lisa Campbell,Residential,T01,L01,369.76
+HCP-30868,2026-09-09,Linda Miller,Residential,T01,L01,600.99
+HCP-30869,2026-09-09,Sandra Lee,Residential,T01,L01,99.0
+HCP-30870,2026-09-09,Betty Anderson,Residential,T02,L01,99.0
+HCP-30871,2026-09-09,Fatima Ramirez,Residential,T02,L01,510.54
+HCP-30872,2026-09-09,Metroplex Homes LLC,Property Manager,T02,L01,629.25
+HCP-30873,2026-09-09,Prairie View Apartments,Property Manager,T03,L02,287.49
+HCP-30874,2026-09-09,Joshua Thomas,Residential,T03,L02,420.92
+HCP-30875,2026-09-09,Ava Rodriguez,Residential,T03,L02,385.48
+HCP-30876,2026-09-09,Donna White,Residential,T03,L02,277.99
+HCP-30877,2026-09-09,Mateo Martinez,Residential,T04,L02,369.28
+HCP-30878,2026-09-09,Anthony Okafor,Residential,T04,L02,430.75
+HCP-30879,2026-09-09,Nancy Martin,Residential,T07,L01,308.31
+HCP-30880,2026-09-09,Karen Nelson,Residential,T07,L01,99.0
+HCP-30881,2026-09-09,Nancy Roberts,Residential,T07,L01,320.58
+HCP-30882,2026-09-09,Ethan Martin,Residential,T08,L01,483.53
+HCP-30883,2026-09-09,Northlake Asset Mgmt,Property Manager,T08,L01,549.21
+HCP-30884,2026-09-09,Susan Martinez,Residential,T08,L01,316.73
+HCP-30885,2026-09-09,Northlake Asset Mgmt,Property Manager,T08,L01,99.0
+HCP-30886,2026-09-09,Mei Moore,Residential,T08,L01,441.81
+HCP-30887,2026-09-09,Karen Hill,Residential,T08,L01,268.25
+HCP-30888,2026-09-09,Mateo Wright,Residential,T09,L03,337.4
+HCP-30889,2026-09-09,Westgate Property Partners,Property Manager,T09,L03,501.79
+HCP-30890,2026-09-09,Sofia Davis,Residential,T09,L03,431.55
+HCP-30891,2026-09-09,Amara Thompson,Residential,T09,L03,596.84
+HCP-30892,2026-09-09,Karen Jones,Residential,T10,L03,399.98
+HCP-30893,2026-09-09,Amanda Baker,Residential,T10,L03,99.0
+HCP-30894,2026-09-09,Kenneth Johnson,Residential,T11,L03,493.97
+HCP-30895,2026-09-09,Wei Jackson,Residential,T11,L03,99.0
+HCP-30896,2026-09-09,Amara Brown,Residential,T11,L03,695.99
+HCP-30897,2026-09-09,Paul Hall,Residential,T11,L03,292.3
+HCP-30898,2026-09-09,Joshua Murphy,Residential,T11,L03,279.33
+HCP-30899,2026-09-09,Joseph Nelson,Residential,T11,L03,642.63
+HCP-30900,2026-09-09,Grace Murphy,Residential,T12,L02,386.73
+HCP-30901,2026-09-09,Paul Martin,Residential,T12,L02,528.95
+HCP-30902,2026-09-09,Joseph Jones,Residential,T12,L02,448.72
+HCP-30903,2026-09-09,Omar Rodriguez,Residential,T12,L02,390.85
+HCP-30904,2026-09-09,Steven Perez,Residential,T12,L02,99.0
+HCP-30905,2026-09-09,Susan Lee,Residential,T12,L02,710.69
+HCP-30906,2026-09-09,Kenneth Patel,Residential,T12,L02,308.94
+HCP-30908,2026-09-10,Richard Wilson,Residential,T01,L01,329.07
+HCP-30909,2026-09-10,Carlos Martinez,Residential,T01,L01,569.06
+HCP-30910,2026-09-10,Fatima Jones,Residential,T01,L01,99.0
+HCP-30911,2026-09-10,Kenneth Lewis,Residential,T01,L01,422.45
+HCP-30912,2026-09-10,Andrew Green,Residential,T01,L01,501.57
+HCP-30913,2026-09-10,Charles Moore,Residential,T01,L01,420.12
+HCP-30914,2026-09-10,Mark Clark,Residential,T02,L01,99.0
+HCP-30915,2026-09-10,Daniel Cruz,Residential,T02,L01,303.66
+HCP-30916,2026-09-10,Anita Jackson,Residential,T03,L02,279.37
+HCP-30917,2026-09-10,Brazos Rental Homes,Property Manager,T03,L02,833.18
+HCP-30918,2026-09-10,Liam Ramirez,Residential,T03,L02,679.36
+HCP-30919,2026-09-10,Maria Roberts,Residential,T03,L02,501.95
+HCP-30920,2026-09-10,Fatima Sanchez,Residential,T03,L02,319.09
+HCP-30921,2026-09-10,Karen Gonzalez,Residential,T03,L02,149.0
+HCP-30922,2026-09-10,Wei Ramirez,Residential,T03,L02,326.14
+HCP-30923,2026-09-10,Sandra Roberts,Residential,T03,L02,99.0
+HCP-30924,2026-09-10,Lone Star Property Group,Property Manager,T03,L02,358.55
+HCP-30925,2026-09-10,Elizabeth Garcia,Residential,T03,L02,379.43
+HCP-30926,2026-09-10,Charles Anderson,Residential,T03,L02,659.17
+HCP-30927,2026-09-10,Thomas Hernandez,Residential,T03,L02,99.0
+HCP-30928,2026-09-10,Olivia Roberts,Residential,T03,L02,427.16
+HCP-30929,2026-09-10,Kevin Smith,Residential,T04,L02,218.67
+HCP-30930,2026-09-10,Lucia Gonzalez,Residential,T04,L02,149.0
+HCP-30931,2026-09-10,Omar Walker,Residential,T06,L02,391.82
+HCP-30932,2026-09-10,Linda Nelson,Residential,T06,L02,406.75
+HCP-30933,2026-09-10,Richard Smith,Residential,T07,L01,796.35
+HCP-30934,2026-09-10,Michelle Moore,Residential,T07,L01,584.19
+HCP-30935,2026-09-10,James Walker,Residential,T07,L01,99.0
+HCP-30936,2026-09-10,Thomas Tanaka,Residential,T07,L01,99.0
+HCP-30937,2026-09-10,Noah Lee,Residential,T07,L01,377.98
+HCP-30938,2026-09-10,Sarah Harris,Residential,T08,L01,99.0
+HCP-30939,2026-09-10,Thomas Lewis,Residential,T08,L01,577.36
+HCP-30940,2026-09-10,Kenneth Wilson,Residential,T08,L01,351.49
+HCP-30941,2026-09-10,Lucia Taylor,Residential,T09,L03,176.64
+HCP-30942,2026-09-10,Charles Tanaka,Residential,T09,L03,99.0
+HCP-30943,2026-09-10,Jennifer Ramirez,Residential,T10,L03,280.84
+HCP-30944,2026-09-10,Joseph Lewis,Residential,T11,L03,584.7
+HCP-30945,2026-09-10,Omar Clark,Residential,T11,L03,149.0
+HCP-30946,2026-09-10,Daniel Ramirez,Residential,T11,L03,340.51
+HCP-30947,2026-09-10,Tunde King,Residential,T12,L02,99.0
+HCP-30948,2026-09-10,Nancy Green,Residential,T12,L02,392.09
+HCP-30949,2026-09-11,Thomas Lee,Residential,T01,L01,345.23
+HCP-30950,2026-09-11,Trinity Residential Mgmt,Property Manager,T01,L01,349.77
+HCP-30951,2026-09-11,Jennifer Tanaka,Residential,T01,L01,99.0
+HCP-30952,2026-09-11,David Rodriguez,Residential,T01,L01,414.78
+HCP-30953,2026-09-11,Maria Smith,Residential,T01,L01,369.43
+HCP-30954,2026-09-11,Tunde Thomas,Residential,T02,L01,99.0
+HCP-30955,2026-09-11,Raj Robinson,Residential,T02,L01,426.69
+HCP-30956,2026-09-11,Prairie View Apartments,Property Manager,T03,L02,388.64
+HCP-30957,2026-09-11,Fatima Moore,Residential,T03,L02,316.95
+HCP-30958,2026-09-11,David Green,Residential,T03,L02,507.83
+HCP-30959,2026-09-11,Mateo Adams,Residential,T04,L02,99.0
+HCP-30960,2026-09-11,Mateo Martin,Residential,T04,L02,726.1
+HCP-30961,2026-09-11,Amara Mitchell,Residential,T04,L02,99.0
+HCP-30962,2026-09-11,Sarah Wright,Residential,T04,L02,455.84
+HCP-30963,2026-09-11,Ashley Lopez,Residential,T04,L02,626.97
+HCP-30964,2026-09-11,Mei Okafor,Residential,T04,L02,397.59
+HCP-30965,2026-09-11,Jennifer Ramirez,Residential,T04,L02,314.77
+HCP-30966,2026-09-11,Patricia Tanaka,Residential,T04,L02,430.04
+HCP-30967,2026-09-11,Raj Lopez,Residential,T04,L02,233.75
+HCP-30968,2026-09-11,Matthew Jones,Residential,T04,L02,546.09
+HCP-30969,2026-09-11,Nancy Miller,Residential,T07,L01,392.69
+HCP-30970,2026-09-11,Brian Cruz,Residential,T07,L01,493.11
+HCP-30971,2026-09-11,Matthew Chen,Residential,T07,L01,567.14
+HCP-30972,2026-09-11,Olivia Hall,Residential,T07,L01,748.7
+HCP-30973,2026-09-11,Cedar Ridge HOA Services,Property Manager,T08,L01,533.51
+HCP-30974,2026-09-11,Daniel Wright,Residential,T08,L01,99.0
+HCP-30975,2026-09-11,Ava Lewis,Residential,T08,L01,434.7
+HCP-30976,2026-09-11,Donna Brown,Residential,T09,L03,416.28
+HCP-30977,2026-09-11,Joseph Murphy,Residential,T09,L03,392.05
+HCP-30978,2026-09-11,Carlos Robinson,Residential,T09,L03,289.43
+HCP-30979,2026-09-11,Charles Green,Residential,T10,L03,453.54
+HCP-30980,2026-09-11,Steven Robinson,Residential,T10,L03,99.0
+HCP-30981,2026-09-11,Elizabeth Baker,Residential,T10,L03,261.06
+HCP-30982,2026-09-11,Joshua Martinez,Residential,T10,L03,149.0
+HCP-30983,2026-09-11,Anthony Smith,Residential,T10,L03,411.78
+HCP-30984,2026-09-11,Carol Kowalski,Residential,T10,L03,99.0
+HCP-30985,2026-09-11,Mei Cruz,Residential,T10,L03,452.42
+HCP-30986,2026-09-11,Michelle Wilson,Residential,T11,L03,99.0
+HCP-30987,2026-09-11,Amanda Nguyen,Residential,T11,L03,784.33
+HCP-30988,2026-09-11,Lisa Hill,Residential,T11,L03,264.47
+HCP-30989,2026-09-11,Ethan Green,Residential,T11,L03,99.0
+HCP-30990,2026-09-11,Wei Lee,Residential,T11,L03,483.51
+HCP-30991,2026-09-11,Carlos Walker,Residential,T11,L03,380.65
+HCP-30992,2026-09-11,Patricia Thomas,Residential,T11,L03,336.15
+HCP-30993,2026-09-11,Mateo Clark,Residential,T12,L02,373.43
+HCP-30994,2026-09-11,Brian Allen,Residential,T12,L02,445.73
+HCP-30995,2026-09-11,Elm Street Holdings,Property Manager,T12,L02,149.0
+HCP-30996,2026-09-11,Tunde Hill,Residential,T12,L02,304.32
+HCP-30997,2026-09-11,Sarah Hill,Residential,T12,L02,750.8
+HCP-30999,2026-09-12,Susan Nguyen,Residential,T01,L01,436.95
+HCP-31000,2026-09-12,Brian Reyes,Residential,T01,L01,248.6
+HCP-31001,2026-09-12,Northlake Asset Mgmt,Property Manager,T01,L01,511.97
+HCP-31002,2026-09-12,Joseph Jones,Residential,T02,L01,534.72
+HCP-31003,2026-09-12,Sofia Carter,Residential,T02,L01,359.02
+HCP-31004,2026-09-12,Maria Brown,Residential,T03,L02,99.0
+HCP-31005,2026-09-12,Kimberly Hill,Residential,T03,L02,332.63
+HCP-31006,2026-09-12,Joshua Haddad,Residential,T03,L02,385.48
+HCP-31007,2026-09-12,Michael Green,Residential,T03,L02,616.44
+HCP-31008,2026-09-12,Yuki Young,Residential,T03,L02,99.0
+HCP-31009,2026-09-12,Anthony Wright,Residential,T04,L02,549.67
+HCP-31010,2026-09-12,Prairie View Apartments,Property Manager,T04,L02,445.32
+HCP-31011,2026-09-12,Betty Gonzalez,Residential,T07,L01,230.02
+HCP-31012,2026-09-12,Mateo Brown,Residential,T07,L01,149.0
+HCP-31013,2026-09-12,Thomas Nguyen,Residential,T07,L01,308.06
+HCP-31014,2026-09-12,James Rodriguez,Residential,T08,L01,393.3
+HCP-31015,2026-09-12,Westgate Property Partners,Property Manager,T08,L01,450.07
+HCP-31016,2026-09-12,David Taylor,Residential,T08,L01,312.97
+HCP-31017,2026-09-12,Tunde Green,Residential,T08,L01,324.54
+HCP-31018,2026-09-12,Bluebonnet Living,Property Manager,T08,L01,99.0
+HCP-31019,2026-09-12,Ethan Flores,Residential,T08,L01,738.74
+HCP-31020,2026-09-12,Richard Nguyen,Residential,T10,L03,467.84
+HCP-31021,2026-09-12,Mark King,Residential,T10,L03,506.4
+HCP-31022,2026-09-12,Betty Reyes,Residential,T10,L03,99.0
+HCP-31023,2026-09-12,Amanda Kowalski,Residential,T11,L03,310.56
+HCP-31024,2026-09-12,Ava Lewis,Residential,T11,L03,476.16
+HCP-31025,2026-09-12,Michelle Cruz,Residential,T12,L02,149.0
+HCP-31026,2026-09-12,Prairie View Apartments,Property Manager,T12,L02,267.15
+HCP-31027,2026-09-12,Maria Garcia,Residential,T12,L02,99.0
+HCP-31028,2026-09-12,Susan Rodriguez,Residential,T12,L02,647.42
+HCP-31029,2026-09-12,Donna Carter,Residential,T12,L02,387.85
+HCP-31031,2026-09-14,Tunde Cruz,Residential,T02,L01,1020.06
+HCP-31032,2026-09-14,Yuki Adams,Residential,T02,L01,99.0
+HCP-31033,2026-09-14,Kevin Robinson,Residential,T02,L01,99.0
+HCP-31034,2026-09-14,Andrew Murphy,Residential,T02,L01,99.0
+HCP-31035,2026-09-14,Fatima Chen,Residential,T03,L02,327.11
+HCP-31036,2026-09-14,Anita Roberts,Residential,T03,L02,391.21
+HCP-31037,2026-09-14,Anita Sanchez,Residential,T03,L02,99.0
+HCP-31038,2026-09-14,Charles Gonzalez,Residential,T03,L02,435.23
+HCP-31039,2026-09-14,Daniel Wilson,Residential,T03,L02,422.39
+HCP-31040,2026-09-14,Nancy White,Residential,T03,L02,388.15
+HCP-31041,2026-09-14,Sofia Johnson,Residential,T04,L02,381.31
+HCP-31042,2026-09-14,Liam White,Residential,T04,L02,99.0
+HCP-31043,2026-09-14,Daniel Kowalski,Residential,T04,L02,385.96
+HCP-31044,2026-09-14,Jennifer Roberts,Residential,T04,L02,564.45
+HCP-31045,2026-09-14,Susan Green,Residential,T04,L02,371.61
+HCP-31046,2026-09-14,Sofia Haddad,Residential,T06,L02,643.74
+HCP-31047,2026-09-14,Anthony Campbell,Residential,T06,L02,436.59
+HCP-31048,2026-09-14,Sarah Lewis,Residential,T06,L02,99.0
+HCP-31049,2026-09-14,Charles Sanchez,Residential,T06,L02,422.02
+HCP-31050,2026-09-14,Grace Wilson,Residential,T07,L01,99.0
+HCP-31051,2026-09-14,Steven Sanchez,Residential,T07,L01,606.37
+HCP-31052,2026-09-14,Redbud Realty Mgmt,Property Manager,T07,L01,464.78
+HCP-31053,2026-09-14,Mateo Ramirez,Residential,T07,L01,848.14
+HCP-31054,2026-09-14,Daniel Flores,Residential,T07,L01,342.0
+HCP-31055,2026-09-14,Patricia Williams,Residential,T07,L01,99.0
+HCP-31056,2026-09-14,Karen Jones,Residential,T07,L01,271.66
+HCP-31057,2026-09-14,Tunde Kowalski,Residential,T08,L01,327.42
+HCP-31058,2026-09-14,Kevin Scott,Residential,T08,L01,592.74
+HCP-31059,2026-09-14,Mateo Murphy,Residential,T08,L01,441.37
+HCP-31060,2026-09-14,Hiro Scott,Residential,T08,L01,299.63
+HCP-31061,2026-09-14,Thomas Robinson,Residential,T09,L03,99.0
+HCP-31062,2026-09-14,Ethan Lee,Residential,T09,L03,694.81
+HCP-31063,2026-09-14,Donna Lewis,Residential,T09,L03,583.09
+HCP-31064,2026-09-14,Omar Okafor,Residential,T09,L03,300.86
+HCP-31065,2026-09-14,Richard King,Residential,T09,L03,285.34
+HCP-31066,2026-09-14,Daniel Garcia,Residential,T09,L03,351.03
+HCP-31067,2026-09-14,Sandra Young,Residential,T10,L03,630.31
+HCP-31068,2026-09-14,Kimberly Murphy,Residential,T11,L03,613.58
+HCP-31069,2026-09-14,Paul King,Residential,T11,L03,388.6
+HCP-31070,2026-09-14,Raj Murphy,Residential,T11,L03,441.19
+HCP-31071,2026-09-14,Westgate Property Partners,Property Manager,T11,L03,660.28
+HCP-31072,2026-09-14,Nancy Kowalski,Residential,T12,L02,99.0
+HCP-31073,2026-09-14,Olivia Patel,Residential,T12,L02,99.0
+HCP-31074,2026-09-14,Maria Adams,Residential,T12,L02,356.81
+HCP-31078,2026-09-15,Andrew Tanaka,Residential,T01,L01,99.0
+HCP-31079,2026-09-15,Ethan Martin,Residential,T01,L01,360.78
+HCP-31080,2026-09-15,William Haddad,Residential,T01,L01,99.0
+HCP-31081,2026-09-15,Sarah Young,Residential,T02,L01,294.38
+HCP-31082,2026-09-15,Lisa Chen,Residential,T03,L02,435.26
+HCP-31083,2026-09-15,Thomas Mitchell,Residential,T03,L02,315.35
+HCP-31084,2026-09-15,Tunde Hill,Residential,T03,L02,561.03
+HCP-31085,2026-09-15,Linda Davis,Residential,T03,L02,427.54
+HCP-31086,2026-09-15,Andrew Singh,Residential,T03,L02,933.46
+HCP-31087,2026-09-15,Andrew Perez,Residential,T03,L02,308.54
+HCP-31088,2026-09-15,Michael Wilson,Residential,T04,L02,481.84
+HCP-31089,2026-09-15,Ava Gonzalez,Residential,T04,L02,521.79
+HCP-31090,2026-09-15,Tunde Sanchez,Residential,T04,L02,667.23
+HCP-31091,2026-09-15,Susan Brown,Residential,T04,L02,402.93
+HCP-31092,2026-09-15,Mark Garcia,Residential,T06,L02,576.56
+HCP-31093,2026-09-15,Pecan Grove Communities,Property Manager,T07,L01,444.8
+HCP-31094,2026-09-15,Elizabeth Sanchez,Residential,T07,L01,373.26
+HCP-31095,2026-09-15,James Chen,Residential,T07,L01,430.23
+HCP-31096,2026-09-15,Cedar Ridge HOA Services,Property Manager,T08,L01,348.11
+HCP-31097,2026-09-15,Nancy Carter,Residential,T08,L01,352.2
+HCP-31098,2026-09-15,Ethan Wilson,Residential,T09,L03,149.0
+HCP-31099,2026-09-15,Carlos Patel,Residential,T09,L03,608.64
+HCP-31100,2026-09-15,Patricia Brown,Residential,T10,L03,99.0
+HCP-31101,2026-09-15,Omar Davis,Residential,T10,L03,285.59
+HCP-31102,2026-09-15,Sandra Smith,Residential,T11,L03,699.08
+HCP-31103,2026-09-15,Ashley Rivera,Residential,T11,L03,467.93
+HCP-31104,2026-09-15,Ashley Murphy,Residential,T11,L03,421.01
+HCP-31105,2026-09-15,Brazos Rental Homes,Property Manager,T12,L02,99.0
+HCP-31106,2026-09-15,Joseph Green,Residential,T12,L02,619.6
+HCP-31107,2026-09-15,Carlos Tanaka,Residential,T12,L02,1356.45
+HCP-31108,2026-09-15,Ava Clark,Residential,T12,L02,573.52
+HCP-31109,2026-09-15,Elm Street Holdings,Property Manager,T12,L02,393.13
+HCP-31110,2026-09-15,Michael Adams,Residential,T12,L02,229.98
+HCP-31111,2026-09-16,Linda Hall,Residential,T01,L01,99.0
+HCP-31112,2026-09-16,Anthony Patel,Residential,T01,L01,370.65
+HCP-31113,2026-09-16,Donna Harris,Residential,T01,L01,434.56
+HCP-31114,2026-09-16,Westgate Property Partners,Property Manager,T01,L01,417.66
+HCP-31115,2026-09-16,Richard Sanchez,Residential,T02,L01,281.01
+HCP-31116,2026-09-16,Carol Campbell,Residential,T02,L01,630.82
+HCP-31117,2026-09-16,James Thompson,Residential,T02,L01,483.2
+HCP-31118,2026-09-16,Karen Miller,Residential,T02,L01,338.77
+HCP-31119,2026-09-16,Lisa Jones,Residential,T03,L02,356.37
+HCP-31120,2026-09-16,Grace Rivera,Residential,T03,L02,411.1
+HCP-31121,2026-09-16,Daniel Hall,Residential,T03,L02,463.8
+HCP-31122,2026-09-16,Jennifer Rodriguez,Residential,T04,L02,358.5
+HCP-31123,2026-09-16,Noah Walker,Residential,T04,L02,99.0
+HCP-31124,2026-09-16,Mei Wilson,Residential,T04,L02,750.61
+HCP-31125,2026-09-16,Joshua Carter,Residential,T04,L02,494.79
+HCP-31126,2026-09-16,Kevin Murphy,Residential,T06,L02,446.89
+HCP-31127,2026-09-16,Redbud Realty Mgmt,Property Manager,T06,L02,99.0
+HCP-31128,2026-09-16,Carlos Jackson,Residential,T07,L01,99.0
+HCP-31129,2026-09-16,Thomas Anderson,Residential,T07,L01,579.59
+HCP-31130,2026-09-16,Westgate Property Partners,Property Manager,T07,L01,384.26
+HCP-31131,2026-09-16,Lucia Gonzalez,Residential,T08,L01,349.29
+HCP-31132,2026-09-16,Maria Ramirez,Residential,T08,L01,301.54
+HCP-31133,2026-09-16,Grace Brown,Residential,T08,L01,521.64
+HCP-31134,2026-09-16,Bluebonnet Living,Property Manager,T08,L01,237.74
+HCP-31135,2026-09-16,Carlos Lewis,Residential,T08,L01,399.46
+HCP-31136,2026-09-16,Raj Murphy,Residential,T09,L03,448.63
+HCP-31137,2026-09-16,Steven Thompson,Residential,T09,L03,380.53
+HCP-31138,2026-09-16,Michelle King,Residential,T09,L03,149.0
+HCP-31139,2026-09-16,Sarah Lewis,Residential,T09,L03,325.7
+HCP-31140,2026-09-16,Kimberly Taylor,Residential,T09,L03,550.93
+HCP-31141,2026-09-16,Michelle Hernandez,Residential,T10,L03,434.34
+HCP-31142,2026-09-16,Hiro Roberts,Residential,T10,L03,149.0
+HCP-31143,2026-09-16,Maria Allen,Residential,T10,L03,324.96
+HCP-31144,2026-09-16,Elm Street Holdings,Property Manager,T10,L03,99.0
+HCP-31145,2026-09-16,Sandra Roberts,Residential,T10,L03,577.8
+HCP-31146,2026-09-16,Thomas Okafor,Residential,T10,L03,99.0
+HCP-31147,2026-09-16,Omar Okafor,Residential,T10,L03,460.66
+HCP-31148,2026-09-16,Grace Cruz,Residential,T11,L03,430.23
+HCP-31149,2026-09-16,Steven Brown,Residential,T11,L03,612.13
+HCP-31150,2026-09-16,Joshua Okafor,Residential,T11,L03,786.41
+HCP-31151,2026-09-16,Michael Campbell,Residential,T12,L02,617.95
+HCP-31152,2026-09-16,Lisa Johnson,Residential,T12,L02,548.67
+HCP-31157,2026-09-17,Sofia Gonzalez,Residential,T01,L01,99.0
+HCP-31158,2026-09-17,Grace Tanaka,Residential,T01,L01,463.99
+HCP-31159,2026-09-17,Jennifer Torres,Residential,T01,L01,99.0
+HCP-31160,2026-09-17,Kenneth Anderson,Residential,T01,L01,241.95
+HCP-31161,2026-09-17,Ava Baker,Residential,T01,L01,99.0
+HCP-31162,2026-09-17,Jennifer Hernandez,Residential,T02,L01,472.98
+HCP-31163,2026-09-17,Maria Williams,Residential,T02,L01,483.74
+HCP-31164,2026-09-17,Charles Baker,Residential,T02,L01,99.0
+HCP-31165,2026-09-17,Northlake Asset Mgmt,Property Manager,T02,L01,217.54
+HCP-31166,2026-09-17,David White,Residential,T02,L01,321.34
+HCP-31167,2026-09-17,Anita Nelson,Residential,T02,L01,394.5
+HCP-31168,2026-09-17,Sofia Rivera,Residential,T03,L02,99.0
+HCP-31169,2026-09-17,Yuki Robinson,Residential,T03,L02,599.1
+HCP-31170,2026-09-17,Susan Singh,Residential,T03,L02,428.74
+HCP-31171,2026-09-17,Trinity Residential Mgmt,Property Manager,T03,L02,607.04
+HCP-31172,2026-09-17,Linda White,Residential,T03,L02,568.13
+HCP-31173,2026-09-17,Omar Reyes,Residential,T03,L02,501.25
+HCP-31174,2026-09-17,Kevin Thomas,Residential,T03,L02,456.95
+HCP-31175,2026-09-17,Kimberly Moore,Residential,T03,L02,632.37
+HCP-31176,2026-09-17,Sofia Martin,Residential,T03,L02,378.36
+HCP-31177,2026-09-17,Susan Wilson,Residential,T04,L02,384.68
+HCP-31178,2026-09-17,Lucia Mitchell,Residential,T04,L02,335.29
+HCP-31179,2026-09-17,Andrew Smith,Residential,T04,L02,709.42
+HCP-31180,2026-09-17,Maria Green,Residential,T04,L02,149.0
+HCP-31181,2026-09-17,Maria Rodriguez,Residential,T04,L02,99.0
+HCP-31182,2026-09-17,Donna Rodriguez,Residential,T06,L02,99.0
+HCP-31183,2026-09-17,Lone Star Property Group,Property Manager,T06,L02,293.34
+HCP-31184,2026-09-17,Nancy Rivera,Residential,T06,L02,513.11
+HCP-31185,2026-09-17,Robert Rivera,Residential,T07,L01,511.99
+HCP-31186,2026-09-17,Noah Flores,Residential,T07,L01,1080.13
+HCP-31187,2026-09-17,Northlake Asset Mgmt,Property Manager,T08,L01,420.61
+HCP-31188,2026-09-17,Yuki Hill,Residential,T08,L01,149.0
+HCP-31189,2026-09-17,Lisa Thompson,Residential,T08,L01,276.74
+HCP-31190,2026-09-17,Lisa Murphy,Residential,T09,L03,338.33
+HCP-31192,2026-09-17,Karen King,Residential,T09,L03,99.0
+HCP-31193,2026-09-17,Omar Nguyen,Residential,T09,L03,414.92
+HCP-31194,2026-09-17,Northlake Asset Mgmt,Property Manager,T10,L03,409.64
+HCP-31195,2026-09-17,Brazos Rental Homes,Property Manager,T11,L03,886.2
+HCP-31196,2026-09-17,Ethan Williams,Residential,T11,L03,277.1
+HCP-31197,2026-09-17,Richard Baker,Residential,T12,L02,363.94
+HCP-31198,2026-09-17,Kenneth Hill,Residential,T12,L02,411.57
+HCP-31199,2026-09-17,Robert Carter,Residential,T12,L02,99.0
+HCP-31200,2026-09-17,Ashley Hall,Residential,T12,L02,539.9
+HCP-31201,2026-09-18,Mateo King,Residential,T02,L01,370.23
+HCP-31202,2026-09-18,Jessica Okafor,Residential,T02,L01,382.46
+HCP-31203,2026-09-18,Kimberly Singh,Residential,T03,L02,99.0
+HCP-31204,2026-09-18,Metroplex Homes LLC,Property Manager,T03,L02,805.34
+HCP-31205,2026-09-18,Tunde Martinez,Residential,T03,L02,403.43
+HCP-31206,2026-09-18,Paul Davis,Residential,T03,L02,149.0
+HCP-31207,2026-09-18,Mei Rivera,Residential,T03,L02,491.04
+HCP-31208,2026-09-18,Andrew Singh,Residential,T03,L02,308.46
+HCP-31209,2026-09-18,Jennifer Singh,Residential,T04,L02,99.0
+HCP-31210,2026-09-18,Joseph Johnson,Residential,T04,L02,647.94
+HCP-31211,2026-09-18,Donna Williams,Residential,T04,L02,357.79
+HCP-31212,2026-09-18,Ava Allen,Residential,T04,L02,321.32
+HCP-31213,2026-09-18,Andrew Martinez,Residential,T04,L02,255.28
+HCP-31214,2026-09-18,Oakline Rentals,Property Manager,T06,L02,99.0
+HCP-31215,2026-09-18,Karen Torres,Residential,T06,L02,514.35
+HCP-31216,2026-09-18,Steven Allen,Residential,T06,L02,660.4
+HCP-31217,2026-09-18,Betty Kowalski,Residential,T07,L01,99.0
+HCP-31218,2026-09-18,Noah Perez,Residential,T07,L01,283.3
+HCP-31219,2026-09-18,Mateo Moore,Residential,T07,L01,442.51
+HCP-31220,2026-09-18,James Robinson,Residential,T07,L01,759.28
+HCP-31221,2026-09-18,Lisa Hall,Residential,T07,L01,99.0
+HCP-31222,2026-09-18,Thomas Campbell,Residential,T07,L01,385.08
+HCP-31223,2026-09-18,Raj Taylor,Residential,T07,L01,365.71
+HCP-31224,2026-09-18,James Robinson,Residential,T07,L01,302.54
+HCP-31225,2026-09-18,Charles Mitchell,Residential,T08,L01,99.0
+HCP-31226,2026-09-18,Lisa Anderson,Residential,T08,L01,578.8
+HCP-31227,2026-09-18,Lisa Martinez,Residential,T08,L01,510.59
+HCP-31228,2026-09-18,Raj Adams,Residential,T09,L03,570.48
+HCP-31229,2026-09-18,Michael Torres,Residential,T10,L03,406.93
+HCP-31230,2026-09-18,Amanda Haddad,Residential,T10,L03,431.66
+HCP-31231,2026-09-18,Jennifer Brown,Residential,T10,L03,397.19
+HCP-31232,2026-09-18,Karen Smith,Residential,T11,L03,212.26
+HCP-31233,2026-09-18,Steven Chen,Residential,T11,L03,470.9
+HCP-31234,2026-09-18,Cedar Ridge HOA Services,Property Manager,T12,L02,923.91
+HCP-31237,2026-09-19,Mark Ramirez,Residential,T01,L01,246.98
+HCP-31238,2026-09-19,Mateo Okafor,Residential,T02,L01,261.42
+HCP-31239,2026-09-19,Ava Chen,Residential,T03,L02,381.08
+HCP-31240,2026-09-19,Hiro Nelson,Residential,T03,L02,470.12
+HCP-31241,2026-09-19,Carol Gonzalez,Residential,T04,L02,495.33
+HCP-31242,2026-09-19,Linda Green,Residential,T04,L02,99.0
+HCP-31243,2026-09-19,Robert Nguyen,Residential,T06,L02,440.6
+HCP-31244,2026-09-19,Amanda Martinez,Residential,T08,L01,452.45
+HCP-31245,2026-09-19,Daniel Gonzalez,Residential,T08,L01,324.23
+HCP-31246,2026-09-19,Tunde Baker,Residential,T10,L03,322.7
+HCP-31247,2026-09-19,Kevin Johnson,Residential,T10,L03,99.0
+HCP-31248,2026-09-19,Prairie View Apartments,Property Manager,T10,L03,298.76
+HCP-31249,2026-09-19,Olivia Cruz,Residential,T10,L03,491.14
+HCP-31250,2026-09-19,Michelle Jackson,Residential,T12,L02,860.74
+HCP-31253,2026-09-21,Patricia Davis,Residential,T01,L01,300.74
+HCP-31254,2026-09-21,Joseph White,Residential,T01,L01,565.88
+HCP-31255,2026-09-21,Amara Gonzalez,Residential,T02,L01,333.06
+HCP-31256,2026-09-21,Wei Murphy,Residential,T02,L01,99.0
+HCP-31257,2026-09-21,Sarah Martin,Residential,T03,L02,521.12
+HCP-31258,2026-09-21,Ava Robinson,Residential,T04,L02,526.02
+HCP-31259,2026-09-21,Mei Harris,Residential,T04,L02,330.26
+HCP-31260,2026-09-21,Ava Jones,Residential,T04,L02,245.46
+HCP-31261,2026-09-21,Karen Scott,Residential,T04,L02,149.0
+HCP-31262,2026-09-21,Tunde Clark,Residential,T06,L02,149.0
+HCP-31263,2026-09-21,Emily Jackson,Residential,T06,L02,281.87
+HCP-31264,2026-09-21,Joseph Martin,Residential,T06,L02,377.61
+HCP-31265,2026-09-21,Lone Star Property Group,Property Manager,T06,L02,262.54
+HCP-31266,2026-09-21,Karen Scott,Residential,T07,L01,606.23
+HCP-31267,2026-09-21,Paul Robinson,Residential,T07,L01,507.42
+HCP-31268,2026-09-21,Tunde Anderson,Residential,T08,L01,223.29
+HCP-31269,2026-09-21,Elm Street Holdings,Property Manager,T08,L01,99.0
+HCP-31270,2026-09-21,Lisa Lopez,Residential,T08,L01,99.0
+HCP-31271,2026-09-21,Michael Allen,Residential,T08,L01,384.52
+HCP-31272,2026-09-21,Brian Hernandez,Residential,T09,L03,860.75
+HCP-31273,2026-09-21,Prairie View Apartments,Property Manager,T09,L03,603.4
+HCP-31274,2026-09-21,Steven Wright,Residential,T09,L03,99.0
+HCP-31275,2026-09-21,Lucia Reyes,Residential,T09,L03,99.0
+HCP-31276,2026-09-21,Northlake Asset Mgmt,Property Manager,T10,L03,99.0
+HCP-31277,2026-09-21,Brian Flores,Residential,T10,L03,99.0
+HCP-31278,2026-09-21,Omar Miller,Residential,T11,L03,835.24
+HCP-31279,2026-09-21,Richard Nelson,Residential,T12,L02,330.46
+HCP-31280,2026-09-21,Karen Ramirez,Residential,T12,L02,445.01
+HCP-31281,2026-09-21,Maria Haddad,Residential,T12,L02,579.71
+HCP-31282,2026-09-21,Raj Torres,Residential,T12,L02,238.44
+HCP-31283,2026-09-21,Michelle Young,Residential,T12,L02,99.0
+HCP-31285,2026-09-22,Hiro Perez,Residential,T01,L01,661.61
+HCP-31286,2026-09-22,Bluebonnet Living,Property Manager,T01,L01,417.79
+HCP-31287,2026-09-22,Steven Nguyen,Residential,T01,L01,477.52
+HCP-31288,2026-09-22,James Ramirez,Residential,T01,L01,380.57
+HCP-31289,2026-09-22,Trinity Residential Mgmt,Property Manager,T01,L01,531.13
+HCP-31290,2026-09-22,Karen Miller,Residential,T02,L01,99.0
+HCP-31291,2026-09-22,Carlos Ramirez,Residential,T02,L01,491.98
+HCP-31292,2026-09-22,Patricia Baker,Residential,T02,L01,99.0
+HCP-31293,2026-09-22,Andrew Okafor,Residential,T02,L01,548.6
+HCP-31294,2026-09-22,Kimberly Chen,Residential,T02,L01,99.0
+HCP-31295,2026-09-22,Mateo Green,Residential,T03,L02,206.62
+HCP-31296,2026-09-22,Northlake Asset Mgmt,Property Manager,T03,L02,558.74
+HCP-31297,2026-09-22,Steven Sanchez,Residential,T04,L02,621.61
+HCP-31298,2026-09-22,Joshua Perez,Residential,T04,L02,851.34
+HCP-31299,2026-09-22,Hiro Clark,Residential,T04,L02,290.38
+HCP-31300,2026-09-22,Mateo Nelson,Residential,T04,L02,417.99
+HCP-31301,2026-09-22,Anthony Murphy,Residential,T04,L02,332.32
+HCP-31302,2026-09-22,Lucia Ramirez,Residential,T06,L02,617.32
+HCP-31303,2026-09-22,Fatima Moore,Residential,T06,L02,325.64
+HCP-31304,2026-09-22,Yuki Chen,Residential,T06,L02,533.54
+HCP-31305,2026-09-22,Olivia Okafor,Residential,T06,L02,434.48
+HCP-31306,2026-09-22,Anthony Williams,Residential,T06,L02,281.12
+HCP-31307,2026-09-22,Betty Murphy,Residential,T07,L01,281.28
+HCP-31308,2026-09-22,Fatima Martin,Residential,T07,L01,337.46
+HCP-31309,2026-09-22,Jennifer Thomas,Residential,T07,L01,372.96
+HCP-31310,2026-09-22,Noah Okafor,Residential,T08,L01,99.0
+HCP-31311,2026-09-22,Elm Street Holdings,Property Manager,T08,L01,348.22
+HCP-31312,2026-09-22,Thomas Martin,Residential,T08,L01,583.97
+HCP-31313,2026-09-22,Mark Clark,Residential,T08,L01,283.12
+HCP-31314,2026-09-22,Robert Jackson,Residential,T09,L03,621.93
+HCP-31315,2026-09-22,Andrew Torres,Residential,T10,L03,99.0
+HCP-31316,2026-09-22,Carol Tanaka,Residential,T10,L03,99.0
+HCP-31317,2026-09-22,Fatima Miller,Residential,T11,L03,218.52
+HCP-31318,2026-09-22,Jessica Taylor,Residential,T11,L03,724.8
+HCP-31319,2026-09-22,Linda Davis,Residential,T11,L03,242.52
+HCP-31320,2026-09-22,Lisa Williams,Residential,T11,L03,149.0
+HCP-31321,2026-09-22,Bluebonnet Living,Property Manager,T11,L03,619.94
+HCP-31322,2026-09-22,Carlos Lee,Residential,T11,L03,417.4
+HCP-31323,2026-09-22,Daniel Haddad,Residential,T11,L03,315.43
+HCP-31324,2026-09-22,Karen Murphy,Residential,T12,L02,99.0
+HCP-31325,2026-09-22,Michelle Jackson,Residential,T12,L02,380.52
+HCP-31326,2026-09-22,Lone Star Property Group,Property Manager,T12,L02,508.96
+HCP-31327,2026-09-22,Andrew Gonzalez,Residential,T12,L02,669.08
+HCP-31328,2026-09-22,Mateo Gonzalez,Residential,T12,L02,474.89
+HCP-31329,2026-09-22,Patricia Rodriguez,Residential,T12,L02,289.27
+HCP-31330,2026-09-23,Noah Hall,Residential,T01,L01,496.23
+HCP-31331,2026-09-23,Maria Wilson,Residential,T01,L01,510.79
+HCP-31332,2026-09-23,Lucia Rodriguez,Residential,T01,L01,379.53
+HCP-31333,2026-09-23,Lucia Hill,Residential,T01,L01,293.67
+HCP-31334,2026-09-23,Susan Hall,Residential,T01,L01,99.0
+HCP-31335,2026-09-23,William Gonzalez,Residential,T01,L01,263.2
+HCP-31336,2026-09-23,Yuki Torres,Residential,T02,L01,439.03
+HCP-31337,2026-09-23,Andrew Martin,Residential,T02,L01,335.6
+HCP-31338,2026-09-23,Grace Anderson,Residential,T02,L01,301.46
+HCP-31339,2026-09-23,Anthony Taylor,Residential,T02,L01,774.74
+HCP-31340,2026-09-23,Elizabeth Gonzalez,Residential,T03,L02,99.0
+HCP-31341,2026-09-23,Metroplex Homes LLC,Property Manager,T03,L02,686.96
+HCP-31342,2026-09-23,James Taylor,Residential,T04,L02,803.45
+HCP-31343,2026-09-23,Michael Wright,Residential,T04,L02,149.0
+HCP-31344,2026-09-23,Daniel Carter,Residential,T04,L02,99.0
+HCP-31345,2026-09-23,Linda Brown,Residential,T04,L02,391.07
+HCP-31346,2026-09-23,Mei Allen,Residential,T04,L02,566.05
+HCP-31347,2026-09-23,Brian Torres,Residential,T04,L02,99.0
+HCP-31348,2026-09-23,Noah Gonzalez,Residential,T07,L01,942.61
+HCP-31349,2026-09-23,Mark Walker,Residential,T07,L01,344.95
+HCP-31350,2026-09-23,Andrew Moore,Residential,T07,L01,697.28
+HCP-31351,2026-09-23,Brian Hernandez,Residential,T07,L01,99.0
+HCP-31352,2026-09-23,Maria Smith,Residential,T07,L01,99.0
+HCP-31353,2026-09-23,Hiro Johnson,Residential,T07,L01,316.25
+HCP-31354,2026-09-23,Linda Cruz,Residential,T08,L01,332.48
+HCP-31355,2026-09-23,Raj Robinson,Residential,T08,L01,582.09
+HCP-31356,2026-09-23,Michael Haddad,Residential,T08,L01,257.89
+HCP-31357,2026-09-23,Hiro Carter,Residential,T08,L01,149.0
+HCP-31358,2026-09-23,Charles Brown,Residential,T09,L03,429.73
+HCP-31359,2026-09-23,Oakline Rentals,Property Manager,T09,L03,782.58
+HCP-31360,2026-09-23,Ava King,Residential,T10,L03,99.0
+HCP-31361,2026-09-23,Steven Baker,Residential,T10,L03,479.35
+HCP-31362,2026-09-23,Pecan Grove Communities,Property Manager,T11,L03,512.09
+HCP-31363,2026-09-23,Kevin Jones,Residential,T12,L02,359.88
+HCP-31364,2026-09-23,Grace Roberts,Residential,T12,L02,342.46
+HCP-31365,2026-09-23,Bluebonnet Living,Property Manager,T12,L02,195.58
+HCP-31366,2026-09-24,Olivia Ramirez,Residential,T01,L01,518.64
+HCP-31367,2026-09-24,Anthony Sanchez,Residential,T01,L01,462.6
+HCP-31368,2026-09-24,Trinity Residential Mgmt,Property Manager,T01,L01,347.99
+HCP-31369,2026-09-24,Jennifer Sanchez,Residential,T01,L01,490.75
+HCP-31370,2026-09-24,Anthony White,Residential,T02,L01,289.78
+HCP-31371,2026-09-24,Summit Leasing Co,Property Manager,T02,L01,452.68
+HCP-31372,2026-09-24,Carol Sanchez,Residential,T02,L01,625.09
+HCP-31373,2026-09-24,Hiro Allen,Residential,T03,L02,308.44
+HCP-31374,2026-09-24,Omar Martin,Residential,T03,L02,495.91
+HCP-31375,2026-09-24,Matthew Thompson,Residential,T03,L02,447.48
+HCP-31376,2026-09-24,Lucia Thomas,Residential,T03,L02,923.99
+HCP-31377,2026-09-24,Metroplex Homes LLC,Property Manager,T03,L02,640.23
+HCP-31378,2026-09-24,Elizabeth White,Residential,T03,L02,329.71
+HCP-31379,2026-09-24,Olivia Mitchell,Residential,T03,L02,99.0
+HCP-31380,2026-09-24,Susan Flores,Residential,T03,L02,99.0
+HCP-31381,2026-09-24,Charles Nelson,Residential,T06,L02,269.64
+HCP-31382,2026-09-24,Prairie View Apartments,Property Manager,T06,L02,99.0
+HCP-31383,2026-09-24,Michelle Robinson,Residential,T07,L01,507.53
+HCP-31384,2026-09-24,Paul Murphy,Residential,T07,L01,593.79
+HCP-31385,2026-09-24,Michael Carter,Residential,T07,L01,676.58
+HCP-31386,2026-09-24,Lone Star Property Group,Property Manager,T07,L01,99.0
+HCP-31387,2026-09-24,Steven Rodriguez,Residential,T07,L01,99.0
+HCP-31388,2026-09-24,Joshua Adams,Residential,T08,L01,404.05
+HCP-31389,2026-09-24,Elizabeth Roberts,Residential,T08,L01,428.37
+HCP-31390,2026-09-24,Michael Hill,Residential,T09,L03,449.2
+HCP-31391,2026-09-24,Mei Moore,Residential,T09,L03,411.49
+HCP-31392,2026-09-24,Mei Taylor,Residential,T10,L03,387.88
+HCP-31393,2026-09-24,Amara Wright,Residential,T10,L03,99.0
+HCP-31394,2026-09-24,James Rodriguez,Residential,T10,L03,330.63
+HCP-31395,2026-09-24,Lucia Lewis,Residential,T11,L03,272.59
+HCP-31396,2026-09-24,Joseph Johnson,Residential,T11,L03,420.48
+HCP-31397,2026-09-24,Linda Allen,Residential,T11,L03,99.0
+HCP-31398,2026-09-24,Joseph Clark,Residential,T11,L03,436.03
+HCP-31399,2026-09-24,James Walker,Residential,T11,L03,391.45
+HCP-31400,2026-09-24,Steven Campbell,Residential,T12,L02,661.04
+HCP-31403,2026-09-25,Kevin White,Residential,T01,L01,437.38
+HCP-31404,2026-09-25,Noah Green,Residential,T01,L01,361.56
+HCP-31405,2026-09-25,Carlos Garcia,Residential,T01,L01,99.0
+HCP-31406,2026-09-25,Karen Jackson,Residential,T02,L01,453.64
+HCP-31407,2026-09-25,Cedar Ridge HOA Services,Property Manager,T02,L01,256.22
+HCP-31408,2026-09-25,Elizabeth Murphy,Residential,T02,L01,548.07
+HCP-31409,2026-09-25,Linda Wright,Residential,T02,L01,379.08
+HCP-31410,2026-09-25,Carlos Nguyen,Residential,T02,L01,484.98
+HCP-31411,2026-09-25,Richard Gonzalez,Residential,T02,L01,530.07
+HCP-31412,2026-09-25,Jessica Smith,Residential,T03,L02,635.48
+HCP-31413,2026-09-25,Nancy Mitchell,Residential,T03,L02,364.88
+HCP-31414,2026-09-25,Sarah Ramirez,Residential,T03,L02,298.27
+HCP-31415,2026-09-25,Jessica King,Residential,T04,L02,99.0
+HCP-31416,2026-09-25,Trinity Residential Mgmt,Property Manager,T04,L02,99.0
+HCP-31417,2026-09-25,Tunde Nguyen,Residential,T04,L02,443.59
+HCP-31418,2026-09-25,Sandra Patel,Residential,T04,L02,407.96
+HCP-31419,2026-09-25,Anthony Reyes,Residential,T06,L02,377.04
+HCP-31420,2026-09-25,William Kowalski,Residential,T06,L02,99.0
+HCP-31421,2026-09-25,Ava Davis,Residential,T06,L02,608.39
+HCP-31422,2026-09-25,Andrew Martinez,Residential,T06,L02,466.09
+HCP-31423,2026-09-25,Noah Miller,Residential,T06,L02,489.13
+HCP-31424,2026-09-25,Joseph Williams,Residential,T07,L01,567.59
+HCP-31425,2026-09-25,Thomas Rivera,Residential,T07,L01,242.86
+HCP-31426,2026-09-25,Thomas Tanaka,Residential,T07,L01,509.74
+HCP-31427,2026-09-25,Kimberly Gonzalez,Residential,T07,L01,99.0
+HCP-31428,2026-09-25,Ava Reyes,Residential,T07,L01,323.47
+HCP-31429,2026-09-25,Ava Sanchez,Residential,T08,L01,505.7
+HCP-31430,2026-09-25,Richard Tanaka,Residential,T08,L01,510.98
+HCP-31431,2026-09-25,Thomas Baker,Residential,T09,L03,500.26
+HCP-31432,2026-09-25,Thomas Smith,Residential,T09,L03,749.8
+HCP-31433,2026-09-25,Robert Martin,Residential,T09,L03,444.82
+HCP-31434,2026-09-25,Michelle King,Residential,T09,L03,428.58
+HCP-31435,2026-09-25,Oakline Rentals,Property Manager,T09,L03,435.78
+HCP-31436,2026-09-25,Ethan Hall,Residential,T09,L03,597.4
+HCP-31437,2026-09-25,Paul Mitchell,Residential,T10,L03,346.34
+HCP-31438,2026-09-25,Susan Rodriguez,Residential,T10,L03,519.38
+HCP-31439,2026-09-25,Susan Adams,Residential,T10,L03,149.0
+HCP-31440,2026-09-25,Sofia Anderson,Residential,T11,L03,562.25
+HCP-31441,2026-09-25,Olivia Walker,Residential,T11,L03,99.0
+HCP-31442,2026-09-25,Omar Nguyen,Residential,T12,L02,299.16
+HCP-31445,2026-09-26,Maria Ramirez,Residential,T01,L01,742.88
+HCP-31446,2026-09-26,Joseph Gonzalez,Residential,T03,L02,332.1
+HCP-31447,2026-09-26,Sarah Lee,Residential,T04,L02,489.67
+HCP-31448,2026-09-26,James Patel,Residential,T04,L02,355.49
+HCP-31449,2026-09-26,Kenneth Smith,Residential,T04,L02,295.18
+HCP-31450,2026-09-26,Anita King,Residential,T06,L02,313.43
+HCP-31451,2026-09-26,Amanda Gonzalez,Residential,T06,L02,425.44
+HCP-31452,2026-09-26,Patricia Sanchez,Residential,T07,L01,99.0
+HCP-31453,2026-09-26,Omar Rivera,Residential,T07,L01,543.01
+HCP-31454,2026-09-26,Sandra King,Residential,T07,L01,321.62
+HCP-31455,2026-09-26,Jennifer Williams,Residential,T08,L01,522.71
+HCP-31456,2026-09-26,Charles Jackson,Residential,T08,L01,717.47
+HCP-31457,2026-09-26,James Davis,Residential,T08,L01,423.02
+HCP-31458,2026-09-26,Kevin Sanchez,Residential,T08,L01,607.26
+HCP-31459,2026-09-26,David Hernandez,Residential,T09,L03,593.22
+HCP-31460,2026-09-26,Brian Mitchell,Residential,T09,L03,518.15
+HCP-31461,2026-09-26,Yuki Patel,Residential,T09,L03,99.0
+HCP-31462,2026-09-26,Patricia Reyes,Residential,T09,L03,499.67
+HCP-31463,2026-09-26,Andrew Martinez,Residential,T09,L03,285.01
+HCP-31464,2026-09-26,Redbud Realty Mgmt,Property Manager,T10,L03,530.75
+HCP-31465,2026-09-26,Lucia Jackson,Residential,T12,L02,99.0
+HCP-31466,2026-09-26,Amara Lopez,Residential,T12,L02,99.0
+HCP-31467,2026-09-28,Grace Robinson,Residential,T01,L01,425.47
+HCP-31468,2026-09-28,Mateo Tanaka,Residential,T01,L01,435.96
+HCP-31469,2026-09-28,Richard Perez,Residential,T02,L01,387.02
+HCP-31470,2026-09-28,Richard Martinez,Residential,T02,L01,426.34
+HCP-31471,2026-09-28,Charles Jackson,Residential,T02,L01,316.7
+HCP-31472,2026-09-28,David Martinez,Residential,T02,L01,381.86
+HCP-31473,2026-09-28,Andrew Torres,Residential,T03,L02,395.77
+HCP-31474,2026-09-28,Donna Rodriguez,Residential,T03,L02,675.21
+HCP-31475,2026-09-28,Andrew Perez,Residential,T03,L02,538.96
+HCP-31476,2026-09-28,Carlos Hernandez,Residential,T03,L02,553.08
+HCP-31477,2026-09-28,Lone Star Property Group,Property Manager,T04,L02,352.09
+HCP-31478,2026-09-28,Linda Flores,Residential,T04,L02,623.21
+HCP-31479,2026-09-28,Lucia Harris,Residential,T04,L02,511.67
+HCP-31480,2026-09-28,Robert Baker,Residential,T04,L02,568.19
+HCP-31481,2026-09-28,Liam Anderson,Residential,T06,L02,476.07
+HCP-31482,2026-09-28,Tunde Thomas,Residential,T06,L02,99.0
+HCP-31483,2026-09-28,Linda Harris,Residential,T07,L01,444.81
+HCP-31484,2026-09-28,Oakline Rentals,Property Manager,T07,L01,652.23
+HCP-31485,2026-09-28,Northlake Asset Mgmt,Property Manager,T07,L01,99.0
+HCP-31486,2026-09-28,Noah Martin,Residential,T07,L01,395.52
+HCP-31487,2026-09-28,Bluebonnet Living,Property Manager,T08,L01,578.61
+HCP-31488,2026-09-28,Wei Harris,Residential,T08,L01,360.4
+HCP-31489,2026-09-28,Mark King,Residential,T08,L01,419.5
+HCP-31490,2026-09-28,Elizabeth Roberts,Residential,T09,L03,348.61
+HCP-31491,2026-09-28,Matthew Harris,Residential,T09,L03,531.05
+HCP-31492,2026-09-28,Amanda Williams,Residential,T09,L03,99.0
+HCP-31493,2026-09-28,Sofia Chen,Residential,T10,L03,373.16
+HCP-31494,2026-09-28,James Williams,Residential,T10,L03,387.14
+HCP-31495,2026-09-28,William Campbell,Residential,T10,L03,495.72
+HCP-31496,2026-09-28,Tunde Roberts,Residential,T11,L03,230.21
+HCP-31497,2026-09-28,Nancy Scott,Residential,T11,L03,879.95
+HCP-31498,2026-09-28,Noah Wright,Residential,T11,L03,198.41
+HCP-31499,2026-09-28,James Taylor,Residential,T11,L03,595.5
+HCP-31500,2026-09-28,Hiro Hernandez,Residential,T11,L03,357.76
+HCP-31501,2026-09-28,Hiro Walker,Residential,T12,L02,433.26
+HCP-31502,2026-09-28,Tunde Gonzalez,Residential,T12,L02,313.48
+HCP-31503,2026-09-28,Olivia Johnson,Residential,T12,L02,568.74
+HCP-31504,2026-09-28,Kevin Sanchez,Residential,T12,L02,539.17
+HCP-31505,2026-09-28,Ethan Wright,Residential,T12,L02,535.59
+HCP-31506,2026-09-28,Jessica Okafor,Residential,T12,L02,99.0
+HCP-31509,2026-09-29,Pecan Grove Communities,Property Manager,T01,L01,308.09
+HCP-31510,2026-09-29,Sandra Rivera,Residential,T01,L01,331.96
+HCP-31511,2026-09-29,Ethan Thompson,Residential,T01,L01,99.0
+HCP-31512,2026-09-29,Charles Robinson,Residential,T02,L01,541.97
+HCP-31513,2026-09-29,Lucia Perez,Residential,T02,L01,624.69
+HCP-31514,2026-09-29,Ethan Smith,Residential,T03,L02,149.0
+HCP-31515,2026-09-29,Betty Kowalski,Residential,T03,L02,726.29
+HCP-31516,2026-09-29,Liam Ramirez,Residential,T03,L02,459.37
+HCP-31517,2026-09-29,Amara Perez,Residential,T04,L02,99.0
+HCP-31518,2026-09-29,Susan Gonzalez,Residential,T07,L01,376.77
+HCP-31519,2026-09-29,Northlake Asset Mgmt,Property Manager,T07,L01,313.14
+HCP-31520,2026-09-29,Ashley Taylor,Residential,T07,L01,353.99
+HCP-31521,2026-09-29,William Flores,Residential,T08,L01,250.26
+HCP-31522,2026-09-29,Mei Kowalski,Residential,T08,L01,482.04
+HCP-31523,2026-09-29,Redbud Realty Mgmt,Property Manager,T08,L01,99.0
+HCP-31524,2026-09-29,Lone Star Property Group,Property Manager,T08,L01,245.1
+HCP-31525,2026-09-29,Charles Hill,Residential,T08,L01,337.36
+HCP-31526,2026-09-29,Oakline Rentals,Property Manager,T10,L03,394.0
+HCP-31527,2026-09-29,Lucia Davis,Residential,T10,L03,301.5
+HCP-31528,2026-09-29,Ava Scott,Residential,T11,L03,284.34
+HCP-31529,2026-09-29,Brazos Rental Homes,Property Manager,T11,L03,705.22
+HCP-31530,2026-09-30,Kimberly Walker,Residential,T01,L01,402.38
+HCP-31531,2026-09-30,Karen Miller,Residential,T01,L01,449.39
+HCP-31532,2026-09-30,Linda Lewis,Residential,T01,L01,461.9
+HCP-31533,2026-09-30,Lisa Hernandez,Residential,T01,L01,721.39
+HCP-31534,2026-09-30,Kenneth Sanchez,Residential,T02,L01,538.02
+HCP-31535,2026-09-30,Jennifer Murphy,Residential,T02,L01,425.01
+HCP-31536,2026-09-30,Daniel Martinez,Residential,T02,L01,499.27
+HCP-31537,2026-09-30,Nancy Nelson,Residential,T03,L02,248.71
+HCP-31538,2026-09-30,Michael Nelson,Residential,T03,L02,445.19
+HCP-31539,2026-09-30,Emily Campbell,Residential,T03,L02,451.79
+HCP-31540,2026-09-30,Kevin Gonzalez,Residential,T03,L02,374.82
+HCP-31541,2026-09-30,Matthew Walker,Residential,T03,L02,99.0
+HCP-31542,2026-09-30,Wei Wilson,Residential,T03,L02,99.0
+HCP-31543,2026-09-30,Patricia Rodriguez,Residential,T04,L02,214.17
+HCP-31544,2026-09-30,Jennifer Kowalski,Residential,T04,L02,99.0
+HCP-31545,2026-09-30,Lone Star Property Group,Property Manager,T06,L02,292.02
+HCP-31546,2026-09-30,Robert Brown,Residential,T06,L02,529.51
+HCP-31547,2026-09-30,Metroplex Homes LLC,Property Manager,T06,L02,99.0
+HCP-31548,2026-09-30,Michael Walker,Residential,T06,L02,350.12
+HCP-31549,2026-09-30,Jennifer Anderson,Residential,T06,L02,99.0
+HCP-31550,2026-09-30,Cedar Ridge HOA Services,Property Manager,T06,L02,99.0
+HCP-31551,2026-09-30,Emily Rivera,Residential,T07,L01,452.7
+HCP-31552,2026-09-30,Anthony Taylor,Residential,T07,L01,561.7
+HCP-31553,2026-09-30,Richard Garcia,Residential,T07,L01,399.72
+HCP-31554,2026-09-30,Susan Perez,Residential,T07,L01,233.62
+HCP-31555,2026-09-30,Andrew Campbell,Residential,T07,L01,302.21
+HCP-31556,2026-09-30,Steven Mitchell,Residential,T07,L01,99.0
+HCP-31557,2026-09-30,Patricia Nguyen,Residential,T08,L01,237.28
+HCP-31558,2026-09-30,Jennifer Garcia,Residential,T08,L01,99.0
+HCP-31559,2026-09-30,Elizabeth Scott,Residential,T09,L03,305.8
+HCP-31560,2026-09-30,Liam Brown,Residential,T09,L03,502.95
+HCP-31561,2026-09-30,Richard Flores,Residential,T09,L03,278.76
+HCP-31562,2026-09-30,Omar Rivera,Residential,T10,L03,99.0
+HCP-31563,2026-09-30,Ashley Allen,Residential,T10,L03,240.94
+HCP-31564,2026-09-30,Patricia Johnson,Residential,T10,L03,575.04
+HCP-31565,2026-09-30,Michelle Nguyen,Residential,T10,L03,298.12
+HCP-31566,2026-09-30,Andrew Tanaka,Residential,T10,L03,416.21
+HCP-31567,2026-09-30,Mei Smith,Residential,T11,L03,317.52
+HCP-31568,2026-09-30,Pecan Grove Communities,Property Manager,T11,L03,453.03
+HCP-31569,2026-09-30,Lisa Brown,Residential,T11,L03,351.12
+HCP-31570,2026-09-30,Nancy Moore,Residential,T12,L02,575.92
+HCP-31571,2026-09-30,Omar Tanaka,Residential,T12,L02,348.89
+HCP-31572,2026-09-30,Kenneth Haddad,Residential,T12,L02,515.36
+HCP-31573,2026-09-30,Wei Clark,Residential,T12,L02,280.27
+HCP-31575,2026-10-01,Anthony Harris,Residential,T01,L01,420.37
+HCP-31576,2026-10-01,Omar Rivera,Residential,T01,L01,398.19
+HCP-31577,2026-10-01,Metroplex Homes LLC,Property Manager,T01,L01,700.34
+HCP-31578,2026-10-01,Noah Flores,Residential,T01,L01,339.88
+HCP-31579,2026-10-01,James Sanchez,Residential,T02,L01,569.82
+HCP-31580,2026-10-01,Steven Torres,Residential,T02,L01,256.17
+HCP-31581,2026-10-01,Trinity Residential Mgmt,Property Manager,T02,L01,363.59
+HCP-31582,2026-10-01,Yuki Cruz,Residential,T03,L02,446.06
+HCP-31583,2026-10-01,Lone Star Property Group,Property Manager,T04,L02,397.75
+HCP-31584,2026-10-01,David Garcia,Residential,T04,L02,309.95
+HCP-31585,2026-10-01,Jessica Flores,Residential,T04,L02,379.92
+HCP-31586,2026-10-01,Kenneth Williams,Residential,T06,L02,690.06
+HCP-31587,2026-10-01,Oakline Rentals,Property Manager,T06,L02,773.27
+HCP-31588,2026-10-01,Raj Garcia,Residential,T06,L02,99.0
+HCP-31589,2026-10-01,Brian Martinez,Residential,T06,L02,99.0
+HCP-31590,2026-10-01,Matthew Campbell,Residential,T06,L02,380.93
+HCP-31591,2026-10-01,Trinity Residential Mgmt,Property Manager,T08,L01,422.88
+HCP-31592,2026-10-01,Fatima Rodriguez,Residential,T08,L01,384.46
+HCP-31593,2026-10-01,Brian King,Residential,T09,L03,99.0
+HCP-31594,2026-10-01,David Green,Residential,T09,L03,386.54
+HCP-31595,2026-10-01,Andrew Martin,Residential,T09,L03,247.44
+HCP-31596,2026-10-01,Cedar Ridge HOA Services,Property Manager,T09,L03,467.89
+HCP-31597,2026-10-01,Lucia Hernandez,Residential,T09,L03,491.37
+HCP-31598,2026-10-01,Bluebonnet Living,Property Manager,T09,L03,99.0
+HCP-31599,2026-10-01,Sofia Baker,Residential,T09,L03,230.86
+HCP-31600,2026-10-01,Andrew Murphy,Residential,T10,L03,393.29
+HCP-31601,2026-10-01,Metroplex Homes LLC,Property Manager,T10,L03,321.09
+HCP-31602,2026-10-01,Patricia Anderson,Residential,T10,L03,418.53
+HCP-31603,2026-10-01,Jennifer Jones,Residential,T10,L03,559.31
+HCP-31604,2026-10-01,Noah Campbell,Residential,T10,L03,538.77
+HCP-31605,2026-10-01,Anthony Hernandez,Residential,T11,L03,481.43
+HCP-31606,2026-10-01,Bluebonnet Living,Property Manager,T12,L02,369.02
+HCP-31607,2026-10-01,Daniel Rivera,Residential,T12,L02,202.28
+HCP-31609,2026-10-02,Betty Taylor,Residential,T01,L01,99.0
+HCP-31610,2026-10-02,Noah Jones,Residential,T01,L01,462.59
+HCP-31611,2026-10-02,Fatima Haddad,Residential,T01,L01,99.0
+HCP-31612,2026-10-02,Prairie View Apartments,Property Manager,T01,L01,625.2
+HCP-31613,2026-10-02,Linda Wright,Residential,T01,L01,99.0
+HCP-31614,2026-10-02,Anita Garcia,Residential,T01,L01,413.23
+HCP-31615,2026-10-02,Mateo Brown,Residential,T01,L01,313.04
+HCP-31616,2026-10-02,Michael Mitchell,Residential,T02,L01,388.44
+HCP-31617,2026-10-02,Mateo King,Residential,T02,L01,418.35
+HCP-31618,2026-10-02,Nancy Clark,Residential,T02,L01,99.0
+HCP-31619,2026-10-02,Jessica Tanaka,Residential,T02,L01,99.0
+HCP-31620,2026-10-02,Sandra Flores,Residential,T02,L01,434.4
+HCP-31621,2026-10-02,Liam Johnson,Residential,T03,L02,629.17
+HCP-31622,2026-10-02,Lisa Reyes,Residential,T04,L02,347.11
+HCP-31623,2026-10-02,Sarah Green,Residential,T06,L02,366.16
+HCP-31624,2026-10-02,Noah Young,Residential,T06,L02,257.16
+HCP-31625,2026-10-02,Ethan Anderson,Residential,T06,L02,99.0
+HCP-31626,2026-10-02,Prairie View Apartments,Property Manager,T06,L02,291.65
+HCP-31627,2026-10-02,Susan Carter,Residential,T07,L01,253.92
+HCP-31628,2026-10-02,Anita Gonzalez,Residential,T07,L01,410.68
+HCP-31629,2026-10-02,Sofia Patel,Residential,T07,L01,369.2
+HCP-31630,2026-10-02,Michael Lopez,Residential,T08,L01,332.31
+HCP-31631,2026-10-02,Kimberly Kowalski,Residential,T08,L01,490.52
+HCP-31632,2026-10-02,Donna Mitchell,Residential,T08,L01,99.0
+HCP-31633,2026-10-02,Redbud Realty Mgmt,Property Manager,T08,L01,641.02
+HCP-31634,2026-10-02,Amanda Roberts,Residential,T09,L03,99.0
+HCP-31635,2026-10-02,Ava Taylor,Residential,T09,L03,525.33
+HCP-31636,2026-10-02,Jessica Torres,Residential,T09,L03,598.92
+HCP-31637,2026-10-02,Joshua Anderson,Residential,T09,L03,357.33
+HCP-31638,2026-10-02,Elizabeth Lewis,Residential,T09,L03,451.97
+HCP-31639,2026-10-02,Robert Singh,Residential,T09,L03,590.05
+HCP-31640,2026-10-02,Mateo Rodriguez,Residential,T10,L03,338.16
+HCP-31641,2026-10-02,Oakline Rentals,Property Manager,T10,L03,99.0
+HCP-31642,2026-10-02,Mei Jackson,Residential,T11,L03,292.4
+HCP-31643,2026-10-02,Amara White,Residential,T11,L03,365.05
+HCP-31644,2026-10-02,Liam Cruz,Residential,T11,L03,377.25
+HCP-31645,2026-10-02,Lisa Torres,Residential,T12,L02,895.23
+HCP-31646,2026-10-02,Andrew Scott,Residential,T12,L02,396.56
+HCP-31648,2026-10-03,William Lewis,Residential,T02,L01,643.83
+HCP-31649,2026-10-03,Mateo Jackson,Residential,T02,L01,294.88
+HCP-31650,2026-10-03,Carol Hill,Residential,T06,L02,405.12
+HCP-31651,2026-10-03,Michael Johnson,Residential,T06,L02,404.99
+HCP-31652,2026-10-03,Sandra Robinson,Residential,T06,L02,576.48
+HCP-31653,2026-10-03,Mei Rodriguez,Residential,T07,L01,449.57
+HCP-31654,2026-10-03,Linda Martinez,Residential,T07,L01,355.69
+HCP-31655,2026-10-03,Ethan Hall,Residential,T07,L01,293.18
+HCP-31656,2026-10-03,Kimberly Jackson,Residential,T07,L01,542.31
+HCP-31657,2026-10-03,Paul Robinson,Residential,T07,L01,99.0
+HCP-31658,2026-10-03,Maria Hill,Residential,T07,L01,149.0
+HCP-31659,2026-10-03,Anthony Martinez,Residential,T07,L01,99.0
+HCP-31660,2026-10-03,Linda Lee,Residential,T08,L01,99.0
+HCP-31661,2026-10-03,Maria Chen,Residential,T08,L01,288.44
+HCP-31662,2026-10-03,Amara Cruz,Residential,T09,L03,750.05
+HCP-31663,2026-10-03,Lisa Walker,Residential,T10,L03,557.11
+HCP-31664,2026-10-03,Donna Hall,Residential,T10,L03,439.41
+HCP-31667,2026-10-05,Daniel Perez,Residential,T01,L01,319.7
+HCP-31668,2026-10-05,Sofia Brown,Residential,T01,L01,99.0
+HCP-31669,2026-10-05,Prairie View Apartments,Property Manager,T01,L01,99.0
+HCP-31670,2026-10-05,Lisa Harris,Residential,T02,L01,503.1
+HCP-31671,2026-10-05,Northlake Asset Mgmt,Property Manager,T02,L01,363.89
+HCP-31672,2026-10-05,Maria Smith,Residential,T02,L01,99.0
+HCP-31673,2026-10-05,Jessica Mitchell,Residential,T03,L02,508.52
+HCP-31674,2026-10-05,Maria King,Residential,T03,L02,297.8
+HCP-31675,2026-10-05,Richard Cruz,Residential,T03,L02,404.57
+HCP-31676,2026-10-05,Omar Tanaka,Residential,T04,L02,451.58
+HCP-31677,2026-10-05,Elizabeth Haddad,Residential,T04,L02,182.94
+HCP-31678,2026-10-05,Mark Young,Residential,T04,L02,502.07
+HCP-31679,2026-10-05,Ashley Hall,Residential,T04,L02,347.22
+HCP-31680,2026-10-05,Hiro Hall,Residential,T06,L02,891.89
+HCP-31681,2026-10-05,Paul Brown,Residential,T06,L02,584.19
+HCP-31682,2026-10-05,Olivia Kowalski,Residential,T06,L02,334.15
+HCP-31683,2026-10-05,Hiro Hall,Residential,T06,L02,367.0
+HCP-31684,2026-10-05,Metroplex Homes LLC,Property Manager,T06,L02,321.5
+HCP-31685,2026-10-05,Liam Wilson,Residential,T07,L01,99.0
+HCP-31686,2026-10-05,Omar Walker,Residential,T08,L01,399.09
+HCP-31687,2026-10-05,Liam Johnson,Residential,T08,L01,496.12
+HCP-31688,2026-10-05,Michael Carter,Residential,T08,L01,492.33
+HCP-31689,2026-10-05,Joshua Nguyen,Residential,T09,L03,730.49
+HCP-31690,2026-10-05,Donna Hill,Residential,T09,L03,99.0
+HCP-31691,2026-10-05,Jennifer Jones,Residential,T09,L03,639.14
+HCP-31692,2026-10-05,Westgate Property Partners,Property Manager,T09,L03,541.35
+HCP-31693,2026-10-05,Linda Chen,Residential,T09,L03,440.61
+HCP-31694,2026-10-05,Wei Perez,Residential,T10,L03,278.96
+HCP-31695,2026-10-05,Kevin Ramirez,Residential,T10,L03,317.32
+HCP-31696,2026-10-05,Sarah Murphy,Residential,T10,L03,376.32
+HCP-31697,2026-10-05,Ashley Young,Residential,T10,L03,561.28
+HCP-31698,2026-10-05,Jennifer Wright,Residential,T11,L03,274.73
+HCP-31699,2026-10-05,Nancy Flores,Residential,T11,L03,421.79
+HCP-31700,2026-10-05,Robert Green,Residential,T11,L03,450.92
+HCP-31701,2026-10-05,Brazos Rental Homes,Property Manager,T11,L03,686.89
+HCP-31702,2026-10-05,Cedar Ridge HOA Services,Property Manager,T12,L02,186.41
+HCP-31703,2026-10-06,Jennifer Tanaka,Residential,T01,L01,99.0
+HCP-31704,2026-10-06,Hiro Green,Residential,T01,L01,584.58
+HCP-31705,2026-10-06,Patricia Garcia,Residential,T01,L01,509.4
+HCP-31706,2026-10-06,Nancy Cruz,Residential,T01,L01,774.05
+HCP-31707,2026-10-06,Jennifer Martin,Residential,T02,L01,877.58
+HCP-31708,2026-10-06,Michelle Haddad,Residential,T02,L01,244.53
+HCP-31709,2026-10-06,Anita Ramirez,Residential,T02,L01,337.63
+HCP-31710,2026-10-06,Amara Anderson,Residential,T02,L01,423.0
+HCP-31711,2026-10-06,Steven Harris,Residential,T02,L01,371.71
+HCP-31712,2026-10-06,Thomas Torres,Residential,T02,L01,667.33
+HCP-31713,2026-10-06,Jessica Brown,Residential,T03,L02,370.95
+HCP-31714,2026-10-06,Oakline Rentals,Property Manager,T03,L02,428.23
+HCP-31715,2026-10-06,Brian Wilson,Residential,T03,L02,376.55
+HCP-31716,2026-10-06,Maria Baker,Residential,T03,L02,273.47
+HCP-31717,2026-10-06,Lone Star Property Group,Property Manager,T03,L02,382.21
+HCP-31718,2026-10-06,Betty Rivera,Residential,T03,L02,99.0
+HCP-31719,2026-10-06,Linda Martinez,Residential,T03,L02,296.22
+HCP-31720,2026-10-06,Patricia Moore,Residential,T03,L02,275.78
+HCP-31721,2026-10-06,Sarah Roberts,Residential,T04,L02,597.03
+HCP-31722,2026-10-06,Kevin Kowalski,Residential,T04,L02,376.33
+HCP-31723,2026-10-06,Mateo Thompson,Residential,T04,L02,415.57
+HCP-31724,2026-10-06,David Jones,Residential,T04,L02,99.0
+HCP-31725,2026-10-06,Sandra Smith,Residential,T06,L02,99.0
+HCP-31726,2026-10-06,Westgate Property Partners,Property Manager,T06,L02,364.15
+HCP-31727,2026-10-06,Prairie View Apartments,Property Manager,T07,L01,488.72
+HCP-31728,2026-10-06,Ava Haddad,Residential,T07,L01,424.36
+HCP-31729,2026-10-06,Redbud Realty Mgmt,Property Manager,T07,L01,499.49
+HCP-31730,2026-10-06,Daniel Brown,Residential,T07,L01,512.82
+HCP-31731,2026-10-06,Charles Martinez,Residential,T08,L01,99.0
+HCP-31732,2026-10-06,Noah White,Residential,T08,L01,362.25
+HCP-31733,2026-10-06,Nancy Mitchell,Residential,T08,L01,552.71
+HCP-31734,2026-10-06,Joseph Reyes,Residential,T08,L01,321.18
+HCP-31735,2026-10-06,Noah Torres,Residential,T08,L01,99.0
+HCP-31736,2026-10-06,Lucia Lee,Residential,T09,L03,430.47
+HCP-31737,2026-10-06,Susan Hernandez,Residential,T09,L03,216.69
+HCP-31738,2026-10-06,Sarah Singh,Residential,T10,L03,426.37
+HCP-31739,2026-10-06,Lucia Nelson,Residential,T11,L03,99.0
+HCP-31740,2026-10-06,Elizabeth Harris,Residential,T11,L03,373.58
+HCP-31741,2026-10-06,Jennifer Perez,Residential,T11,L03,149.0
+HCP-31742,2026-10-06,Mark Mitchell,Residential,T12,L02,426.11
+HCP-31743,2026-10-06,Joseph Jackson,Residential,T12,L02,513.66
+HCP-31746,2026-10-07,Westgate Property Partners,Property Manager,T01,L01,656.31
+HCP-31747,2026-10-07,Cedar Ridge HOA Services,Property Manager,T01,L01,432.77
+HCP-31748,2026-10-07,Elizabeth Williams,Residential,T01,L01,220.27
+HCP-31749,2026-10-07,Paul Tanaka,Residential,T02,L01,149.0
+HCP-31750,2026-10-07,Noah Hernandez,Residential,T02,L01,572.79
+HCP-31751,2026-10-07,Lucia Okafor,Residential,T02,L01,635.23
+HCP-31752,2026-10-07,Jessica Green,Residential,T02,L01,552.08
+HCP-31753,2026-10-07,Pecan Grove Communities,Property Manager,T02,L01,246.36
+HCP-31754,2026-10-07,Ashley Davis,Residential,T02,L01,309.19
+HCP-31755,2026-10-07,Andrew Jones,Residential,T03,L02,606.56
+HCP-31756,2026-10-07,Sandra Ramirez,Residential,T03,L02,368.56
+HCP-31757,2026-10-07,Betty Harris,Residential,T03,L02,99.0
+HCP-31758,2026-10-07,Kimberly Martin,Residential,T03,L02,208.27
+HCP-31759,2026-10-07,Jessica Lewis,Residential,T03,L02,489.11
+HCP-31760,2026-10-07,Wei Mitchell,Residential,T03,L02,149.0
+HCP-31761,2026-10-07,Omar Mitchell,Residential,T03,L02,362.93
+HCP-31762,2026-10-07,Lone Star Property Group,Property Manager,T04,L02,551.75
+HCP-31763,2026-10-07,Jennifer Lopez,Residential,T04,L02,257.24
+HCP-31764,2026-10-07,Patricia Smith,Residential,T04,L02,761.66
+HCP-31765,2026-10-07,Ethan Patel,Residential,T04,L02,549.99
+HCP-31766,2026-10-07,Lisa Williams,Residential,T04,L02,297.7
+HCP-31767,2026-10-07,Jennifer Rodriguez,Residential,T06,L02,99.0
+HCP-31768,2026-10-07,Kevin Haddad,Residential,T06,L02,299.91
+HCP-31769,2026-10-07,Elizabeth Carter,Residential,T06,L02,99.0
+HCP-31770,2026-10-07,Sofia Nguyen,Residential,T07,L01,429.39
+HCP-31771,2026-10-07,Brazos Rental Homes,Property Manager,T07,L01,519.33
+HCP-31772,2026-10-07,Noah Flores,Residential,T07,L01,99.0
+HCP-31773,2026-10-07,William Baker,Residential,T08,L01,447.63
+HCP-31774,2026-10-07,Northlake Asset Mgmt,Property Manager,T08,L01,149.0
+HCP-31775,2026-10-07,Wei Allen,Residential,T09,L03,402.51
+HCP-31776,2026-10-07,Amanda Scott,Residential,T09,L03,541.22
+HCP-31777,2026-10-07,Elizabeth Flores,Residential,T09,L03,238.99
+HCP-31778,2026-10-07,Lucia Reyes,Residential,T09,L03,149.0
+HCP-31779,2026-10-07,Prairie View Apartments,Property Manager,T10,L03,196.95
+HCP-31780,2026-10-07,Raj Singh,Residential,T10,L03,377.23
+HCP-31781,2026-10-07,Lucia Martinez,Residential,T10,L03,449.77
+HCP-31782,2026-10-07,Pecan Grove Communities,Property Manager,T10,L03,541.63
+HCP-31783,2026-10-07,James Cruz,Residential,T11,L03,513.67
+HCP-31784,2026-10-07,Prairie View Apartments,Property Manager,T11,L03,451.03
+HCP-31785,2026-10-07,Northlake Asset Mgmt,Property Manager,T11,L03,359.64
+HCP-31786,2026-10-07,Raj Johnson,Residential,T11,L03,246.18
+HCP-31787,2026-10-07,Carol Hall,Residential,T12,L02,149.0
+HCP-31788,2026-10-07,Sandra Johnson,Residential,T12,L02,630.0
+HCP-31789,2026-10-07,Anita Green,Residential,T12,L02,336.9
+HCP-31790,2026-10-07,Metroplex Homes LLC,Property Manager,T12,L02,395.42
+HCP-31791,2026-10-08,Amanda Hernandez,Residential,T01,L01,855.46
+HCP-31792,2026-10-08,Jennifer Perez,Residential,T02,L01,322.16
+HCP-31793,2026-10-08,Amanda Thomas,Residential,T02,L01,482.87
+HCP-31794,2026-10-08,Michael Tanaka,Residential,T02,L01,99.0
+HCP-31795,2026-10-08,Emily Williams,Residential,T03,L02,265.98
+HCP-31796,2026-10-08,Wei Lee,Residential,T03,L02,99.0
+HCP-31797,2026-10-08,Carol Singh,Residential,T03,L02,311.37
+HCP-31798,2026-10-08,Ava Chen,Residential,T03,L02,508.93
+HCP-31799,2026-10-08,Michelle Gonzalez,Residential,T03,L02,363.71
+HCP-31800,2026-10-08,Prairie View Apartments,Property Manager,T04,L02,586.09
+HCP-31801,2026-10-08,Tunde Gonzalez,Residential,T04,L02,99.0
+HCP-31802,2026-10-08,Joshua Taylor,Residential,T04,L02,816.4
+HCP-31803,2026-10-08,Elizabeth Wilson,Residential,T06,L02,193.24
+HCP-31804,2026-10-08,Andrew Gonzalez,Residential,T07,L01,541.03
+HCP-31805,2026-10-08,Ashley Reyes,Residential,T07,L01,328.4
+HCP-31806,2026-10-08,Sarah Wright,Residential,T07,L01,567.88
+HCP-31807,2026-10-08,Maria Anderson,Residential,T07,L01,384.2
+HCP-31808,2026-10-08,Steven Hernandez,Residential,T08,L01,511.49
+HCP-31809,2026-10-08,Summit Leasing Co,Property Manager,T09,L03,99.0
+HCP-31810,2026-10-08,Tunde Hill,Residential,T09,L03,889.76
+HCP-31811,2026-10-08,David White,Residential,T09,L03,174.47
+HCP-31812,2026-10-08,Robert Green,Residential,T09,L03,312.96
+HCP-31813,2026-10-08,Donna Davis,Residential,T10,L03,99.0
+HCP-31814,2026-10-08,Jennifer Taylor,Residential,T10,L03,987.32
+HCP-31815,2026-10-08,Sarah Gonzalez,Residential,T10,L03,287.68
+HCP-31816,2026-10-08,Joshua Cruz,Residential,T10,L03,640.28
+HCP-31817,2026-10-08,Lisa Brown,Residential,T10,L03,239.39
+HCP-31818,2026-10-08,Nancy Allen,Residential,T10,L03,248.45
+HCP-31819,2026-10-08,Grace Wright,Residential,T11,L03,343.99
+HCP-31820,2026-10-08,Yuki Baker,Residential,T12,L02,416.94
+HCP-31821,2026-10-08,James Thomas,Residential,T12,L02,99.0
+HCP-31822,2026-10-08,Richard Davis,Residential,T12,L02,231.45
+HCP-31823,2026-10-08,Charles Williams,Residential,T12,L02,485.64
+HCP-31824,2026-10-08,Karen Okafor,Residential,T12,L02,377.66
+HCP-31825,2026-10-08,Betty Rodriguez,Residential,T12,L02,364.29
+HCP-31828,2026-10-09,Lucia King,Residential,T01,L01,400.49
+HCP-31829,2026-10-09,David Harris,Residential,T01,L01,416.13
+HCP-31830,2026-10-09,Karen Williams,Residential,T01,L01,359.48
+HCP-31831,2026-10-09,Hiro Lewis,Residential,T02,L01,339.72
+HCP-31832,2026-10-09,Robert Torres,Residential,T03,L02,99.0
+HCP-31833,2026-10-09,Ashley Nelson,Residential,T04,L02,542.4
+HCP-31834,2026-10-09,Jessica Hall,Residential,T04,L02,612.01
+HCP-31835,2026-10-09,Emily Clark,Residential,T06,L02,386.42
+HCP-31836,2026-10-09,Maria Clark,Residential,T06,L02,364.07
+HCP-31837,2026-10-09,Elizabeth Moore,Residential,T06,L02,396.46
+HCP-31838,2026-10-09,Karen Adams,Residential,T06,L02,269.61
+HCP-31839,2026-10-09,Andrew Hall,Residential,T07,L01,99.0
+HCP-31840,2026-10-09,Ashley Wilson,Residential,T07,L01,301.79
+HCP-31841,2026-10-09,Susan Martinez,Residential,T08,L01,149.0
+HCP-31842,2026-10-09,Emily Baker,Residential,T08,L01,313.25
+HCP-31843,2026-10-09,Hiro Hall,Residential,T09,L03,99.0
+HCP-31844,2026-10-09,Ava Lopez,Residential,T09,L03,806.94
+HCP-31845,2026-10-09,Matthew Davis,Residential,T10,L03,149.0
+HCP-31846,2026-10-09,David Walker,Residential,T10,L03,493.88
+HCP-31847,2026-10-09,Linda Martinez,Residential,T10,L03,225.51
+HCP-31848,2026-10-09,Anthony Thomas,Residential,T10,L03,382.69
+HCP-31849,2026-10-09,Oakline Rentals,Property Manager,T10,L03,345.62
+HCP-31850,2026-10-09,Brazos Rental Homes,Property Manager,T11,L03,414.53
+HCP-31851,2026-10-09,Pecan Grove Communities,Property Manager,T11,L03,99.0
+HCP-31852,2026-10-09,Amara Miller,Residential,T12,L02,711.92
+HCP-31853,2026-10-10,Andrew Lee,Residential,T01,L01,99.0
+HCP-31854,2026-10-10,Olivia Lopez,Residential,T02,L01,323.37
+HCP-31855,2026-10-10,Nancy Walker,Residential,T02,L01,99.0
+HCP-31856,2026-10-10,Linda Clark,Residential,T02,L01,488.17
+HCP-31857,2026-10-10,Elizabeth Scott,Residential,T03,L02,455.96
+HCP-31858,2026-10-10,Tunde Smith,Residential,T04,L02,395.15
+HCP-31859,2026-10-10,Richard Anderson,Residential,T06,L02,564.83
+HCP-31860,2026-10-10,Westgate Property Partners,Property Manager,T06,L02,458.35
+HCP-31861,2026-10-10,Sofia Lewis,Residential,T07,L01,427.5
+HCP-31862,2026-10-10,Kenneth Robinson,Residential,T07,L01,397.69
+HCP-31863,2026-10-10,Yuki Hill,Residential,T07,L01,367.96
+HCP-31864,2026-10-10,Kenneth Robinson,Residential,T08,L01,719.11
+HCP-31865,2026-10-10,Charles Cruz,Residential,T08,L01,288.78
+HCP-31866,2026-10-10,Tunde Garcia,Residential,T09,L03,246.35
+HCP-31867,2026-10-10,Noah Carter,Residential,T09,L03,99.0
+HCP-31868,2026-10-10,Elizabeth Roberts,Residential,T09,L03,314.29
+HCP-31869,2026-10-10,Mateo Garcia,Residential,T09,L03,291.88
+HCP-31870,2026-10-10,Grace Hernandez,Residential,T10,L03,365.78
+HCP-31871,2026-10-10,Donna Hernandez,Residential,T10,L03,650.49
+HCP-31872,2026-10-10,Omar Rivera,Residential,T12,L02,402.14
+HCP-31873,2026-10-10,Paul Ramirez,Residential,T12,L02,708.05
+HCP-31874,2026-10-12,Kenneth Allen,Residential,T01,L01,273.84
+HCP-31875,2026-10-12,Kevin Walker,Residential,T01,L01,660.64
+HCP-31876,2026-10-12,Kenneth Lopez,Residential,T02,L01,99.0
+HCP-31877,2026-10-12,Elizabeth Martin,Residential,T03,L02,149.0
+HCP-31878,2026-10-12,Michael Young,Residential,T03,L02,99.0
+HCP-31879,2026-10-12,Mateo Clark,Residential,T04,L02,347.86
+HCP-31880,2026-10-12,Robert Davis,Residential,T04,L02,370.33
+HCP-31881,2026-10-12,Michelle Wilson,Residential,T04,L02,367.05
+HCP-31882,2026-10-12,Carol Lopez,Residential,T04,L02,417.9
+HCP-31883,2026-10-12,Ava Adams,Residential,T04,L02,435.88
+HCP-31884,2026-10-12,Tunde Thomas,Residential,T06,L02,306.18
+HCP-31885,2026-10-12,Sofia Chen,Residential,T06,L02,618.02
+HCP-31886,2026-10-12,Kevin Lee,Residential,T06,L02,505.87
+HCP-31887,2026-10-12,Wei Wilson,Residential,T06,L02,364.2
+HCP-31888,2026-10-12,Steven Williams,Residential,T06,L02,469.06
+HCP-31889,2026-10-12,Trinity Residential Mgmt,Property Manager,T07,L01,99.0
+HCP-31890,2026-10-12,Carlos Wright,Residential,T07,L01,402.16
+HCP-31891,2026-10-12,Robert Nelson,Residential,T07,L01,541.36
+HCP-31892,2026-10-12,Richard Carter,Residential,T08,L01,514.49
+HCP-31893,2026-10-12,Thomas Singh,Residential,T09,L03,276.46
+HCP-31894,2026-10-12,Lisa Clark,Residential,T09,L03,575.53
+HCP-31895,2026-10-12,Daniel Thompson,Residential,T09,L03,440.01
+HCP-31896,2026-10-12,Liam Lee,Residential,T10,L03,510.09
+HCP-31897,2026-10-12,Robert White,Residential,T10,L03,509.86
+HCP-31898,2026-10-12,Joseph Walker,Residential,T10,L03,514.35
+HCP-31899,2026-10-12,Carol Kowalski,Residential,T10,L03,410.38
+HCP-31900,2026-10-12,Lisa Campbell,Residential,T10,L03,1079.57
+HCP-31901,2026-10-12,Daniel Sanchez,Residential,T10,L03,99.0
+HCP-31902,2026-10-12,Karen Young,Residential,T11,L03,267.97
+HCP-31903,2026-10-12,Omar Roberts,Residential,T11,L03,315.8
+HCP-31904,2026-10-12,Daniel Martin,Residential,T11,L03,99.0
+HCP-31905,2026-10-12,Kevin Harris,Residential,T11,L03,385.41
+HCP-31906,2026-10-12,Mei Mitchell,Residential,T11,L03,662.21
+HCP-31907,2026-10-12,Raj Hall,Residential,T11,L03,416.08
+HCP-31908,2026-10-12,Thomas Haddad,Residential,T12,L02,149.0
+HCP-31909,2026-10-12,Oakline Rentals,Property Manager,T12,L02,406.31
+HCP-31910,2026-10-12,Maria Walker,Residential,T12,L02,266.32
+HCP-31911,2026-10-12,Betty Taylor,Residential,T12,L02,277.78
+HCP-31912,2026-10-12,Maria Baker,Residential,T12,L02,716.74
+HCP-31914,2026-10-13,Cedar Ridge HOA Services,Property Manager,T01,L01,435.4
+HCP-31915,2026-10-13,Andrew Torres,Residential,T01,L01,443.61
+HCP-31916,2026-10-13,Anthony Okafor,Residential,T01,L01,99.0
+HCP-31917,2026-10-13,Michelle Flores,Residential,T01,L01,99.0
+HCP-31918,2026-10-13,Paul Baker,Residential,T01,L01,727.26
+HCP-31919,2026-10-13,Anthony Chen,Residential,T02,L01,149.0
+HCP-31920,2026-10-13,Karen Taylor,Residential,T03,L02,99.0
+HCP-31921,2026-10-13,Lucia Jackson,Residential,T03,L02,293.91
+HCP-31922,2026-10-13,Sarah Walker,Residential,T03,L02,364.36
+HCP-31923,2026-10-13,Mei Carter,Residential,T03,L02,99.0
+HCP-31924,2026-10-13,Joseph Davis,Residential,T03,L02,347.32
+HCP-31925,2026-10-13,Ethan Haddad,Residential,T04,L02,410.66
+HCP-31926,2026-10-13,Joseph Davis,Residential,T04,L02,633.05
+HCP-31927,2026-10-13,Karen Johnson,Residential,T04,L02,265.1
+HCP-31928,2026-10-13,Raj Ramirez,Residential,T04,L02,565.68
+HCP-31929,2026-10-13,Mei Singh,Residential,T06,L02,445.47
+HCP-31930,2026-10-13,Emily Scott,Residential,T07,L01,529.3
+HCP-31931,2026-10-13,Olivia Miller,Residential,T07,L01,377.65
+HCP-31932,2026-10-13,Mateo Brown,Residential,T07,L01,270.79
+HCP-31933,2026-10-13,Daniel Mitchell,Residential,T07,L01,396.76
+HCP-31934,2026-10-13,Brazos Rental Homes,Property Manager,T07,L01,460.53
+HCP-31935,2026-10-13,Jennifer Perez,Residential,T09,L03,99.0
+HCP-31936,2026-10-13,Sarah Tanaka,Residential,T09,L03,99.0
+HCP-31937,2026-10-13,Richard Thompson,Residential,T09,L03,99.0
+HCP-31938,2026-10-13,Raj Jackson,Residential,T10,L03,417.08
+HCP-31939,2026-10-13,Anita Nguyen,Residential,T10,L03,539.88
+HCP-31940,2026-10-13,Grace Thomas,Residential,T10,L03,199.82
+HCP-31941,2026-10-13,Kenneth Carter,Residential,T10,L03,571.36
+HCP-31942,2026-10-13,Trinity Residential Mgmt,Property Manager,T10,L03,527.55
+HCP-31943,2026-10-13,Steven Baker,Residential,T11,L03,99.0
+HCP-31944,2026-10-13,Kimberly Ramirez,Residential,T11,L03,765.48
+HCP-31945,2026-10-13,Emily Patel,Residential,T11,L03,539.89
+HCP-31946,2026-10-13,Brian Williams,Residential,T11,L03,99.0
+HCP-31947,2026-10-13,Carol Harris,Residential,T11,L03,99.0
+HCP-31948,2026-10-13,Maria Ramirez,Residential,T12,L02,425.75
+HCP-31949,2026-10-13,Cedar Ridge HOA Services,Property Manager,T12,L02,489.78
+HCP-31950,2026-10-13,Amara Clark,Residential,T12,L02,315.85
+HCP-31951,2026-10-14,Joseph Jones,Residential,T01,L01,404.02
+HCP-31952,2026-10-14,Brazos Rental Homes,Property Manager,T01,L01,361.19
+HCP-31953,2026-10-14,Carol Tanaka,Residential,T01,L01,893.37
+HCP-31954,2026-10-14,Metroplex Homes LLC,Property Manager,T02,L01,589.29
+HCP-31955,2026-10-14,Amanda Nelson,Residential,T02,L01,292.52
+HCP-31956,2026-10-14,Northlake Asset Mgmt,Property Manager,T02,L01,99.0
+HCP-31957,2026-10-14,Jennifer Martinez,Residential,T02,L01,490.91
+HCP-31958,2026-10-14,Richard King,Residential,T02,L01,348.09
+HCP-31959,2026-10-14,Karen Okafor,Residential,T02,L01,235.95
+HCP-31960,2026-10-14,Anthony Taylor,Residential,T02,L01,273.15
+HCP-31961,2026-10-14,Michael Sanchez,Residential,T03,L02,350.51
+HCP-31962,2026-10-14,James Patel,Residential,T03,L02,149.0
+HCP-31963,2026-10-14,Joseph Reyes,Residential,T03,L02,308.67
+HCP-31964,2026-10-14,Metroplex Homes LLC,Property Manager,T03,L02,451.22
+HCP-31965,2026-10-14,Donna Lee,Residential,T04,L02,99.0
+HCP-31966,2026-10-14,Metroplex Homes LLC,Property Manager,T04,L02,793.76
+HCP-31967,2026-10-14,Redbud Realty Mgmt,Property Manager,T04,L02,413.95
+HCP-31968,2026-10-14,Paul Adams,Residential,T06,L02,572.8
+HCP-31969,2026-10-14,Trinity Residential Mgmt,Property Manager,T06,L02,99.0
+HCP-31970,2026-10-14,Omar Walker,Residential,T06,L02,519.1
+HCP-31971,2026-10-14,Joseph Okafor,Residential,T06,L02,180.09
+HCP-31972,2026-10-14,Patricia Chen,Residential,T06,L02,337.19
+HCP-31973,2026-10-14,Joshua Garcia,Residential,T07,L01,522.45
+HCP-31974,2026-10-14,Mateo Johnson,Residential,T08,L01,386.77
+HCP-31975,2026-10-14,William Hill,Residential,T09,L03,221.42
+HCP-31976,2026-10-14,Noah Lee,Residential,T09,L03,555.1
+HCP-31977,2026-10-14,Amara Tanaka,Residential,T09,L03,352.12
+HCP-31978,2026-10-14,Sarah Flores,Residential,T09,L03,149.0
+HCP-31979,2026-10-14,Steven Davis,Residential,T09,L03,398.37
+HCP-31980,2026-10-14,Jessica Okafor,Residential,T11,L03,270.38
+HCP-31981,2026-10-14,Richard Williams,Residential,T11,L03,420.01
+HCP-31982,2026-10-14,James Gonzalez,Residential,T12,L02,99.0
+HCP-31983,2026-10-14,David Moore,Residential,T12,L02,245.96
+HCP-31984,2026-10-14,Grace Murphy,Residential,T12,L02,99.0
+HCP-31985,2026-10-15,Trinity Residential Mgmt,Property Manager,T01,L01,253.48
+HCP-31986,2026-10-15,Carlos Scott,Residential,T02,L01,659.82
+HCP-31987,2026-10-15,Cedar Ridge HOA Services,Property Manager,T02,L01,349.84
+HCP-31988,2026-10-15,Daniel Young,Residential,T02,L01,472.4
+HCP-31989,2026-10-15,Karen Carter,Residential,T03,L02,420.51
+HCP-31990,2026-10-15,Brian Williams,Residential,T03,L02,354.73
+HCP-31991,2026-10-15,Sofia Kowalski,Residential,T03,L02,266.62
+HCP-31992,2026-10-15,Anthony Roberts,Residential,T03,L02,470.08
+HCP-31993,2026-10-15,Elizabeth Anderson,Residential,T04,L02,432.23
+HCP-31994,2026-10-15,Anita Rivera,Residential,T04,L02,394.14
+HCP-31995,2026-10-15,Summit Leasing Co,Property Manager,T04,L02,606.42
+HCP-31996,2026-10-15,Carlos Anderson,Residential,T06,L02,325.45
+HCP-31997,2026-10-15,Joshua Mitchell,Residential,T06,L02,426.21
+HCP-31998,2026-10-15,Kenneth Martinez,Residential,T06,L02,495.81
+HCP-31999,2026-10-15,Trinity Residential Mgmt,Property Manager,T06,L02,533.63
+HCP-32000,2026-10-15,William Baker,Residential,T06,L02,426.2
+HCP-32001,2026-10-15,David Allen,Residential,T06,L02,391.03
+HCP-32002,2026-10-15,Amanda Carter,Residential,T07,L01,370.59
+HCP-32003,2026-10-15,Sandra Hill,Residential,T07,L01,99.0
+HCP-32004,2026-10-15,Matthew Thomas,Residential,T08,L01,99.0
+HCP-32005,2026-10-15,Westgate Property Partners,Property Manager,T08,L01,99.0
+HCP-32006,2026-10-15,Liam Scott,Residential,T08,L01,411.52
+HCP-32007,2026-10-15,Carol Moore,Residential,T08,L01,412.84
+HCP-32008,2026-10-15,Andrew Thompson,Residential,T08,L01,431.17
+HCP-32009,2026-10-15,David Reyes,Residential,T09,L03,342.29
+HCP-32010,2026-10-15,Emily Reyes,Residential,T09,L03,460.49
+HCP-32011,2026-10-15,Amara Tanaka,Residential,T09,L03,99.0
+HCP-32012,2026-10-15,Bluebonnet Living,Property Manager,T09,L03,342.7
+HCP-32013,2026-10-15,Charles Walker,Residential,T10,L03,99.0
+HCP-32014,2026-10-15,David Campbell,Residential,T10,L03,629.6
+HCP-32015,2026-10-15,Charles Miller,Residential,T10,L03,99.0
+HCP-32016,2026-10-15,William Nelson,Residential,T11,L03,278.46
+HCP-32017,2026-10-15,Yuki Flores,Residential,T11,L03,354.33
+HCP-32018,2026-10-15,Oakline Rentals,Property Manager,T11,L03,397.37
+HCP-32019,2026-10-15,Trinity Residential Mgmt,Property Manager,T11,L03,399.58
+HCP-32020,2026-10-15,Northlake Asset Mgmt,Property Manager,T11,L03,99.0
+HCP-32021,2026-10-15,Maria Baker,Residential,T11,L03,404.91
+HCP-32022,2026-10-15,Jessica Campbell,Residential,T12,L02,485.26
+HCP-32023,2026-10-15,Pecan Grove Communities,Property Manager,T12,L02,858.64
+HCP-32024,2026-10-16,Susan Lopez,Residential,T01,L01,410.28
+HCP-32025,2026-10-16,Maria Baker,Residential,T01,L01,339.04
+HCP-32026,2026-10-16,Hiro Young,Residential,T01,L01,487.53
+HCP-32027,2026-10-16,Jessica Murphy,Residential,T01,L01,577.14
+HCP-32028,2026-10-16,Amara Green,Residential,T02,L01,438.69
+HCP-32029,2026-10-16,Cedar Ridge HOA Services,Property Manager,T02,L01,99.0
+HCP-32030,2026-10-16,Nancy Reyes,Residential,T02,L01,372.68
+HCP-32031,2026-10-16,Tunde Flores,Residential,T03,L02,898.32
+HCP-32032,2026-10-16,Olivia Mitchell,Residential,T03,L02,557.47
+HCP-32033,2026-10-16,David Rivera,Residential,T03,L02,441.07
+HCP-32034,2026-10-16,Anita Perez,Residential,T03,L02,276.17
+HCP-32035,2026-10-16,Anthony Torres,Residential,T03,L02,99.0
+HCP-32036,2026-10-16,Pecan Grove Communities,Property Manager,T03,L02,525.94
+HCP-32037,2026-10-16,Wei Williams,Residential,T04,L02,442.62
+HCP-32038,2026-10-16,Amara King,Residential,T04,L02,274.9
+HCP-32039,2026-10-16,Amara Adams,Residential,T04,L02,149.0
+HCP-32040,2026-10-16,Steven Davis,Residential,T04,L02,331.73
+HCP-32041,2026-10-16,Metroplex Homes LLC,Property Manager,T04,L02,149.0
+HCP-32042,2026-10-16,James Perez,Residential,T04,L02,149.0
+HCP-32043,2026-10-16,Daniel Jones,Residential,T04,L02,484.62
+HCP-32044,2026-10-16,Kimberly Adams,Residential,T04,L02,99.0
+HCP-32045,2026-10-16,Omar King,Residential,T06,L02,433.84
+HCP-32046,2026-10-16,Anthony Ramirez,Residential,T06,L02,99.0
+HCP-32047,2026-10-16,Tunde Johnson,Residential,T06,L02,416.95
+HCP-32048,2026-10-16,Liam Murphy,Residential,T07,L01,285.12
+HCP-32049,2026-10-16,Joseph Miller,Residential,T07,L01,495.67
+HCP-32050,2026-10-16,Joshua Mitchell,Residential,T08,L01,458.66
+HCP-32051,2026-10-16,Prairie View Apartments,Property Manager,T08,L01,634.32
+HCP-32052,2026-10-16,William Okafor,Residential,T08,L01,99.0
+HCP-32053,2026-10-16,Charles King,Residential,T08,L01,272.66
+HCP-32054,2026-10-16,Joseph Rodriguez,Residential,T08,L01,379.54
+HCP-32055,2026-10-16,Betty Chen,Residential,T08,L01,434.87
+HCP-32056,2026-10-16,Carlos Lee,Residential,T09,L03,338.14
+HCP-32057,2026-10-16,Lucia Jackson,Residential,T09,L03,697.49
+HCP-32058,2026-10-16,Donna Martin,Residential,T09,L03,99.0
+HCP-32059,2026-10-16,Linda Brown,Residential,T09,L03,514.99
+HCP-32060,2026-10-16,Omar Nguyen,Residential,T10,L03,749.81
+HCP-32061,2026-10-16,Yuki Garcia,Residential,T10,L03,355.24
+HCP-32062,2026-10-16,Michael Martinez,Residential,T10,L03,400.51
+HCP-32063,2026-10-16,Karen Cruz,Residential,T10,L03,380.26
+HCP-32064,2026-10-16,Anthony Carter,Residential,T10,L03,281.41
+HCP-32065,2026-10-16,William Anderson,Residential,T11,L03,450.72
+HCP-32066,2026-10-16,Olivia King,Residential,T11,L03,99.0
+HCP-32067,2026-10-16,Nancy Brown,Residential,T11,L03,508.37
+HCP-32068,2026-10-16,Kimberly Nguyen,Residential,T12,L02,149.0
+HCP-32069,2026-10-16,Wei Mitchell,Residential,T12,L02,99.0
+HCP-32070,2026-10-16,Daniel Walker,Residential,T12,L02,149.0
+HCP-32071,2026-10-17,Paul Scott,Residential,T04,L02,99.0
+HCP-32072,2026-10-17,Noah Chen,Residential,T04,L02,99.0
+HCP-32073,2026-10-17,Lucia Okafor,Residential,T06,L02,149.0
+HCP-32074,2026-10-17,Kenneth Rivera,Residential,T07,L01,99.0
+HCP-32075,2026-10-17,Brazos Rental Homes,Property Manager,T07,L01,149.0
+HCP-32076,2026-10-17,Daniel Carter,Residential,T08,L01,298.13
+HCP-32077,2026-10-17,Carlos Miller,Residential,T08,L01,99.0
+HCP-32078,2026-10-17,Steven Torres,Residential,T09,L03,426.35
+HCP-32079,2026-10-17,Hiro Clark,Residential,T09,L03,99.0
+HCP-32080,2026-10-17,Mateo Brown,Residential,T10,L03,149.0
+HCP-32081,2026-10-17,Michelle Rodriguez,Residential,T10,L03,408.02
+HCP-32082,2026-10-17,Richard Wright,Residential,T10,L03,555.18
+HCP-32083,2026-10-17,Paul Rivera,Residential,T11,L03,516.98
+HCP-32084,2026-10-17,Kevin Robinson,Residential,T11,L03,99.0
+HCP-32085,2026-10-17,Kevin Wright,Residential,T11,L03,99.0
+HCP-32086,2026-10-17,Noah White,Residential,T12,L02,308.37
+HCP-32087,2026-10-17,Linda Martin,Residential,T12,L02,351.2
+HCP-32088,2026-10-17,Jessica Thompson,Residential,T12,L02,529.42
+HCP-32089,2026-10-17,Redbud Realty Mgmt,Property Manager,T12,L02,595.25
+HCP-32091,2026-10-19,Maria Lee,Residential,T01,L01,549.71
+HCP-32092,2026-10-19,Susan Torres,Residential,T01,L01,524.23
+HCP-32093,2026-10-19,Grace Young,Residential,T01,L01,99.0
+HCP-32094,2026-10-19,Karen Allen,Residential,T01,L01,428.28
+HCP-32095,2026-10-19,Daniel Kowalski,Residential,T01,L01,333.25
+HCP-32096,2026-10-19,Thomas Baker,Residential,T02,L01,708.43
+HCP-32097,2026-10-19,Daniel Reyes,Residential,T02,L01,530.09
+HCP-32098,2026-10-19,Lisa Sanchez,Residential,T02,L01,99.0
+HCP-32099,2026-10-19,Lone Star Property Group,Property Manager,T02,L01,493.03
+HCP-32100,2026-10-19,Michael Carter,Residential,T03,L02,874.79
+HCP-32101,2026-10-19,Nancy Singh,Residential,T03,L02,265.12
+HCP-32102,2026-10-19,Emily Clark,Residential,T03,L02,553.38
+HCP-32103,2026-10-19,Ava Singh,Residential,T04,L02,460.78
+HCP-32104,2026-10-19,Lisa Haddad,Residential,T04,L02,439.33
+HCP-32105,2026-10-19,Mark Hill,Residential,T06,L02,149.0
+HCP-32106,2026-10-19,Kenneth Young,Residential,T06,L02,149.0
+HCP-32107,2026-10-19,Carlos Cruz,Residential,T06,L02,390.65
+HCP-32108,2026-10-19,Trinity Residential Mgmt,Property Manager,T06,L02,99.0
+HCP-32109,2026-10-19,Sarah Brown,Residential,T08,L01,304.02
+HCP-32110,2026-10-19,Anthony Murphy,Residential,T08,L01,548.71
+HCP-32111,2026-10-19,Robert Scott,Residential,T08,L01,403.54
+HCP-32112,2026-10-19,Noah Baker,Residential,T08,L01,660.43
+HCP-32113,2026-10-19,Michelle Davis,Residential,T09,L03,510.6
+HCP-32114,2026-10-19,David Baker,Residential,T09,L03,608.72
+HCP-32115,2026-10-19,Grace Scott,Residential,T10,L03,495.3
+HCP-32116,2026-10-19,Carlos Garcia,Residential,T10,L03,357.36
+HCP-32117,2026-10-19,Kenneth White,Residential,T11,L03,609.24
+HCP-32118,2026-10-19,William Flores,Residential,T11,L03,99.0
+HCP-32119,2026-10-19,Mei Haddad,Residential,T11,L03,424.92
+HCP-32120,2026-10-19,Andrew Hernandez,Residential,T11,L03,99.0
+HCP-32121,2026-10-19,William Jones,Residential,T12,L02,430.16
+HCP-32122,2026-10-19,Betty Williams,Residential,T12,L02,254.82
+HCP-32123,2026-10-19,Kimberly Campbell,Residential,T12,L02,149.0
+HCP-32124,2026-10-19,Mark Cruz,Residential,T12,L02,512.63
+HCP-32125,2026-10-20,Susan Cruz,Residential,T01,L01,99.0
+HCP-32126,2026-10-20,Emily Nguyen,Residential,T01,L01,99.0
+HCP-32127,2026-10-20,Maria Reyes,Residential,T01,L01,721.67
+HCP-32128,2026-10-20,Donna Adams,Residential,T01,L01,494.37
+HCP-32129,2026-10-20,David Campbell,Residential,T01,L01,628.28
+HCP-32130,2026-10-20,Maria Taylor,Residential,T04,L02,365.96
+HCP-32131,2026-10-20,Yuki Lewis,Residential,T04,L02,99.0
+HCP-32132,2026-10-20,Redbud Realty Mgmt,Property Manager,T04,L02,338.42
+HCP-32133,2026-10-20,Anthony Ramirez,Residential,T04,L02,99.0
+HCP-32134,2026-10-20,Amara Torres,Residential,T04,L02,415.24
+HCP-32135,2026-10-20,Karen Williams,Residential,T06,L02,522.5
+HCP-32136,2026-10-20,Noah Williams,Residential,T06,L02,496.65
+HCP-32137,2026-10-20,Matthew Roberts,Residential,T07,L01,99.0
+HCP-32138,2026-10-20,Bluebonnet Living,Property Manager,T07,L01,373.09
+HCP-32139,2026-10-20,David Hill,Residential,T07,L01,557.39
+HCP-32140,2026-10-20,Tunde Haddad,Residential,T08,L01,99.0
+HCP-32141,2026-10-20,Hiro Garcia,Residential,T08,L01,349.48
+HCP-32142,2026-10-20,Jessica Rodriguez,Residential,T08,L01,454.54
+HCP-32143,2026-10-20,Wei Okafor,Residential,T08,L01,380.53
+HCP-32144,2026-10-20,Charles White,Residential,T08,L01,497.67
+HCP-32145,2026-10-20,Carlos Ramirez,Residential,T09,L03,413.57
+HCP-32146,2026-10-20,Lisa Okafor,Residential,T09,L03,510.43
+HCP-32147,2026-10-20,Jennifer Torres,Residential,T09,L03,601.33
+HCP-32148,2026-10-20,Raj Lee,Residential,T09,L03,506.21
+HCP-32149,2026-10-20,Redbud Realty Mgmt,Property Manager,T09,L03,406.02
+HCP-32150,2026-10-20,Trinity Residential Mgmt,Property Manager,T10,L03,463.13
+HCP-32151,2026-10-20,Lisa Robinson,Residential,T11,L03,518.41
+HCP-32152,2026-10-20,Ashley Martin,Residential,T11,L03,455.18
+HCP-32153,2026-10-20,Thomas Cruz,Residential,T11,L03,646.74
+HCP-32154,2026-10-20,Lisa Rivera,Residential,T11,L03,249.31
+HCP-32155,2026-10-20,Richard Wilson,Residential,T11,L03,99.0
+HCP-32156,2026-10-20,Westgate Property Partners,Property Manager,T12,L02,402.7
+HCP-32157,2026-10-20,David King,Residential,T12,L02,99.0
+HCP-32159,2026-10-21,Sandra Harris,Residential,T01,L01,99.0
+HCP-32160,2026-10-21,Bluebonnet Living,Property Manager,T02,L01,99.0
+HCP-32161,2026-10-21,Jessica Hall,Residential,T02,L01,313.82
+HCP-32162,2026-10-21,Sarah Davis,Residential,T02,L01,149.0
+HCP-32163,2026-10-21,Richard Wright,Residential,T03,L02,398.29
+HCP-32164,2026-10-21,Joseph Moore,Residential,T04,L02,99.0
+HCP-32165,2026-10-21,Maria Robinson,Residential,T07,L01,256.02
+HCP-32166,2026-10-21,William Sanchez,Residential,T07,L01,586.48
+HCP-32167,2026-10-21,Lisa Nguyen,Residential,T08,L01,878.15
+HCP-32168,2026-10-21,Grace Rivera,Residential,T08,L01,911.88
+HCP-32169,2026-10-21,Yuki Chen,Residential,T08,L01,323.84
+HCP-32170,2026-10-21,Grace Hernandez,Residential,T08,L01,258.62
+HCP-32171,2026-10-21,Carlos Ramirez,Residential,T08,L01,383.44
+HCP-32172,2026-10-21,Fatima Clark,Residential,T08,L01,347.21
+HCP-32173,2026-10-21,Cedar Ridge HOA Services,Property Manager,T09,L03,571.29
+HCP-32174,2026-10-21,Karen Nguyen,Residential,T09,L03,647.86
+HCP-32175,2026-10-21,Paul Jackson,Residential,T10,L03,596.84
+HCP-32176,2026-10-21,Carlos Wilson,Residential,T10,L03,328.17
+HCP-32177,2026-10-21,Liam Smith,Residential,T10,L03,487.97
+HCP-32178,2026-10-21,Sarah White,Residential,T11,L03,330.35
+HCP-32179,2026-10-21,Daniel Gonzalez,Residential,T11,L03,411.71
+HCP-32180,2026-10-21,Pecan Grove Communities,Property Manager,T12,L02,337.32
+HCP-32181,2026-10-21,Jessica Roberts,Residential,T12,L02,99.0
+HCP-32182,2026-10-21,Steven Williams,Residential,T12,L02,99.0
+HCP-32183,2026-10-22,Raj Green,Residential,T01,L01,552.48
+HCP-32184,2026-10-22,Sofia Wilson,Residential,T01,L01,388.29
+HCP-32185,2026-10-22,Trinity Residential Mgmt,Property Manager,T01,L01,322.99
+HCP-32186,2026-10-22,Liam Rivera,Residential,T01,L01,380.09
+HCP-32187,2026-10-22,Redbud Realty Mgmt,Property Manager,T01,L01,770.25
+HCP-32188,2026-10-22,Summit Leasing Co,Property Manager,T02,L01,464.76
+HCP-32189,2026-10-22,Karen Harris,Residential,T02,L01,99.0
+HCP-32190,2026-10-22,Jennifer Carter,Residential,T02,L01,324.0
+HCP-32191,2026-10-22,Richard Hernandez,Residential,T02,L01,641.01
+HCP-32192,2026-10-22,Linda Walker,Residential,T02,L01,275.13
+HCP-32193,2026-10-22,Steven Moore,Residential,T02,L01,414.59
+HCP-32194,2026-10-22,Brian Tanaka,Residential,T02,L01,99.0
+HCP-32195,2026-10-22,Grace Campbell,Residential,T03,L02,528.96
+HCP-32196,2026-10-22,Anita Singh,Residential,T03,L02,397.85
+HCP-32197,2026-10-22,Patricia Young,Residential,T03,L02,608.48
+HCP-32198,2026-10-22,Thomas Chen,Residential,T03,L02,266.75
+HCP-32199,2026-10-22,Steven Singh,Residential,T04,L02,149.0
+HCP-32200,2026-10-22,Trinity Residential Mgmt,Property Manager,T04,L02,372.05
+HCP-32201,2026-10-22,Maria Thompson,Residential,T04,L02,360.07
+HCP-32202,2026-10-22,Noah Robinson,Residential,T06,L02,549.53
+HCP-32203,2026-10-22,Kevin Okafor,Residential,T06,L02,149.0
+HCP-32204,2026-10-22,Fatima Johnson,Residential,T06,L02,149.0
+HCP-32205,2026-10-22,Cedar Ridge HOA Services,Property Manager,T06,L02,363.26
+HCP-32206,2026-10-22,Amara Williams,Residential,T07,L01,99.0
+HCP-32207,2026-10-22,Ashley Williams,Residential,T07,L01,411.66
+HCP-32208,2026-10-22,Kenneth Hall,Residential,T07,L01,350.1
+HCP-32209,2026-10-22,Carol Lewis,Residential,T08,L01,542.89
+HCP-32210,2026-10-22,Andrew Baker,Residential,T08,L01,406.59
+HCP-32211,2026-10-22,Grace Jackson,Residential,T08,L01,411.66
+HCP-32212,2026-10-22,Maria Reyes,Residential,T09,L03,388.91
+HCP-32213,2026-10-22,Cedar Ridge HOA Services,Property Manager,T09,L03,299.12
+HCP-32214,2026-10-22,Betty Reyes,Residential,T09,L03,227.71
+HCP-32215,2026-10-22,Joshua Clark,Residential,T09,L03,656.95
+HCP-32216,2026-10-22,Bluebonnet Living,Property Manager,T10,L03,99.0
+HCP-32217,2026-10-22,Betty Taylor,Residential,T10,L03,99.0
+HCP-32218,2026-10-22,David Wilson,Residential,T10,L03,346.77
+HCP-32219,2026-10-22,Jessica Martinez,Residential,T10,L03,99.0
+HCP-32220,2026-10-22,Sofia Adams,Residential,T10,L03,398.12
+HCP-32221,2026-10-22,Tunde Kowalski,Residential,T11,L03,237.6
+HCP-32222,2026-10-22,Ava Wright,Residential,T11,L03,521.73
+HCP-32223,2026-10-22,Michelle Carter,Residential,T11,L03,368.07
+HCP-32225,2026-10-23,Amara Ramirez,Residential,T01,L01,282.41
+HCP-32226,2026-10-23,Betty King,Residential,T01,L01,570.91
+HCP-32227,2026-10-23,Emily Hall,Residential,T02,L01,458.95
+HCP-32228,2026-10-23,Carlos Perez,Residential,T02,L01,99.0
+HCP-32229,2026-10-23,David Hernandez,Residential,T02,L01,99.0
+HCP-32230,2026-10-23,Thomas Walker,Residential,T03,L02,149.0
+HCP-32231,2026-10-23,Thomas Mitchell,Residential,T03,L02,568.04
+HCP-32232,2026-10-23,Redbud Realty Mgmt,Property Manager,T03,L02,149.0
+HCP-32233,2026-10-23,Charles Baker,Residential,T03,L02,430.44
+HCP-32234,2026-10-23,Susan Gonzalez,Residential,T03,L02,410.22
+HCP-32235,2026-10-23,Steven King,Residential,T06,L02,99.0
+HCP-32236,2026-10-23,Yuki Taylor,Residential,T06,L02,514.35
+HCP-32237,2026-10-23,Sarah Williams,Residential,T06,L02,99.0
+HCP-32238,2026-10-23,Mei Ramirez,Residential,T06,L02,99.0
+HCP-32239,2026-10-23,Richard Miller,Residential,T06,L02,378.23
+HCP-32240,2026-10-23,William Moore,Residential,T07,L01,99.0
+HCP-32241,2026-10-23,Elm Street Holdings,Property Manager,T07,L01,99.0
+HCP-32242,2026-10-23,Paul Lopez,Residential,T09,L03,99.0
+HCP-32243,2026-10-23,Robert Mitchell,Residential,T09,L03,487.77
+HCP-32244,2026-10-23,Lone Star Property Group,Property Manager,T09,L03,99.0
+HCP-32245,2026-10-23,Donna King,Residential,T10,L03,577.56
+HCP-32246,2026-10-23,Ava Carter,Residential,T10,L03,484.44
+HCP-32247,2026-10-23,Tunde Thomas,Residential,T11,L03,547.84
+HCP-32248,2026-10-23,Kenneth Hall,Residential,T11,L03,149.0
+HCP-32249,2026-10-23,Michelle Sanchez,Residential,T11,L03,99.0
+HCP-32250,2026-10-23,Jessica Haddad,Residential,T12,L02,410.01
+HCP-32251,2026-10-23,Oakline Rentals,Property Manager,T12,L02,780.04
+HCP-32253,2026-10-24,Sandra Taylor,Residential,T01,L01,401.17
+HCP-32254,2026-10-24,Richard Flores,Residential,T01,L01,428.6
+HCP-32255,2026-10-24,Mark Mitchell,Residential,T01,L01,99.0
+HCP-32256,2026-10-24,Sofia Rivera,Residential,T01,L01,649.95
+HCP-32257,2026-10-24,Matthew Okafor,Residential,T03,L02,99.0
+HCP-32258,2026-10-24,Ava Martinez,Residential,T03,L02,399.55
+HCP-32259,2026-10-24,David Garcia,Residential,T03,L02,282.89
+HCP-32260,2026-10-24,Summit Leasing Co,Property Manager,T04,L02,202.97
+HCP-32261,2026-10-24,Cedar Ridge HOA Services,Property Manager,T07,L01,336.15
+HCP-32262,2026-10-24,Charles Scott,Residential,T08,L01,99.0
+HCP-32263,2026-10-24,Ashley Smith,Residential,T08,L01,676.44
+HCP-32264,2026-10-24,Joshua Garcia,Residential,T09,L03,413.27
+HCP-32265,2026-10-24,Daniel Patel,Residential,T09,L03,457.14
+HCP-32266,2026-10-24,Ashley Campbell,Residential,T09,L03,149.0
+HCP-32267,2026-10-24,Joseph Harris,Residential,T09,L03,658.43
+HCP-32268,2026-10-24,Liam Lopez,Residential,T09,L03,282.26
+HCP-32269,2026-10-24,Noah Clark,Residential,T11,L03,497.56
+HCP-32270,2026-10-24,Hiro White,Residential,T12,L02,99.0
+HCP-32271,2026-10-24,James Sanchez,Residential,T12,L02,687.63
+HCP-32274,2026-10-26,Tunde Martin,Residential,T01,L01,439.04
+HCP-32275,2026-10-26,Thomas Adams,Residential,T01,L01,281.21
+HCP-32276,2026-10-26,Steven Scott,Residential,T03,L02,464.22
+HCP-32277,2026-10-26,Kevin Torres,Residential,T03,L02,592.28
+HCP-32278,2026-10-26,Summit Leasing Co,Property Manager,T03,L02,264.66
+HCP-32279,2026-10-26,David Roberts,Residential,T03,L02,448.67
+HCP-32280,2026-10-26,Sandra Robinson,Residential,T04,L02,149.0
+HCP-32281,2026-10-26,Mei Moore,Residential,T06,L02,650.19
+HCP-32282,2026-10-26,Charles Anderson,Residential,T06,L02,99.0
+HCP-32283,2026-10-26,Paul Adams,Residential,T06,L02,470.68
+HCP-32284,2026-10-26,Lucia Carter,Residential,T06,L02,416.78
+HCP-32285,2026-10-26,Mateo Campbell,Residential,T07,L01,691.53
+HCP-32286,2026-10-26,Jennifer Carter,Residential,T08,L01,402.92
+HCP-32287,2026-10-26,Lucia White,Residential,T08,L01,99.0
+HCP-32288,2026-10-26,Carol Hill,Residential,T08,L01,473.12
+HCP-32289,2026-10-26,Amara Cruz,Residential,T09,L03,99.0
+HCP-32290,2026-10-26,Lucia Singh,Residential,T09,L03,726.24
+HCP-32291,2026-10-26,Sofia Reyes,Residential,T09,L03,674.24
+HCP-32292,2026-10-26,Kenneth Robinson,Residential,T10,L03,268.75
+HCP-32293,2026-10-26,Susan Mitchell,Residential,T10,L03,534.12
+HCP-32294,2026-10-26,Omar Rodriguez,Residential,T10,L03,413.81
+HCP-32295,2026-10-26,Kimberly Ramirez,Residential,T10,L03,324.15
+HCP-32296,2026-10-26,Betty White,Residential,T10,L03,99.0
+HCP-32297,2026-10-26,Brazos Rental Homes,Property Manager,T11,L03,99.0
+HCP-32298,2026-10-26,Lone Star Property Group,Property Manager,T11,L03,814.92
+HCP-32299,2026-10-26,Kevin Allen,Residential,T11,L03,572.57
+HCP-32300,2026-10-26,Mark Hall,Residential,T12,L02,99.0
+HCP-32301,2026-10-26,Michael Robinson,Residential,T12,L02,306.61
+HCP-32302,2026-10-26,Fatima Carter,Residential,T12,L02,576.42
+HCP-32304,2026-10-27,Olivia Ramirez,Residential,T01,L01,509.12
+HCP-32305,2026-10-27,Brian Baker,Residential,T01,L01,433.06
+HCP-32306,2026-10-27,Linda Hill,Residential,T01,L01,149.0
+HCP-32307,2026-10-27,Lisa Lopez,Residential,T01,L01,1027.59
+HCP-32308,2026-10-27,Yuki Wright,Residential,T01,L01,149.0
+HCP-32309,2026-10-27,Sofia Torres,Residential,T01,L01,414.11
+HCP-32311,2026-10-27,Carol Harris,Residential,T02,L01,99.0
+HCP-32312,2026-10-27,Robert King,Residential,T02,L01,149.0
+HCP-32313,2026-10-27,Oakline Rentals,Property Manager,T02,L01,342.51
+HCP-32314,2026-10-27,Lone Star Property Group,Property Manager,T03,L02,99.0
+HCP-32315,2026-10-27,William Jones,Residential,T03,L02,149.0
+HCP-32316,2026-10-27,Emily Nelson,Residential,T04,L02,374.48
+HCP-32317,2026-10-27,Elizabeth Scott,Residential,T04,L02,99.0
+HCP-32318,2026-10-27,Yuki Young,Residential,T04,L02,252.08
+HCP-32319,2026-10-27,Amanda Lewis,Residential,T06,L02,368.62
+HCP-32320,2026-10-27,Fatima Flores,Residential,T06,L02,278.59
+HCP-32321,2026-10-27,Patricia Flores,Residential,T07,L01,99.0
+HCP-32322,2026-10-27,Paul Brown,Residential,T07,L01,381.38
+HCP-32323,2026-10-27,Noah Williams,Residential,T07,L01,723.53
+HCP-32324,2026-10-27,Metroplex Homes LLC,Property Manager,T07,L01,457.15
+HCP-32325,2026-10-27,David Murphy,Residential,T07,L01,310.07
+HCP-32326,2026-10-27,Michelle Allen,Residential,T08,L01,340.86
+HCP-32327,2026-10-27,Raj Taylor,Residential,T08,L01,671.5
+HCP-32328,2026-10-27,Sofia Walker,Residential,T08,L01,362.8
+HCP-32329,2026-10-27,Elm Street Holdings,Property Manager,T08,L01,641.42
+HCP-32330,2026-10-27,Kimberly Mitchell,Residential,T08,L01,476.07
+HCP-32331,2026-10-27,Matthew Cruz,Residential,T09,L03,546.11
+HCP-32332,2026-10-27,Kenneth Taylor,Residential,T10,L03,433.88
+HCP-32333,2026-10-27,Kimberly King,Residential,T10,L03,99.0
+HCP-32334,2026-10-27,Ethan Hernandez,Residential,T10,L03,572.63
+HCP-32335,2026-10-27,Michael Gonzalez,Residential,T10,L03,357.42
+HCP-32336,2026-10-27,Patricia Rivera,Residential,T10,L03,149.0
+HCP-32337,2026-10-27,Paul Baker,Residential,T11,L03,395.77
+HCP-32338,2026-10-27,Lucia Rodriguez,Residential,T11,L03,234.88
+HCP-32339,2026-10-27,Brazos Rental Homes,Property Manager,T11,L03,329.71
+HCP-32340,2026-10-27,David Flores,Residential,T11,L03,99.0
+HCP-32341,2026-10-27,Mei Ramirez,Residential,T11,L03,599.99
+HCP-32342,2026-10-27,Ethan Lewis,Residential,T11,L03,465.2
+HCP-32343,2026-10-27,Joseph Smith,Residential,T12,L02,462.2
+HCP-32344,2026-10-27,Linda Hill,Residential,T12,L02,1040.01
+HCP-32345,2026-10-27,Lone Star Property Group,Property Manager,T12,L02,310.41
+HCP-32346,2026-10-27,Jessica Baker,Residential,T12,L02,388.98
+HCP-32347,2026-10-27,Ava Lopez,Residential,T12,L02,919.21
+HCP-32348,2026-10-27,Mei Chen,Residential,T12,L02,341.92
+HCP-32349,2026-10-27,Summit Leasing Co,Property Manager,T12,L02,264.98
+HCP-32350,2026-10-27,Matthew Torres,Residential,T12,L02,404.26
+HCP-32351,2026-10-27,Wei Clark,Residential,T12,L02,464.26
+HCP-32352,2026-10-27,Tunde Ramirez,Residential,T12,L02,99.0
+HCP-32353,2026-10-28,Amanda Gonzalez,Residential,T01,L01,329.81
+HCP-32354,2026-10-28,Mateo Johnson,Residential,T01,L01,359.87
+HCP-32355,2026-10-28,Oakline Rentals,Property Manager,T03,L02,494.59
+HCP-32356,2026-10-28,Ashley Jackson,Residential,T03,L02,288.29
+HCP-32357,2026-10-28,Trinity Residential Mgmt,Property Manager,T03,L02,346.25
+HCP-32358,2026-10-28,Lisa Brown,Residential,T03,L02,99.0
+HCP-32359,2026-10-28,Elm Street Holdings,Property Manager,T03,L02,829.6
+HCP-32360,2026-10-28,Yuki Adams,Residential,T03,L02,937.02
+HCP-32361,2026-10-28,Tunde Taylor,Residential,T04,L02,384.48
+HCP-32362,2026-10-28,Mei Flores,Residential,T04,L02,274.41
+HCP-32363,2026-10-28,Liam Walker,Residential,T04,L02,324.17
+HCP-32364,2026-10-28,David Young,Residential,T06,L02,149.0
+HCP-32365,2026-10-28,Oakline Rentals,Property Manager,T06,L02,99.0
+HCP-32366,2026-10-28,Andrew Wright,Residential,T07,L01,99.0
+HCP-32367,2026-10-28,Emily Murphy,Residential,T07,L01,354.33
+HCP-32368,2026-10-28,Hiro Clark,Residential,T09,L03,149.0
+HCP-32369,2026-10-28,Sarah Perez,Residential,T09,L03,478.43
+HCP-32370,2026-10-28,Robert Wright,Residential,T10,L03,409.56
+HCP-32371,2026-10-28,Yuki Perez,Residential,T11,L03,426.95
+HCP-32372,2026-10-28,Bluebonnet Living,Property Manager,T11,L03,316.92
+HCP-32373,2026-10-28,Anthony Davis,Residential,T11,L03,445.1
+HCP-32374,2026-10-28,Andrew Okafor,Residential,T11,L03,564.14
+HCP-32375,2026-10-28,Brian King,Residential,T11,L03,258.45
+HCP-32376,2026-10-28,Elizabeth Smith,Residential,T12,L02,421.23
+HCP-32377,2026-10-28,Wei Chen,Residential,T12,L02,99.0
+HCP-32378,2026-10-28,Anthony Rivera,Residential,T12,L02,632.97
+HCP-32379,2026-10-28,Donna Hill,Residential,T12,L02,322.71
+HCP-32381,2026-10-29,Tunde Wright,Residential,T01,L01,410.68
+HCP-32382,2026-10-29,Metroplex Homes LLC,Property Manager,T01,L01,393.55
+HCP-32383,2026-10-29,Tunde Walker,Residential,T01,L01,99.0
+HCP-32384,2026-10-29,Emily Anderson,Residential,T01,L01,962.36
+HCP-32385,2026-10-29,Karen Haddad,Residential,T01,L01,764.81
+HCP-32386,2026-10-29,Ashley Nguyen,Residential,T01,L01,99.0
+HCP-32387,2026-10-29,Fatima Scott,Residential,T02,L01,310.98
+HCP-32388,2026-10-29,Hiro Nelson,Residential,T02,L01,432.93
+HCP-32389,2026-10-29,Linda Martin,Residential,T02,L01,377.78
+HCP-32390,2026-10-29,Anthony Nelson,Residential,T02,L01,296.28
+HCP-32391,2026-10-29,Yuki Lewis,Residential,T03,L02,99.0
+HCP-32392,2026-10-29,Michael Torres,Residential,T03,L02,447.42
+HCP-32393,2026-10-29,Ethan Green,Residential,T03,L02,516.39
+HCP-32394,2026-10-29,Omar Gonzalez,Residential,T03,L02,227.9
+HCP-32395,2026-10-29,Anthony Flores,Residential,T04,L02,319.35
+HCP-32396,2026-10-29,Lucia Lewis,Residential,T04,L02,327.82
+HCP-32397,2026-10-29,Andrew Jones,Residential,T06,L02,853.63
+HCP-32398,2026-10-29,Joshua Allen,Residential,T06,L02,99.0
+HCP-32399,2026-10-29,Grace Lopez,Residential,T06,L02,357.66
+HCP-32400,2026-10-29,Wei Brown,Residential,T06,L02,326.43
+HCP-32401,2026-10-29,Redbud Realty Mgmt,Property Manager,T07,L01,99.0
+HCP-32402,2026-10-29,Emily King,Residential,T07,L01,918.28
+HCP-32403,2026-10-29,Elizabeth Nelson,Residential,T07,L01,452.83
+HCP-32404,2026-10-29,Ava King,Residential,T07,L01,672.58
+HCP-32405,2026-10-29,Grace Mitchell,Residential,T08,L01,338.3
+HCP-32406,2026-10-29,Cedar Ridge HOA Services,Property Manager,T08,L01,414.42
+HCP-32407,2026-10-29,Lisa Nelson,Residential,T08,L01,99.0
+HCP-32408,2026-10-29,Lone Star Property Group,Property Manager,T09,L03,556.17
+HCP-32409,2026-10-29,Elizabeth Nelson,Residential,T09,L03,99.0
+HCP-32410,2026-10-29,Omar Tanaka,Residential,T09,L03,735.83
+HCP-32411,2026-10-29,Northlake Asset Mgmt,Property Manager,T09,L03,453.28
+HCP-32412,2026-10-29,Robert Clark,Residential,T09,L03,292.45
+HCP-32413,2026-10-29,Susan Campbell,Residential,T10,L03,565.68
+HCP-32414,2026-10-29,Prairie View Apartments,Property Manager,T10,L03,381.59
+HCP-32415,2026-10-29,Oakline Rentals,Property Manager,T10,L03,829.64
+HCP-32416,2026-10-29,Mateo Campbell,Residential,T10,L03,495.56
+HCP-32417,2026-10-29,Donna Rivera,Residential,T11,L03,611.68
+HCP-32418,2026-10-29,Elizabeth Roberts,Residential,T11,L03,810.41
+HCP-32419,2026-10-29,Nancy Harris,Residential,T11,L03,478.5
+HCP-32420,2026-10-29,Lucia Scott,Residential,T11,L03,397.59
+HCP-32421,2026-10-29,Lucia Nelson,Residential,T12,L02,254.78
+HCP-32423,2026-10-30,Omar Wright,Residential,T01,L01,291.86
+HCP-32424,2026-10-30,Tunde Haddad,Residential,T01,L01,238.57
+HCP-32425,2026-10-30,Matthew Miller,Residential,T02,L01,99.0
+HCP-32426,2026-10-30,Jennifer Martinez,Residential,T02,L01,99.0
+HCP-32427,2026-10-30,Carlos Jackson,Residential,T02,L01,226.44
+HCP-32428,2026-10-30,Sofia Thompson,Residential,T02,L01,651.82
+HCP-32429,2026-10-30,Andrew Campbell,Residential,T02,L01,336.64
+HCP-32430,2026-10-30,Wei Martinez,Residential,T02,L01,397.89
+HCP-32431,2026-10-30,Anthony Harris,Residential,T03,L02,372.87
+HCP-32432,2026-10-30,Joshua Lopez,Residential,T03,L02,686.25
+HCP-32433,2026-10-30,Amara Scott,Residential,T06,L02,309.8
+HCP-32434,2026-10-30,Liam Sanchez,Residential,T06,L02,447.55
+HCP-32435,2026-10-30,Fatima Green,Residential,T06,L02,99.0
+HCP-32436,2026-10-30,Andrew Adams,Residential,T06,L02,498.14
+HCP-32437,2026-10-30,Kenneth Wilson,Residential,T07,L01,611.96
+HCP-32438,2026-10-30,Kenneth Rivera,Residential,T07,L01,560.69
+HCP-32439,2026-10-30,Grace Singh,Residential,T08,L01,297.23
+HCP-32440,2026-10-30,Michelle Brown,Residential,T08,L01,99.0
+HCP-32441,2026-10-30,Ethan Ramirez,Residential,T08,L01,403.0
+HCP-32442,2026-10-30,Lisa Mitchell,Residential,T09,L03,464.63
+HCP-32443,2026-10-30,Summit Leasing Co,Property Manager,T09,L03,149.0
+HCP-32444,2026-10-30,Kimberly Walker,Residential,T09,L03,710.68
+HCP-32445,2026-10-30,Noah Rodriguez,Residential,T09,L03,435.29
+HCP-32446,2026-10-30,David Campbell,Residential,T10,L03,432.54
+HCP-32447,2026-10-30,Oakline Rentals,Property Manager,T10,L03,99.0
+HCP-32448,2026-10-30,Carol Miller,Residential,T11,L03,341.41
+HCP-32449,2026-10-30,Sarah Carter,Residential,T11,L03,566.25
+HCP-32450,2026-10-30,Raj Wright,Residential,T11,L03,563.95
+HCP-32451,2026-10-30,Cedar Ridge HOA Services,Property Manager,T12,L02,99.0
+HCP-32452,2026-10-30,Yuki Walker,Residential,T12,L02,490.23
+HCP-32454,2026-10-31,Yuki Hill,Residential,T01,L01,99.0
+HCP-32455,2026-10-31,Robert Sanchez,Residential,T02,L01,346.02
+HCP-32456,2026-10-31,Carlos Patel,Residential,T03,L02,538.65
+HCP-32457,2026-10-31,Anthony White,Residential,T03,L02,358.02
+HCP-32458,2026-10-31,Carlos Mitchell,Residential,T03,L02,99.0
+HCP-32459,2026-10-31,Pecan Grove Communities,Property Manager,T04,L02,404.32
+HCP-32460,2026-10-31,Grace Martin,Residential,T04,L02,310.44
+HCP-32461,2026-10-31,Charles Cruz,Residential,T06,L02,522.84
+HCP-32462,2026-10-31,Linda Haddad,Residential,T06,L02,643.64
+HCP-32463,2026-10-31,Hiro Carter,Residential,T08,L01,149.0
+HCP-32464,2026-10-31,Richard Haddad,Residential,T09,L03,648.1
+HCP-32465,2026-10-31,Anthony Haddad,Residential,T09,L03,99.0
+HCP-32466,2026-10-31,Carol Young,Residential,T09,L03,99.0
+HCP-32467,2026-10-31,Brazos Rental Homes,Property Manager,T10,L03,529.21
+HCP-32468,2026-10-31,Emily Robinson,Residential,T10,L03,203.13
+HCP-32469,2026-10-31,Jessica Lewis,Residential,T11,L03,483.84
+HCP-32470,2026-10-31,Noah Chen,Residential,T11,L03,248.3
+HCP-32471,2026-10-31,Fatima Garcia,Residential,T11,L03,280.79
+HCP-32472,2026-10-31,Noah Torres,Residential,T11,L03,303.88
+HCP-32473,2026-10-31,Susan Thompson,Residential,T12,L02,300.01
+HCP-32474,2026-10-31,Lisa Kowalski,Residential,T12,L02,350.99
+HCP-32475,2026-10-31,Amara Allen,Residential,T12,L02,348.33
+HCP-32476,2026-11-02,Lucia Nguyen,Residential,T01,L01,99.0
+HCP-32477,2026-11-02,Ava Miller,Residential,T01,L01,455.95
+HCP-32478,2026-11-02,Omar Okafor,Residential,T01,L01,282.36
+HCP-32479,2026-11-02,Emily Campbell,Residential,T01,L01,99.0
+HCP-32480,2026-11-02,Grace Rodriguez,Residential,T01,L01,525.86
+HCP-32481,2026-11-02,Grace Johnson,Residential,T01,L01,99.0
+HCP-32482,2026-11-02,Steven Clark,Residential,T01,L01,419.15
+HCP-32483,2026-11-02,Northlake Asset Mgmt,Property Manager,T01,L01,350.57
+HCP-32484,2026-11-02,Ashley Okafor,Residential,T02,L01,666.84
+HCP-32485,2026-11-02,Olivia Cruz,Residential,T02,L01,432.13
+HCP-32486,2026-11-02,Metroplex Homes LLC,Property Manager,T02,L01,503.12
+HCP-32487,2026-11-02,Charles Rivera,Residential,T03,L02,149.0
+HCP-32488,2026-11-02,Yuki Brown,Residential,T03,L02,427.91
+HCP-32489,2026-11-02,Mark Hall,Residential,T03,L02,589.87
+HCP-32490,2026-11-02,Bluebonnet Living,Property Manager,T04,L02,149.0
+HCP-32491,2026-11-02,Sarah Garcia,Residential,T04,L02,320.93
+HCP-32492,2026-11-02,Sofia Jones,Residential,T04,L02,351.69
+HCP-32493,2026-11-02,Karen Taylor,Residential,T04,L02,418.36
+HCP-32494,2026-11-02,Anita Tanaka,Residential,T06,L02,528.29
+HCP-32495,2026-11-02,Wei Clark,Residential,T06,L02,437.53
+HCP-32496,2026-11-02,Sarah Davis,Residential,T06,L02,165.36
+HCP-32497,2026-11-02,Charles Hill,Residential,T06,L02,436.31
+HCP-32498,2026-11-02,Liam Singh,Residential,T06,L02,337.41
+HCP-32499,2026-11-02,Northlake Asset Mgmt,Property Manager,T08,L01,149.0
+HCP-32500,2026-11-02,Thomas Kowalski,Residential,T09,L03,381.57
+HCP-32501,2026-11-02,Fatima Lopez,Residential,T09,L03,628.71
+HCP-32502,2026-11-02,Tunde Lopez,Residential,T10,L03,99.0
+HCP-32503,2026-11-02,Matthew Martin,Residential,T10,L03,493.42
+HCP-32504,2026-11-02,Sarah Sanchez,Residential,T10,L03,149.0
+HCP-32505,2026-11-02,Sarah Campbell,Residential,T10,L03,335.98
+HCP-32506,2026-11-02,Kimberly Singh,Residential,T10,L03,99.0
+HCP-32507,2026-11-02,Sandra Jones,Residential,T12,L02,519.51
+HCP-32509,2026-11-03,Kenneth Perez,Residential,T01,L01,577.01
+HCP-32510,2026-11-03,Mei Taylor,Residential,T01,L01,149.0
+HCP-32511,2026-11-03,Raj Carter,Residential,T01,L01,345.6
+HCP-32512,2026-11-03,Redbud Realty Mgmt,Property Manager,T02,L01,283.73
+HCP-32513,2026-11-03,Sarah Miller,Residential,T02,L01,298.95
+HCP-32514,2026-11-03,Ashley Lee,Residential,T03,L02,233.82
+HCP-32515,2026-11-03,Sofia Baker,Residential,T03,L02,248.31
+HCP-32516,2026-11-03,Northlake Asset Mgmt,Property Manager,T03,L02,740.97
+HCP-32517,2026-11-03,Fatima Wilson,Residential,T04,L02,577.76
+HCP-32518,2026-11-03,Mark Johnson,Residential,T04,L02,99.0
+HCP-32519,2026-11-03,Donna Jackson,Residential,T04,L02,357.39
+HCP-32520,2026-11-03,Pecan Grove Communities,Property Manager,T04,L02,248.49
+HCP-32521,2026-11-03,Michael Green,Residential,T06,L02,260.69
+HCP-32522,2026-11-03,Jessica Hall,Residential,T07,L01,339.53
+HCP-32523,2026-11-03,Kenneth Haddad,Residential,T07,L01,812.25
+HCP-32524,2026-11-03,Emily Campbell,Residential,T07,L01,379.32
+HCP-32525,2026-11-03,Trinity Residential Mgmt,Property Manager,T07,L01,407.58
+HCP-32526,2026-11-03,Mei Thompson,Residential,T07,L01,99.0
+HCP-32527,2026-11-03,Patricia Torres,Residential,T08,L01,446.13
+HCP-32528,2026-11-03,Olivia Taylor,Residential,T08,L01,99.0
+HCP-32529,2026-11-03,Steven Kowalski,Residential,T08,L01,99.0
+HCP-32530,2026-11-03,Emily Mitchell,Residential,T08,L01,488.24
+HCP-32531,2026-11-03,James Walker,Residential,T08,L01,99.0
+HCP-32532,2026-11-03,Nancy Jackson,Residential,T08,L01,399.14
+HCP-32533,2026-11-03,Amara Wright,Residential,T09,L03,99.0
+HCP-32534,2026-11-03,Wei Smith,Residential,T09,L03,149.0
+HCP-32535,2026-11-03,Mark Tanaka,Residential,T10,L03,99.0
+HCP-32536,2026-11-03,Anthony Sanchez,Residential,T10,L03,314.81
+HCP-32537,2026-11-03,Carlos Torres,Residential,T10,L03,99.0
+HCP-32538,2026-11-03,Ethan Wright,Residential,T10,L03,262.2
+HCP-32539,2026-11-03,Jessica Murphy,Residential,T10,L03,402.84
+HCP-32540,2026-11-03,Susan Anderson,Residential,T10,L03,282.56
+HCP-32541,2026-11-03,Nancy Lopez,Residential,T10,L03,99.0
+HCP-32542,2026-11-03,Westgate Property Partners,Property Manager,T11,L03,328.7
+HCP-32543,2026-11-03,Anthony Harris,Residential,T11,L03,427.18
+HCP-32544,2026-11-03,Amanda Martinez,Residential,T11,L03,603.62
+HCP-32545,2026-11-03,Michelle Gonzalez,Residential,T11,L03,99.0
+HCP-32546,2026-11-03,Mark Hall,Residential,T11,L03,702.47
+HCP-32547,2026-11-03,Elizabeth Robinson,Residential,T11,L03,649.39
+HCP-32548,2026-11-03,Charles Smith,Residential,T11,L03,396.02
+HCP-32549,2026-11-03,Joshua Mitchell,Residential,T11,L03,380.01
+HCP-32550,2026-11-03,Trinity Residential Mgmt,Property Manager,T11,L03,555.21
+HCP-32551,2026-11-03,Amanda White,Residential,T12,L02,355.35
+HCP-32552,2026-11-03,Omar Harris,Residential,T12,L02,419.17
+HCP-32553,2026-11-03,Anthony Flores,Residential,T12,L02,545.61
+HCP-32555,2026-11-04,Hiro Murphy,Residential,T01,L01,149.0
+HCP-32556,2026-11-04,Noah Lewis,Residential,T01,L01,613.69
+HCP-32557,2026-11-04,Matthew Roberts,Residential,T01,L01,188.79
+HCP-32558,2026-11-04,Nancy Thompson,Residential,T01,L01,372.62
+HCP-32559,2026-11-04,Kevin Davis,Residential,T01,L01,625.62
+HCP-32560,2026-11-04,Elizabeth Thompson,Residential,T02,L01,615.28
+HCP-32561,2026-11-04,Sandra Jackson,Residential,T02,L01,402.95
+HCP-32562,2026-11-04,Summit Leasing Co,Property Manager,T02,L01,99.0
+HCP-32563,2026-11-04,Prairie View Apartments,Property Manager,T03,L02,329.71
+HCP-32564,2026-11-04,Richard Anderson,Residential,T03,L02,523.08
+HCP-32565,2026-11-04,Noah Murphy,Residential,T03,L02,99.0
+HCP-32566,2026-11-04,Jennifer Wilson,Residential,T03,L02,459.24
+HCP-32567,2026-11-04,Mei Mitchell,Residential,T03,L02,384.26
+HCP-32568,2026-11-04,Thomas Scott,Residential,T03,L02,534.77
+HCP-32569,2026-11-04,Bluebonnet Living,Property Manager,T04,L02,99.0
+HCP-32570,2026-11-04,Joshua Davis,Residential,T04,L02,591.75
+HCP-32571,2026-11-04,Mateo Johnson,Residential,T06,L02,705.41
+HCP-32572,2026-11-04,Michelle Martinez,Residential,T06,L02,369.69
+HCP-32573,2026-11-04,Brian Reyes,Residential,T06,L02,742.21
+HCP-32574,2026-11-04,Redbud Realty Mgmt,Property Manager,T06,L02,538.98
+HCP-32575,2026-11-04,Betty Davis,Residential,T06,L02,149.0
+HCP-32576,2026-11-04,Donna Smith,Residential,T07,L01,149.0
+HCP-32577,2026-11-04,Summit Leasing Co,Property Manager,T07,L01,604.34
+HCP-32578,2026-11-04,Betty Clark,Residential,T07,L01,416.22
+HCP-32579,2026-11-04,Steven Sanchez,Residential,T07,L01,450.23
+HCP-32580,2026-11-04,Charles Singh,Residential,T07,L01,603.05
+HCP-32581,2026-11-04,Steven Moore,Residential,T07,L01,449.67
+HCP-32582,2026-11-04,Liam Martin,Residential,T07,L01,271.49
+HCP-32583,2026-11-04,Carlos Haddad,Residential,T07,L01,516.89
+HCP-32584,2026-11-04,Wei Martin,Residential,T07,L01,99.0
+HCP-32585,2026-11-04,Michael Moore,Residential,T08,L01,194.55
+HCP-32586,2026-11-04,Elizabeth Okafor,Residential,T08,L01,214.98
+HCP-32587,2026-11-04,Ashley Adams,Residential,T08,L01,448.04
+HCP-32588,2026-11-04,Hiro Smith,Residential,T08,L01,99.0
+HCP-32589,2026-11-04,Carol Scott,Residential,T08,L01,296.88
+HCP-32590,2026-11-04,Matthew Allen,Residential,T08,L01,99.0
+HCP-32591,2026-11-04,Liam Clark,Residential,T08,L01,457.47
+HCP-32592,2026-11-04,Nancy Nelson,Residential,T09,L03,767.1
+HCP-32593,2026-11-04,Oakline Rentals,Property Manager,T09,L03,359.57
+HCP-32594,2026-11-04,Lisa Roberts,Residential,T10,L03,99.0
+HCP-32595,2026-11-04,Mateo Martinez,Residential,T10,L03,492.07
+HCP-32596,2026-11-04,Liam Chen,Residential,T10,L03,419.55
+HCP-32597,2026-11-04,Noah Martin,Residential,T10,L03,356.75
+HCP-32598,2026-11-04,Kimberly Jackson,Residential,T10,L03,286.03
+HCP-32599,2026-11-04,Hiro Hill,Residential,T11,L03,99.0
+HCP-32600,2026-11-04,Redbud Realty Mgmt,Property Manager,T11,L03,563.99
+HCP-32601,2026-11-04,Pecan Grove Communities,Property Manager,T11,L03,99.0
+HCP-32602,2026-11-04,Grace Murphy,Residential,T11,L03,149.0
+HCP-32603,2026-11-04,Oakline Rentals,Property Manager,T11,L03,510.02
+HCP-32604,2026-11-04,Steven Green,Residential,T12,L02,513.75
+HCP-32605,2026-11-04,Fatima Ramirez,Residential,T12,L02,315.28
+HCP-32606,2026-11-04,Betty Adams,Residential,T12,L02,654.56
+HCP-32607,2026-11-04,Mark Carter,Residential,T12,L02,99.0
+HCP-32608,2026-11-04,Yuki White,Residential,T12,L02,301.88
+HCP-32609,2026-11-04,Kimberly Johnson,Residential,T12,L02,705.09
+HCP-32610,2026-11-05,Carol Scott,Residential,T01,L01,99.0
+HCP-32611,2026-11-05,Mark Williams,Residential,T01,L01,487.2
+HCP-32612,2026-11-05,Robert Haddad,Residential,T01,L01,331.38
+HCP-32613,2026-11-05,Jennifer Thomas,Residential,T01,L01,384.83
+HCP-32614,2026-11-05,Oakline Rentals,Property Manager,T01,L01,412.59
+HCP-32615,2026-11-05,Lucia Jones,Residential,T01,L01,421.04
+HCP-32616,2026-11-05,Kimberly Garcia,Residential,T01,L01,333.79
+HCP-32617,2026-11-05,Mei Martin,Residential,T02,L01,495.8
+HCP-32618,2026-11-05,Olivia Brown,Residential,T02,L01,366.14
+HCP-32619,2026-11-05,Joseph Adams,Residential,T02,L01,420.3
+HCP-32620,2026-11-05,Emily Mitchell,Residential,T02,L01,424.9
+HCP-32621,2026-11-05,Fatima Wright,Residential,T02,L01,349.2
+HCP-32622,2026-11-05,Richard Johnson,Residential,T02,L01,400.2
+HCP-32623,2026-11-05,Richard Chen,Residential,T03,L02,397.69
+HCP-32624,2026-11-05,Mark Murphy,Residential,T03,L02,268.41
+HCP-32625,2026-11-05,Elizabeth Young,Residential,T06,L02,149.0
+HCP-32626,2026-11-05,Paul Hernandez,Residential,T06,L02,443.92
+HCP-32627,2026-11-05,Elizabeth Kowalski,Residential,T07,L01,276.02
+HCP-32628,2026-11-05,Yuki Martin,Residential,T07,L01,99.0
+HCP-32629,2026-11-05,Raj Wright,Residential,T07,L01,328.98
+HCP-32630,2026-11-05,Betty Miller,Residential,T07,L01,99.0
+HCP-32631,2026-11-05,Andrew Rivera,Residential,T07,L01,359.6
+HCP-32632,2026-11-05,Ava Walker,Residential,T08,L01,748.48
+HCP-32633,2026-11-05,Kenneth Martinez,Residential,T09,L03,99.0
+HCP-32634,2026-11-05,Lucia Lewis,Residential,T09,L03,721.22
+HCP-32635,2026-11-05,Wei Murphy,Residential,T09,L03,496.23
+HCP-32636,2026-11-05,Sandra Johnson,Residential,T09,L03,528.79
+HCP-32637,2026-11-05,Mei Kowalski,Residential,T10,L03,337.22
+HCP-32638,2026-11-05,Michelle Wilson,Residential,T11,L03,99.0
+HCP-32639,2026-11-05,Westgate Property Partners,Property Manager,T11,L03,409.57
+HCP-32640,2026-11-05,Linda Anderson,Residential,T11,L03,700.64
+HCP-32641,2026-11-05,Betty Jones,Residential,T12,L02,349.6
+HCP-32642,2026-11-05,Joseph Lopez,Residential,T12,L02,529.64
+HCP-32643,2026-11-05,Carol Harris,Residential,T12,L02,446.29
+HCP-32644,2026-11-06,Mei Tanaka,Residential,T01,L01,458.53
+HCP-32645,2026-11-06,Michelle White,Residential,T01,L01,365.42
+HCP-32646,2026-11-06,Karen Baker,Residential,T01,L01,424.4
+HCP-32647,2026-11-06,Maria Young,Residential,T01,L01,149.0
+HCP-32648,2026-11-06,James King,Residential,T01,L01,99.0
+HCP-32649,2026-11-06,Tunde Jones,Residential,T01,L01,99.0
+HCP-32650,2026-11-06,Joseph Nelson,Residential,T02,L01,369.6
+HCP-32651,2026-11-06,Fatima Rodriguez,Residential,T02,L01,99.0
+HCP-32652,2026-11-06,Bluebonnet Living,Property Manager,T02,L01,556.99
+HCP-32653,2026-11-06,Kenneth Gonzalez,Residential,T03,L02,315.48
+HCP-32654,2026-11-06,Andrew Murphy,Residential,T03,L02,99.0
+HCP-32655,2026-11-06,Carol Wright,Residential,T04,L02,99.0
+HCP-32656,2026-11-06,Carlos White,Residential,T04,L02,149.0
+HCP-32657,2026-11-06,Trinity Residential Mgmt,Property Manager,T04,L02,99.0
+HCP-32658,2026-11-06,Andrew Walker,Residential,T04,L02,666.08
+HCP-32659,2026-11-06,Tunde Martinez,Residential,T04,L02,319.55
+HCP-32660,2026-11-06,Karen Adams,Residential,T04,L02,521.4
+HCP-32661,2026-11-06,Omar Moore,Residential,T06,L02,390.19
+HCP-32662,2026-11-06,Ashley Ramirez,Residential,T06,L02,288.3
+HCP-32663,2026-11-06,Noah Scott,Residential,T06,L02,527.05
+HCP-32664,2026-11-06,Susan Gonzalez,Residential,T07,L01,295.71
+HCP-32665,2026-11-06,Redbud Realty Mgmt,Property Manager,T07,L01,525.72
+HCP-32666,2026-11-06,Ethan Jones,Residential,T07,L01,232.12
+HCP-32667,2026-11-06,Olivia Okafor,Residential,T07,L01,430.8
+HCP-32668,2026-11-06,Mateo Allen,Residential,T07,L01,360.44
+HCP-32669,2026-11-06,Karen Walker,Residential,T09,L03,99.0
+HCP-32670,2026-11-06,Sofia Walker,Residential,T09,L03,382.69
+HCP-32671,2026-11-06,Jennifer Wilson,Residential,T09,L03,354.26
+HCP-32672,2026-11-06,Steven Rivera,Residential,T10,L03,99.0
+HCP-32673,2026-11-06,Sofia King,Residential,T10,L03,205.37
+HCP-32674,2026-11-06,Oakline Rentals,Property Manager,T10,L03,421.74
+HCP-32675,2026-11-06,Nancy Miller,Residential,T11,L03,600.57
+HCP-32676,2026-11-07,Trinity Residential Mgmt,Property Manager,T02,L01,149.0
+HCP-32677,2026-11-07,Noah Wright,Residential,T02,L01,99.0
+HCP-32678,2026-11-07,Kevin Murphy,Residential,T03,L02,529.47
+HCP-32679,2026-11-07,Elm Street Holdings,Property Manager,T03,L02,99.0
+HCP-32680,2026-11-07,Ethan Allen,Residential,T03,L02,99.0
+HCP-32681,2026-11-07,Olivia Young,Residential,T04,L02,285.52
+HCP-32682,2026-11-07,Charles Carter,Residential,T04,L02,99.0
+HCP-32683,2026-11-07,Liam Murphy,Residential,T07,L01,327.19
+HCP-32684,2026-11-07,William Patel,Residential,T08,L01,99.0
+HCP-32685,2026-11-07,William Haddad,Residential,T08,L01,308.39
+HCP-32686,2026-11-07,Joshua Wright,Residential,T08,L01,457.05
+HCP-32687,2026-11-07,Kimberly Reyes,Residential,T09,L03,99.0
+HCP-32688,2026-11-07,Charles Thomas,Residential,T10,L03,549.08
+HCP-32689,2026-11-07,David Young,Residential,T11,L03,363.88
+HCP-32690,2026-11-07,Northlake Asset Mgmt,Property Manager,T11,L03,430.88
+HCP-32691,2026-11-07,Daniel Jackson,Residential,T11,L03,447.24
+HCP-32692,2026-11-07,Elizabeth Wright,Residential,T11,L03,372.38
+HCP-32693,2026-11-07,Amara Sanchez,Residential,T12,L02,479.29
+HCP-32694,2026-11-07,Kevin Patel,Residential,T12,L02,99.0
+HCP-32695,2026-11-07,Noah Torres,Residential,T12,L02,350.18
+HCP-32696,2026-11-09,Brazos Rental Homes,Property Manager,T01,L01,550.04
+HCP-32697,2026-11-09,Jennifer Chen,Residential,T01,L01,99.0
+HCP-32698,2026-11-09,Mateo Hernandez,Residential,T01,L01,308.33
+HCP-32699,2026-11-09,Summit Leasing Co,Property Manager,T01,L01,316.04
+HCP-32700,2026-11-09,Ashley Smith,Residential,T02,L01,530.82
+HCP-32701,2026-11-09,Amanda Thomas,Residential,T02,L01,892.57
+HCP-32702,2026-11-09,Nancy Carter,Residential,T02,L01,347.25
+HCP-32703,2026-11-09,Jessica Smith,Residential,T02,L01,459.38
+HCP-32704,2026-11-09,Betty Okafor,Residential,T02,L01,384.7
+HCP-32705,2026-11-09,Linda Anderson,Residential,T03,L02,280.35
+HCP-32706,2026-11-09,William Lewis,Residential,T03,L02,257.45
+HCP-32707,2026-11-09,Elm Street Holdings,Property Manager,T03,L02,317.57
+HCP-32708,2026-11-09,Richard Haddad,Residential,T03,L02,333.05
+HCP-32709,2026-11-09,Yuki Wilson,Residential,T03,L02,437.63
+HCP-32710,2026-11-09,Emily Okafor,Residential,T03,L02,308.16
+HCP-32711,2026-11-09,Wei Brown,Residential,T03,L02,449.39
+HCP-32712,2026-11-09,Nancy Flores,Residential,T03,L02,416.85
+HCP-32713,2026-11-09,Patricia Tanaka,Residential,T04,L02,430.68
+HCP-32714,2026-11-09,Emily Flores,Residential,T04,L02,580.42
+HCP-32715,2026-11-09,Patricia Tanaka,Residential,T04,L02,372.45
+HCP-32716,2026-11-09,Kevin Flores,Residential,T04,L02,331.0
+HCP-32717,2026-11-09,Kimberly Robinson,Residential,T06,L02,570.68
+HCP-32718,2026-11-09,Carol Rodriguez,Residential,T06,L02,99.0
+HCP-32719,2026-11-09,Joshua Anderson,Residential,T06,L02,378.6
+HCP-32720,2026-11-09,Noah Gonzalez,Residential,T06,L02,197.37
+HCP-32721,2026-11-09,Betty Lopez,Residential,T06,L02,583.62
+HCP-32722,2026-11-09,Linda Anderson,Residential,T06,L02,708.74
+HCP-32723,2026-11-09,Sofia Singh,Residential,T07,L01,414.02
+HCP-32724,2026-11-09,Donna Mitchell,Residential,T08,L01,364.2
+HCP-32725,2026-11-09,William King,Residential,T08,L01,99.0
+HCP-32726,2026-11-09,Raj Davis,Residential,T08,L01,589.66
+HCP-32727,2026-11-09,Olivia Roberts,Residential,T09,L03,462.43
+HCP-32728,2026-11-09,Karen Martin,Residential,T09,L03,317.33
+HCP-32729,2026-11-09,Mei Chen,Residential,T09,L03,377.45
+HCP-32730,2026-11-09,Tunde Clark,Residential,T10,L03,468.67
+HCP-32731,2026-11-09,Trinity Residential Mgmt,Property Manager,T10,L03,483.95
+HCP-32732,2026-11-09,Lone Star Property Group,Property Manager,T10,L03,418.83
+HCP-32733,2026-11-09,Ava Green,Residential,T11,L03,99.0
+HCP-32734,2026-11-09,Daniel Robinson,Residential,T11,L03,99.0
+HCP-32735,2026-11-09,Ashley Mitchell,Residential,T11,L03,315.42
+HCP-32736,2026-11-09,Susan Torres,Residential,T11,L03,149.0
+HCP-32737,2026-11-09,Kevin Ramirez,Residential,T12,L02,249.34
+HCP-32738,2026-11-09,Lisa Nguyen,Residential,T12,L02,359.95
+HCP-32740,2026-11-10,Grace Robinson,Residential,T01,L01,344.26
+HCP-32741,2026-11-10,Charles Anderson,Residential,T01,L01,352.78
+HCP-32742,2026-11-10,Omar Allen,Residential,T01,L01,99.0
+HCP-32743,2026-11-10,Northlake Asset Mgmt,Property Manager,T01,L01,99.0
+HCP-32744,2026-11-10,Steven Hill,Residential,T01,L01,399.51
+HCP-32745,2026-11-10,Robert Garcia,Residential,T02,L01,696.99
+HCP-32746,2026-11-10,Joshua Nelson,Residential,T02,L01,99.0
+HCP-32747,2026-11-10,Carol Gonzalez,Residential,T02,L01,405.97
+HCP-32748,2026-11-10,James Gonzalez,Residential,T02,L01,474.57
+HCP-32749,2026-11-10,Lucia Lopez,Residential,T03,L02,99.0
+HCP-32750,2026-11-10,Lucia Moore,Residential,T04,L02,268.05
+HCP-32751,2026-11-10,Donna Young,Residential,T04,L02,310.67
+HCP-32752,2026-11-10,Ethan White,Residential,T04,L02,508.37
+HCP-32753,2026-11-10,Tunde Hill,Residential,T04,L02,329.4
+HCP-32754,2026-11-10,Wei Cruz,Residential,T06,L02,733.55
+HCP-32755,2026-11-10,Metroplex Homes LLC,Property Manager,T06,L02,99.0
+HCP-32756,2026-11-10,Anthony Harris,Residential,T07,L01,404.48
+HCP-32757,2026-11-10,Matthew Martin,Residential,T07,L01,567.6
+HCP-32758,2026-11-10,Wei Miller,Residential,T07,L01,360.46
+HCP-32759,2026-11-10,Patricia Garcia,Residential,T07,L01,673.1
+HCP-32760,2026-11-10,Betty Anderson,Residential,T07,L01,272.94
+HCP-32761,2026-11-10,Yuki Sanchez,Residential,T08,L01,805.42
+HCP-32762,2026-11-10,Omar Campbell,Residential,T08,L01,572.77
+HCP-32763,2026-11-10,Matthew Rivera,Residential,T08,L01,249.78
+HCP-32764,2026-11-10,Betty Chen,Residential,T08,L01,534.39
+HCP-32765,2026-11-10,Brian Rivera,Residential,T08,L01,781.85
+HCP-32766,2026-11-10,Paul Hill,Residential,T08,L01,99.0
+HCP-32767,2026-11-10,Mateo Adams,Residential,T08,L01,99.0
+HCP-32768,2026-11-10,Kimberly Garcia,Residential,T09,L03,99.0
+HCP-32769,2026-11-10,Prairie View Apartments,Property Manager,T09,L03,99.0
+HCP-32770,2026-11-10,Oakline Rentals,Property Manager,T09,L03,99.0
+HCP-32771,2026-11-10,Maria Baker,Residential,T10,L03,525.82
+HCP-32772,2026-11-10,Nancy Haddad,Residential,T10,L03,321.36
+HCP-32773,2026-11-10,Susan Okafor,Residential,T10,L03,581.85
+HCP-32774,2026-11-10,Ashley Torres,Residential,T11,L03,398.44
+HCP-32775,2026-11-10,Carol Johnson,Residential,T11,L03,362.96
+HCP-32776,2026-11-10,Sandra Ramirez,Residential,T11,L03,803.59
+HCP-32777,2026-11-10,Richard Murphy,Residential,T12,L02,474.01
+HCP-32778,2026-11-10,Liam Thomas,Residential,T12,L02,640.22
+HCP-32780,2026-11-11,Mei Williams,Residential,T01,L01,478.35
+HCP-32781,2026-11-11,Northlake Asset Mgmt,Property Manager,T01,L01,342.46
+HCP-32782,2026-11-11,Westgate Property Partners,Property Manager,T01,L01,149.0
+HCP-32783,2026-11-11,Olivia Carter,Residential,T01,L01,367.13
+HCP-32784,2026-11-11,Matthew Hernandez,Residential,T02,L01,460.79
+HCP-32785,2026-11-11,Sandra Mitchell,Residential,T02,L01,503.97
+HCP-32786,2026-11-11,Hiro Nguyen,Residential,T02,L01,403.04
+HCP-32787,2026-11-11,Nancy Walker,Residential,T02,L01,99.0
+HCP-32788,2026-11-11,Amara Johnson,Residential,T02,L01,149.0
+HCP-32789,2026-11-11,Maria Walker,Residential,T02,L01,367.41
+HCP-32790,2026-11-11,Lisa Jones,Residential,T03,L02,565.47
+HCP-32791,2026-11-11,Maria Lee,Residential,T03,L02,605.94
+HCP-32792,2026-11-11,Lone Star Property Group,Property Manager,T03,L02,471.61
+HCP-32793,2026-11-11,Charles Gonzalez,Residential,T03,L02,559.97
+HCP-32794,2026-11-11,Steven Thompson,Residential,T03,L02,500.38
+HCP-32795,2026-11-11,Kevin Perez,Residential,T03,L02,149.0
+HCP-32796,2026-11-11,Jessica Haddad,Residential,T03,L02,407.08
+HCP-32797,2026-11-11,Michelle Thomas,Residential,T03,L02,448.2
+HCP-32798,2026-11-11,Oakline Rentals,Property Manager,T03,L02,485.64
+HCP-32799,2026-11-11,Tunde Haddad,Residential,T03,L02,371.38
+HCP-32800,2026-11-11,Charles Rodriguez,Residential,T04,L02,414.81
+HCP-32801,2026-11-11,Ethan Nguyen,Residential,T04,L02,320.41
+HCP-32802,2026-11-11,Carlos Gonzalez,Residential,T04,L02,331.84
+HCP-32803,2026-11-11,Andrew Flores,Residential,T06,L02,488.58
+HCP-32804,2026-11-11,Summit Leasing Co,Property Manager,T06,L02,99.0
+HCP-32805,2026-11-11,Donna Hernandez,Residential,T06,L02,624.22
+HCP-32806,2026-11-11,Jennifer Scott,Residential,T07,L01,503.17
+HCP-32807,2026-11-11,Omar Adams,Residential,T07,L01,379.06
+HCP-32808,2026-11-11,Robert Hall,Residential,T08,L01,496.76
+HCP-32809,2026-11-11,Amara Nguyen,Residential,T08,L01,684.57
+HCP-32810,2026-11-11,Westgate Property Partners,Property Manager,T08,L01,645.26
+HCP-32811,2026-11-11,William Lewis,Residential,T08,L01,552.92
+HCP-32812,2026-11-11,Bluebonnet Living,Property Manager,T08,L01,296.27
+HCP-32813,2026-11-11,Andrew Gonzalez,Residential,T09,L03,409.85
+HCP-32814,2026-11-11,Northlake Asset Mgmt,Property Manager,T09,L03,99.0
+HCP-32815,2026-11-11,Summit Leasing Co,Property Manager,T09,L03,342.34
+HCP-32816,2026-11-11,Elizabeth Davis,Residential,T09,L03,99.0
+HCP-32817,2026-11-11,Mateo White,Residential,T10,L03,524.16
+HCP-32818,2026-11-11,Anthony Ramirez,Residential,T10,L03,609.44
+HCP-32819,2026-11-11,Prairie View Apartments,Property Manager,T10,L03,349.98
+HCP-32820,2026-11-11,Kenneth Wright,Residential,T10,L03,536.68
+HCP-32821,2026-11-11,Joshua Taylor,Residential,T11,L03,436.35
+HCP-32822,2026-11-11,Olivia Allen,Residential,T11,L03,545.11
+HCP-32823,2026-11-11,Ashley Perez,Residential,T11,L03,406.9
+HCP-32824,2026-11-11,Olivia Roberts,Residential,T11,L03,401.56
+HCP-32825,2026-11-11,Mark Wright,Residential,T11,L03,382.14
+HCP-32826,2026-11-11,Mateo Chen,Residential,T12,L02,254.19
+HCP-32827,2026-11-11,Wei Tanaka,Residential,T12,L02,638.08
+HCP-32828,2026-11-11,Anthony Gonzalez,Residential,T12,L02,99.0
+HCP-32829,2026-11-11,Redbud Realty Mgmt,Property Manager,T12,L02,406.22
+HCP-32830,2026-11-11,Grace Anderson,Residential,T12,L02,99.0
+HCP-32832,2026-11-12,Brazos Rental Homes,Property Manager,T01,L01,552.44
+HCP-32833,2026-11-12,Michael Thomas,Residential,T01,L01,479.26
+HCP-32834,2026-11-12,Thomas Johnson,Residential,T01,L01,387.65
+HCP-32835,2026-11-12,Kimberly Perez,Residential,T01,L01,358.11
+HCP-32836,2026-11-12,Brian Patel,Residential,T01,L01,327.73
+HCP-32837,2026-11-12,Charles Baker,Residential,T01,L01,436.45
+HCP-32838,2026-11-12,Andrew Anderson,Residential,T01,L01,315.07
+HCP-32839,2026-11-12,Carol Murphy,Residential,T01,L01,420.93
+HCP-32840,2026-11-12,Raj Haddad,Residential,T03,L02,403.34
+HCP-32841,2026-11-12,Susan Kowalski,Residential,T03,L02,337.18
+HCP-32842,2026-11-12,Steven Young,Residential,T03,L02,421.32
+HCP-32843,2026-11-12,Ashley Scott,Residential,T03,L02,469.25
+HCP-32844,2026-11-12,Anthony Sanchez,Residential,T03,L02,99.0
+HCP-32845,2026-11-12,Thomas Adams,Residential,T03,L02,682.47
+HCP-32846,2026-11-12,Joshua Allen,Residential,T04,L02,99.0
+HCP-32847,2026-11-12,Raj Kowalski,Residential,T04,L02,351.91
+HCP-32848,2026-11-12,Lone Star Property Group,Property Manager,T04,L02,754.77
+HCP-32849,2026-11-12,Yuki Rodriguez,Residential,T04,L02,512.41
+HCP-32850,2026-11-12,David Mitchell,Residential,T04,L02,557.19
+HCP-32851,2026-11-12,Kenneth Torres,Residential,T06,L02,200.43
+HCP-32852,2026-11-12,Kenneth Clark,Residential,T06,L02,531.83
+HCP-32853,2026-11-12,Nancy Lee,Residential,T06,L02,99.0
+HCP-32854,2026-11-12,Michelle Singh,Residential,T06,L02,262.19
+HCP-32855,2026-11-12,Noah Wilson,Residential,T06,L02,334.54
+HCP-32856,2026-11-12,Richard Lopez,Residential,T07,L01,733.19
+HCP-32857,2026-11-12,Nancy Allen,Residential,T07,L01,292.04
+HCP-32858,2026-11-12,Michelle Martin,Residential,T08,L01,589.15
+HCP-32859,2026-11-12,Raj Adams,Residential,T08,L01,330.1
+HCP-32860,2026-11-12,Jessica Nelson,Residential,T08,L01,598.08
+HCP-32861,2026-11-12,Amanda King,Residential,T08,L01,662.45
+HCP-32862,2026-11-12,Ethan Nguyen,Residential,T08,L01,347.93
+HCP-32863,2026-11-12,Joshua Mitchell,Residential,T10,L03,309.68
+HCP-32864,2026-11-12,Olivia Thomas,Residential,T10,L03,99.0
+HCP-32865,2026-11-12,Anita Perez,Residential,T11,L03,399.84
+HCP-32866,2026-11-12,Bluebonnet Living,Property Manager,T11,L03,749.84
+HCP-32867,2026-11-12,Anthony Miller,Residential,T11,L03,99.0
+HCP-32868,2026-11-12,Grace Davis,Residential,T11,L03,384.92
+HCP-32869,2026-11-12,William Lopez,Residential,T11,L03,502.01
+HCP-32870,2026-11-12,Noah Williams,Residential,T12,L02,367.09
+HCP-32871,2026-11-12,Oakline Rentals,Property Manager,T12,L02,149.0
+HCP-32872,2026-11-12,Elizabeth Flores,Residential,T12,L02,316.64
+HCP-32873,2026-11-12,Joseph Moore,Residential,T12,L02,458.97
+HCP-32874,2026-11-13,Noah Brown,Residential,T01,L01,99.0
+HCP-32875,2026-11-13,Liam Jackson,Residential,T01,L01,302.3
+HCP-32876,2026-11-13,Fatima Anderson,Residential,T01,L01,607.56
+HCP-32877,2026-11-13,Westgate Property Partners,Property Manager,T02,L01,615.22
+HCP-32878,2026-11-13,Olivia Rodriguez,Residential,T02,L01,438.34
+HCP-32879,2026-11-13,Joseph Flores,Residential,T03,L02,262.87
+HCP-32880,2026-11-13,Wei Murphy,Residential,T03,L02,507.94
+HCP-32881,2026-11-13,Summit Leasing Co,Property Manager,T03,L02,643.62
+HCP-32882,2026-11-13,Sandra Young,Residential,T04,L02,467.47
+HCP-32883,2026-11-13,David Patel,Residential,T06,L02,476.86
+HCP-32884,2026-11-13,James Campbell,Residential,T06,L02,511.85
+HCP-32885,2026-11-13,Sandra Carter,Residential,T07,L01,505.4
+HCP-32886,2026-11-13,Matthew Patel,Residential,T07,L01,818.45
+HCP-32887,2026-11-13,Paul Rodriguez,Residential,T07,L01,310.49
+HCP-32888,2026-11-13,Yuki Hill,Residential,T08,L01,308.11
+HCP-32889,2026-11-13,Nancy Adams,Residential,T08,L01,452.65
+HCP-32890,2026-11-13,David Rodriguez,Residential,T08,L01,510.16
+HCP-32891,2026-11-13,Michael Chen,Residential,T09,L03,466.93
+HCP-32892,2026-11-13,Lone Star Property Group,Property Manager,T09,L03,198.87
+HCP-32893,2026-11-13,Kenneth Walker,Residential,T09,L03,345.3
+HCP-32894,2026-11-13,Mark Okafor,Residential,T09,L03,99.0
+HCP-32895,2026-11-13,Tunde Young,Residential,T09,L03,327.41
+HCP-32896,2026-11-13,Michael Cruz,Residential,T10,L03,348.75
+HCP-32897,2026-11-13,Joshua Baker,Residential,T10,L03,149.0
+HCP-32898,2026-11-13,Summit Leasing Co,Property Manager,T10,L03,99.0
+HCP-32899,2026-11-13,Kevin Thomas,Residential,T10,L03,297.02
+HCP-32900,2026-11-13,Michelle Nguyen,Residential,T11,L03,297.36
+HCP-32901,2026-11-13,Patricia Patel,Residential,T11,L03,314.82
+HCP-32902,2026-11-13,Anita Williams,Residential,T11,L03,149.0
+HCP-32903,2026-11-13,Ava Davis,Residential,T12,L02,368.43
+HCP-32904,2026-11-13,Trinity Residential Mgmt,Property Manager,T12,L02,594.18
+HCP-32905,2026-11-13,Sarah Cruz,Residential,T12,L02,463.33
+HCP-32909,2026-11-14,Matthew Haddad,Residential,T01,L01,380.62
+HCP-32910,2026-11-14,Charles Nguyen,Residential,T01,L01,385.36
+HCP-32911,2026-11-14,Tunde Davis,Residential,T02,L01,363.88
+HCP-32912,2026-11-14,Michelle Adams,Residential,T02,L01,494.03
+HCP-32913,2026-11-14,Sarah Carter,Residential,T02,L01,630.43
+HCP-32914,2026-11-14,Sarah Chen,Residential,T04,L02,369.37
+HCP-32915,2026-11-14,Kimberly Johnson,Residential,T04,L02,917.55
+HCP-32916,2026-11-14,Lucia Gonzalez,Residential,T04,L02,372.11
+HCP-32917,2026-11-14,Lone Star Property Group,Property Manager,T06,L02,99.0
+HCP-32918,2026-11-14,Robert Moore,Residential,T06,L02,434.62
+HCP-32919,2026-11-14,Hiro Harris,Residential,T07,L01,339.65
+HCP-32920,2026-11-14,Nancy King,Residential,T07,L01,425.56
+HCP-32921,2026-11-14,Lone Star Property Group,Property Manager,T07,L01,331.29
+HCP-32922,2026-11-14,Mark Walker,Residential,T07,L01,318.39
+HCP-32923,2026-11-14,Emily Thomas,Residential,T07,L01,149.0
+HCP-32924,2026-11-14,Mark Walker,Residential,T07,L01,205.65
+HCP-32925,2026-11-14,Noah Hall,Residential,T07,L01,268.32
+HCP-32926,2026-11-14,Jessica Hall,Residential,T08,L01,356.71
+HCP-32927,2026-11-14,Michael Nguyen,Residential,T08,L01,99.0
+HCP-32928,2026-11-14,Redbud Realty Mgmt,Property Manager,T08,L01,99.0
+HCP-32929,2026-11-14,Wei Mitchell,Residential,T08,L01,739.98
+HCP-32930,2026-11-14,Michael Haddad,Residential,T09,L03,622.8
+HCP-32931,2026-11-14,Hiro Hall,Residential,T09,L03,387.8
+HCP-32932,2026-11-14,Jessica Moore,Residential,T09,L03,99.0
+HCP-32933,2026-11-14,Lisa Allen,Residential,T11,L03,99.0
+HCP-32934,2026-11-14,Sandra Campbell,Residential,T11,L03,343.71
+HCP-32935,2026-11-14,Kenneth Green,Residential,T12,L02,99.0
+HCP-32936,2026-11-14,Richard Hall,Residential,T12,L02,149.0
+HCP-32937,2026-11-14,Joseph Davis,Residential,T12,L02,545.88
+HCP-32938,2026-11-16,Mei Young,Residential,T01,L01,99.0
+HCP-32939,2026-11-16,Ava Smith,Residential,T01,L01,1040.69
+HCP-32940,2026-11-16,Brazos Rental Homes,Property Manager,T01,L01,291.67
+HCP-32941,2026-11-16,Sofia Lee,Residential,T01,L01,409.86
+HCP-32942,2026-11-16,Elizabeth Tanaka,Residential,T01,L01,745.08
+HCP-32943,2026-11-16,Karen Wilson,Residential,T01,L01,356.03
+HCP-32944,2026-11-16,Wei Okafor,Residential,T01,L01,327.81
+HCP-32945,2026-11-16,Noah Rivera,Residential,T01,L01,499.69
+HCP-32946,2026-11-16,Elizabeth Jones,Residential,T01,L01,319.97
+HCP-32947,2026-11-16,Michael Taylor,Residential,T02,L01,525.31
+HCP-32948,2026-11-16,Anita Patel,Residential,T02,L01,425.7
+HCP-32949,2026-11-16,Thomas Singh,Residential,T02,L01,614.23
+HCP-32950,2026-11-16,Hiro Perez,Residential,T02,L01,149.0
+HCP-32951,2026-11-16,Elizabeth Brown,Residential,T02,L01,362.11
+HCP-32952,2026-11-16,Yuki Walker,Residential,T02,L01,1054.32
+HCP-32953,2026-11-16,Jessica Roberts,Residential,T03,L02,521.73
+HCP-32954,2026-11-16,Fatima Rivera,Residential,T03,L02,924.36
+HCP-32955,2026-11-16,Kevin Adams,Residential,T03,L02,357.45
+HCP-32956,2026-11-16,Lisa Miller,Residential,T06,L02,379.71
+HCP-32957,2026-11-16,Lucia Allen,Residential,T06,L02,99.0
+HCP-32958,2026-11-16,Grace Ramirez,Residential,T06,L02,438.24
+HCP-32959,2026-11-16,William Hernandez,Residential,T06,L02,320.53
+HCP-32960,2026-11-16,Omar Davis,Residential,T06,L02,298.78
+HCP-32961,2026-11-16,Raj Walker,Residential,T07,L01,99.0
+HCP-32962,2026-11-16,Jennifer Garcia,Residential,T08,L01,99.0
+HCP-32963,2026-11-16,Yuki Carter,Residential,T08,L01,479.22
+HCP-32964,2026-11-16,Anthony Gonzalez,Residential,T08,L01,951.15
+HCP-32965,2026-11-16,Andrew Patel,Residential,T09,L03,202.18
+HCP-32966,2026-11-16,Nancy Green,Residential,T10,L03,99.0
+HCP-32967,2026-11-16,Sofia Johnson,Residential,T10,L03,251.07
+HCP-32968,2026-11-16,Joshua Lee,Residential,T10,L03,460.15
+HCP-32969,2026-11-16,Patricia Rodriguez,Residential,T11,L03,654.79
+HCP-32970,2026-11-16,Amara Singh,Residential,T11,L03,99.0
+HCP-32971,2026-11-16,Kevin Young,Residential,T11,L03,444.68
+HCP-32972,2026-11-16,Kevin Lewis,Residential,T11,L03,474.27
+HCP-32973,2026-11-16,Maria Jackson,Residential,T12,L02,99.0
+HCP-32974,2026-11-16,Anthony Cruz,Residential,T12,L02,322.74
+HCP-32975,2026-11-16,Raj Garcia,Residential,T12,L02,544.68
+HCP-32976,2026-11-17,Wei Adams,Residential,T01,L01,535.95
+HCP-32977,2026-11-17,Susan Johnson,Residential,T01,L01,425.47
+HCP-32978,2026-11-17,Robert Rodriguez,Residential,T01,L01,99.0
+HCP-32979,2026-11-17,Patricia Thomas,Residential,T01,L01,353.48
+HCP-32980,2026-11-17,Matthew Roberts,Residential,T01,L01,369.8
+HCP-32981,2026-11-17,Anita Cruz,Residential,T02,L01,344.29
+HCP-32982,2026-11-17,Mei Jackson,Residential,T02,L01,436.4
+HCP-32983,2026-11-17,Kimberly Allen,Residential,T03,L02,99.0
+HCP-32984,2026-11-17,Fatima Clark,Residential,T03,L02,99.0
+HCP-32985,2026-11-17,William Lee,Residential,T03,L02,412.21
+HCP-32986,2026-11-17,Mei Haddad,Residential,T03,L02,572.04
+HCP-32987,2026-11-17,Maria Roberts,Residential,T04,L02,448.22
+HCP-32988,2026-11-17,Elizabeth Mitchell,Residential,T04,L02,234.95
+HCP-32989,2026-11-17,Lucia Murphy,Residential,T06,L02,99.0
+HCP-32990,2026-11-17,Lucia Moore,Residential,T06,L02,99.0
+HCP-32991,2026-11-17,Trinity Residential Mgmt,Property Manager,T06,L02,291.8
+HCP-32992,2026-11-17,Kevin Hall,Residential,T06,L02,99.0
+HCP-32993,2026-11-17,Paul Nelson,Residential,T07,L01,290.9
+HCP-32994,2026-11-17,Paul Roberts,Residential,T08,L01,420.3
+HCP-32995,2026-11-17,Michelle Johnson,Residential,T08,L01,425.4
+HCP-32996,2026-11-17,Amara Tanaka,Residential,T08,L01,340.31
+HCP-32997,2026-11-17,Liam Wright,Residential,T08,L01,557.69
+HCP-32998,2026-11-17,Daniel Rodriguez,Residential,T08,L01,611.9
+HCP-32999,2026-11-17,Mateo Garcia,Residential,T09,L03,99.0
+HCP-33000,2026-11-17,Michael Roberts,Residential,T09,L03,206.14
+HCP-33001,2026-11-17,Linda Hill,Residential,T09,L03,308.79
+HCP-33002,2026-11-17,Patricia Hill,Residential,T09,L03,224.86
+HCP-33003,2026-11-17,Jennifer Robinson,Residential,T10,L03,392.86
+HCP-33004,2026-11-17,Olivia Miller,Residential,T10,L03,314.11
+HCP-33005,2026-11-17,Amanda Scott,Residential,T10,L03,755.71
+HCP-33006,2026-11-17,Anthony Roberts,Residential,T10,L03,345.98
+HCP-33007,2026-11-17,Sofia Flores,Residential,T10,L03,420.87
+HCP-33008,2026-11-17,Kimberly Hill,Residential,T11,L03,450.51
+HCP-33009,2026-11-17,Susan Reyes,Residential,T11,L03,527.52
+HCP-33010,2026-11-17,William Harris,Residential,T11,L03,501.74
+HCP-33011,2026-11-17,Maria Ramirez,Residential,T11,L03,312.76
+HCP-33012,2026-11-17,Lone Star Property Group,Property Manager,T11,L03,437.21
+HCP-33013,2026-11-17,Andrew Williams,Residential,T11,L03,529.58
+HCP-33014,2026-11-17,Sarah Chen,Residential,T12,L02,241.12
+HCP-33015,2026-11-17,Paul Tanaka,Residential,T12,L02,99.0
+HCP-33016,2026-11-17,Paul Johnson,Residential,T12,L02,569.2
+HCP-33019,2026-11-18,Jessica Wright,Residential,T01,L01,273.61
+HCP-33020,2026-11-18,Linda Kowalski,Residential,T01,L01,366.92
+HCP-33021,2026-11-18,Joseph Singh,Residential,T01,L01,342.23
+HCP-33022,2026-11-18,Karen Hall,Residential,T02,L01,99.0
+HCP-33023,2026-11-18,Thomas Roberts,Residential,T02,L01,458.96
+HCP-33024,2026-11-18,Noah Taylor,Residential,T02,L01,99.0
+HCP-33025,2026-11-18,Wei Clark,Residential,T02,L01,405.69
+HCP-33026,2026-11-18,David Harris,Residential,T02,L01,640.63
+HCP-33027,2026-11-18,Cedar Ridge HOA Services,Property Manager,T02,L01,99.0
+HCP-33028,2026-11-18,Raj Singh,Residential,T03,L02,423.18
+HCP-33029,2026-11-18,Brazos Rental Homes,Property Manager,T03,L02,381.57
+HCP-33030,2026-11-18,Omar Anderson,Residential,T03,L02,230.19
+HCP-33031,2026-11-18,Hiro Scott,Residential,T04,L02,253.4
+HCP-33032,2026-11-18,Carol Murphy,Residential,T04,L02,99.0
+HCP-33033,2026-11-18,Anthony Hernandez,Residential,T04,L02,201.46
+HCP-33034,2026-11-18,Patricia Martinez,Residential,T04,L02,99.0
+HCP-33035,2026-11-18,Richard Lopez,Residential,T06,L02,250.71
+HCP-33036,2026-11-18,Anthony Rivera,Residential,T06,L02,400.25
+HCP-33037,2026-11-18,Kenneth Young,Residential,T07,L01,99.0
+HCP-33038,2026-11-18,Ava Smith,Residential,T07,L01,377.28
+HCP-33039,2026-11-18,Donna Hernandez,Residential,T08,L01,274.83
+HCP-33040,2026-11-18,Elm Street Holdings,Property Manager,T08,L01,242.91
+HCP-33041,2026-11-18,Jessica Martinez,Residential,T08,L01,99.0
+HCP-33042,2026-11-18,Cedar Ridge HOA Services,Property Manager,T08,L01,395.07
+HCP-33043,2026-11-18,Lucia Chen,Residential,T08,L01,99.0
+HCP-33044,2026-11-18,William Williams,Residential,T09,L03,312.11
+HCP-33045,2026-11-18,Donna Perez,Residential,T09,L03,331.27
+HCP-33046,2026-11-18,Noah Wilson,Residential,T09,L03,99.0
+HCP-33047,2026-11-18,Sandra Jackson,Residential,T10,L03,99.0
+HCP-33048,2026-11-18,Kenneth Taylor,Residential,T10,L03,235.52
+HCP-33049,2026-11-18,Nancy Lewis,Residential,T11,L03,489.21
+HCP-33050,2026-11-18,Amara Allen,Residential,T11,L03,519.98
+HCP-33051,2026-11-18,William Kowalski,Residential,T11,L03,561.32
+HCP-33052,2026-11-18,Carlos Martinez,Residential,T12,L02,149.0
+HCP-33053,2026-11-18,Tunde Martinez,Residential,T12,L02,534.02
+HCP-33054,2026-11-18,Anthony Reyes,Residential,T12,L02,402.2
+HCP-33055,2026-11-18,Jessica Green,Residential,T12,L02,240.98
+HCP-33057,2026-11-19,Lucia Lee,Residential,T01,L01,99.0
+HCP-33058,2026-11-19,Charles Taylor,Residential,T01,L01,486.29
+HCP-33059,2026-11-19,Carlos Smith,Residential,T01,L01,414.84
+HCP-33060,2026-11-19,Emily Thomas,Residential,T01,L01,592.97
+HCP-33061,2026-11-19,Kenneth Kowalski,Residential,T02,L01,707.98
+HCP-33062,2026-11-19,Hiro Miller,Residential,T02,L01,376.3
+HCP-33063,2026-11-19,Kenneth Lee,Residential,T02,L01,405.09
+HCP-33064,2026-11-19,Kevin Patel,Residential,T02,L01,349.98
+HCP-33065,2026-11-19,Nancy Singh,Residential,T03,L02,414.63
+HCP-33066,2026-11-19,Sofia Hill,Residential,T03,L02,280.6
+HCP-33067,2026-11-19,William Murphy,Residential,T03,L02,439.51
+HCP-33068,2026-11-19,Omar Allen,Residential,T03,L02,581.79
+HCP-33069,2026-11-19,Anthony Scott,Residential,T03,L02,380.72
+HCP-33070,2026-11-19,Wei Carter,Residential,T03,L02,305.09
+HCP-33071,2026-11-19,Maria Singh,Residential,T04,L02,720.47
+HCP-33072,2026-11-19,Matthew Harris,Residential,T04,L02,287.86
+HCP-33073,2026-11-19,Paul Nguyen,Residential,T06,L02,619.36
+HCP-33074,2026-11-19,David Flores,Residential,T06,L02,99.0
+HCP-33075,2026-11-19,Kenneth White,Residential,T06,L02,318.35
+HCP-33076,2026-11-19,Pecan Grove Communities,Property Manager,T06,L02,410.14
+HCP-33077,2026-11-19,Northlake Asset Mgmt,Property Manager,T07,L01,231.2
+HCP-33078,2026-11-19,Amanda Moore,Residential,T07,L01,408.77
+HCP-33079,2026-11-19,Susan Miller,Residential,T07,L01,365.96
+HCP-33080,2026-11-19,Maria Gonzalez,Residential,T08,L01,99.0
+HCP-33081,2026-11-19,Linda Adams,Residential,T08,L01,467.0
+HCP-33082,2026-11-19,James Johnson,Residential,T09,L03,511.13
+HCP-33083,2026-11-19,Ava Torres,Residential,T09,L03,99.0
+HCP-33084,2026-11-19,Carol Tanaka,Residential,T10,L03,260.75
+HCP-33085,2026-11-19,Northlake Asset Mgmt,Property Manager,T10,L03,444.46
+HCP-33086,2026-11-19,Amara Smith,Residential,T10,L03,623.27
+HCP-33087,2026-11-19,Anita Mitchell,Residential,T10,L03,99.0
+HCP-33088,2026-11-19,Anthony Campbell,Residential,T10,L03,305.11
+HCP-33089,2026-11-19,Amanda Garcia,Residential,T11,L03,348.99
+HCP-33090,2026-11-19,Oakline Rentals,Property Manager,T12,L02,99.0
+HCP-33091,2026-11-19,Amara Martin,Residential,T12,L02,662.24
+HCP-33092,2026-11-19,Lone Star Property Group,Property Manager,T12,L02,149.0
+HCP-33093,2026-11-19,Susan Young,Residential,T12,L02,457.36
+HCP-33095,2026-11-20,Tunde Singh,Residential,T01,L01,339.96
+HCP-33096,2026-11-20,Kevin Hill,Residential,T01,L01,365.76
+HCP-33097,2026-11-20,Prairie View Apartments,Property Manager,T01,L01,493.41
+HCP-33098,2026-11-20,Nancy Brown,Residential,T01,L01,149.0
+HCP-33099,2026-11-20,Ava Clark,Residential,T02,L01,500.94
+HCP-33100,2026-11-20,Fatima Singh,Residential,T02,L01,324.24
+HCP-33101,2026-11-20,Emily Garcia,Residential,T02,L01,393.2
+HCP-33102,2026-11-20,Brian Walker,Residential,T02,L01,393.94
+HCP-33103,2026-11-20,Noah Allen,Residential,T02,L01,684.17
+HCP-33104,2026-11-20,Wei Smith,Residential,T03,L02,99.0
+HCP-33105,2026-11-20,Kimberly Allen,Residential,T03,L02,282.02
+HCP-33106,2026-11-20,Sarah Thompson,Residential,T03,L02,469.14
+HCP-33107,2026-11-20,Lucia Torres,Residential,T03,L02,469.45
+HCP-33108,2026-11-20,Paul Rodriguez,Residential,T03,L02,505.05
+HCP-33109,2026-11-20,Charles Nguyen,Residential,T03,L02,518.05
+HCP-33110,2026-11-20,Steven Young,Residential,T03,L02,320.3
+HCP-33111,2026-11-20,Linda Carter,Residential,T03,L02,340.61
+HCP-33112,2026-11-20,Betty Wilson,Residential,T04,L02,378.11
+HCP-33113,2026-11-20,Michael Carter,Residential,T04,L02,494.58
+HCP-33114,2026-11-20,Nancy Davis,Residential,T04,L02,699.36
+HCP-33115,2026-11-20,Andrew Thompson,Residential,T06,L02,728.07
+HCP-33116,2026-11-20,Kevin Adams,Residential,T06,L02,589.63
+HCP-33117,2026-11-20,Brian Thompson,Residential,T06,L02,99.0
+HCP-33118,2026-11-20,Kimberly Brown,Residential,T06,L02,99.0
+HCP-33119,2026-11-20,Carlos Nelson,Residential,T06,L02,321.74
+HCP-33120,2026-11-20,Trinity Residential Mgmt,Property Manager,T06,L02,611.46
+HCP-33121,2026-11-20,Amara Singh,Residential,T06,L02,99.0
+HCP-33122,2026-11-20,Wei Baker,Residential,T07,L01,540.01
+HCP-33123,2026-11-20,Kimberly Mitchell,Residential,T07,L01,299.32
+HCP-33124,2026-11-20,Wei Rodriguez,Residential,T07,L01,401.12
+HCP-33125,2026-11-20,Robert Adams,Residential,T08,L01,330.13
+HCP-33126,2026-11-20,Thomas Baker,Residential,T08,L01,367.97
+HCP-33127,2026-11-20,Ava Rivera,Residential,T08,L01,606.9
+HCP-33128,2026-11-20,Amanda Green,Residential,T09,L03,99.0
+HCP-33129,2026-11-20,Elm Street Holdings,Property Manager,T09,L03,300.49
+HCP-33130,2026-11-20,Paul Hernandez,Residential,T09,L03,257.79
+HCP-33131,2026-11-20,Betty Reyes,Residential,T10,L03,318.79
+HCP-33132,2026-11-20,Anita Murphy,Residential,T10,L03,356.69
+HCP-33133,2026-11-20,David Davis,Residential,T10,L03,394.83
+HCP-33134,2026-11-20,Charles Sanchez,Residential,T10,L03,99.0
+HCP-33135,2026-11-20,Wei Nelson,Residential,T10,L03,99.0
+HCP-33136,2026-11-20,Fatima Okafor,Residential,T11,L03,347.1
+HCP-33137,2026-11-20,Sofia Singh,Residential,T11,L03,436.54
+HCP-33138,2026-11-20,Liam Mitchell,Residential,T11,L03,262.27
+HCP-33139,2026-11-20,Anita Wilson,Residential,T12,L02,521.36
+HCP-33140,2026-11-20,Ashley Flores,Residential,T12,L02,675.77
+HCP-33141,2026-11-20,Cedar Ridge HOA Services,Property Manager,T12,L02,582.09
+HCP-33142,2026-11-21,Steven Sanchez,Residential,T01,L01,440.42
+HCP-33143,2026-11-21,Noah Haddad,Residential,T01,L01,580.68
+HCP-33144,2026-11-21,Omar Carter,Residential,T02,L01,454.7
+HCP-33145,2026-11-21,Robert Cruz,Residential,T02,L01,366.36
+HCP-33146,2026-11-21,Elm Street Holdings,Property Manager,T03,L02,99.0
+HCP-33147,2026-11-21,Charles King,Residential,T03,L02,99.0
+HCP-33148,2026-11-21,Lone Star Property Group,Property Manager,T04,L02,481.83
+HCP-33149,2026-11-21,Joseph Wright,Residential,T04,L02,372.74
+HCP-33150,2026-11-21,Jessica Taylor,Residential,T04,L02,149.0
+HCP-33151,2026-11-21,Nancy Clark,Residential,T06,L02,99.0
+HCP-33152,2026-11-21,Daniel Thomas,Residential,T07,L01,149.0
+HCP-33153,2026-11-21,Lucia Harris,Residential,T07,L01,319.05
+HCP-33154,2026-11-21,Summit Leasing Co,Property Manager,T07,L01,389.15
+HCP-33155,2026-11-21,Lone Star Property Group,Property Manager,T09,L03,99.0
+HCP-33156,2026-11-21,Michael Green,Residential,T09,L03,439.93
+HCP-33157,2026-11-21,Noah Jones,Residential,T09,L03,910.07
+HCP-33158,2026-11-21,Richard Walker,Residential,T10,L03,238.61
+HCP-33159,2026-11-21,Jessica Hall,Residential,T10,L03,302.4
+HCP-33160,2026-11-21,Carlos Wilson,Residential,T10,L03,510.05
+HCP-33161,2026-11-21,Noah Allen,Residential,T11,L03,149.0
+HCP-33162,2026-11-21,Lisa Martin,Residential,T11,L03,590.51
+HCP-33163,2026-11-21,Andrew Walker,Residential,T12,L02,385.69
+HCP-33164,2026-11-21,Mark Taylor,Residential,T12,L02,475.09
+HCP-33168,2026-11-23,Yuki Chen,Residential,T01,L01,251.0
+HCP-33169,2026-11-23,Mateo Lewis,Residential,T01,L01,524.48
+HCP-33170,2026-11-23,Michael Flores,Residential,T01,L01,550.35
+HCP-33171,2026-11-23,Linda Cruz,Residential,T01,L01,733.68
+HCP-33172,2026-11-23,Charles Davis,Residential,T02,L01,453.34
+HCP-33173,2026-11-23,Emily Harris,Residential,T02,L01,785.88
+HCP-33174,2026-11-23,Sandra Gonzalez,Residential,T02,L01,499.24
+HCP-33175,2026-11-23,Yuki Martin,Residential,T03,L02,255.05
+HCP-33176,2026-11-23,Richard Campbell,Residential,T03,L02,621.24
+HCP-33177,2026-11-23,Lucia Miller,Residential,T03,L02,429.75
+HCP-33178,2026-11-23,Ashley Miller,Residential,T03,L02,149.0
+HCP-33179,2026-11-23,Amanda Anderson,Residential,T04,L02,372.64
+HCP-33180,2026-11-23,Brazos Rental Homes,Property Manager,T04,L02,421.06
+HCP-33181,2026-11-23,Olivia Cruz,Residential,T04,L02,533.31
+HCP-33182,2026-11-23,Cedar Ridge HOA Services,Property Manager,T04,L02,99.0
+HCP-33183,2026-11-23,Andrew Campbell,Residential,T06,L02,99.0
+HCP-33184,2026-11-23,Sandra Hall,Residential,T06,L02,643.35
+HCP-33185,2026-11-23,Andrew Brown,Residential,T06,L02,426.82
+HCP-33186,2026-11-23,Mei Haddad,Residential,T07,L01,277.67
+HCP-33187,2026-11-23,Fatima Davis,Residential,T07,L01,587.78
+HCP-33188,2026-11-23,Steven Wilson,Residential,T07,L01,424.41
+HCP-33189,2026-11-23,Fatima Wilson,Residential,T08,L01,99.0
+HCP-33190,2026-11-23,Noah Haddad,Residential,T08,L01,99.0
+HCP-33191,2026-11-23,Andrew Murphy,Residential,T08,L01,99.0
+HCP-33192,2026-11-23,Mateo Green,Residential,T08,L01,221.04
+HCP-33193,2026-11-23,Robert Jones,Residential,T09,L03,528.8
+HCP-33194,2026-11-23,Jessica Perez,Residential,T09,L03,514.01
+HCP-33195,2026-11-23,Carlos Okafor,Residential,T09,L03,854.0
+HCP-33196,2026-11-23,Omar Cruz,Residential,T09,L03,99.0
+HCP-33197,2026-11-23,Bluebonnet Living,Property Manager,T10,L03,564.15
+HCP-33198,2026-11-23,James Rivera,Residential,T10,L03,298.7
+HCP-33199,2026-11-23,Betty Williams,Residential,T10,L03,710.05
+HCP-33200,2026-11-23,Kimberly Carter,Residential,T10,L03,582.38
+HCP-33201,2026-11-23,Betty Williams,Residential,T11,L03,927.6
+HCP-33202,2026-11-23,Thomas Rivera,Residential,T11,L03,458.77
+HCP-33203,2026-11-23,Charles King,Residential,T11,L03,502.42
+HCP-33204,2026-11-23,Kimberly Rivera,Residential,T11,L03,318.72
+HCP-33205,2026-11-23,Kimberly Wright,Residential,T11,L03,312.48
+HCP-33206,2026-11-23,Sofia Tanaka,Residential,T12,L02,404.57
+HCP-33207,2026-11-23,Jessica Lopez,Residential,T12,L02,433.4
+HCP-33208,2026-11-23,Elizabeth Davis,Residential,T12,L02,566.51
+HCP-33209,2026-11-23,Brian Patel,Residential,T12,L02,576.23
+HCP-33210,2026-11-23,Ashley Baker,Residential,T12,L02,431.81
+HCP-33211,2026-11-24,Lisa Hill,Residential,T01,L01,423.4
+HCP-33212,2026-11-24,Redbud Realty Mgmt,Property Manager,T01,L01,405.8
+HCP-33213,2026-11-24,Michael Reyes,Residential,T03,L02,328.07
+HCP-33214,2026-11-24,Anthony Williams,Residential,T03,L02,407.32
+HCP-33215,2026-11-24,Hiro Walker,Residential,T03,L02,99.0
+HCP-33216,2026-11-24,Patricia Clark,Residential,T04,L02,514.21
+HCP-33217,2026-11-24,Paul Reyes,Residential,T04,L02,675.85
+HCP-33218,2026-11-24,Anita Cruz,Residential,T04,L02,294.22
+HCP-33219,2026-11-24,Bluebonnet Living,Property Manager,T04,L02,267.66
+HCP-33220,2026-11-24,Grace Hernandez,Residential,T04,L02,99.0
+HCP-33221,2026-11-24,Brazos Rental Homes,Property Manager,T04,L02,459.17
+HCP-33222,2026-11-24,Daniel Martin,Residential,T06,L02,332.24
+HCP-33223,2026-11-24,Lisa Robinson,Residential,T06,L02,808.04
+HCP-33224,2026-11-24,Matthew Walker,Residential,T06,L02,149.0
+HCP-33225,2026-11-24,Westgate Property Partners,Property Manager,T07,L01,440.79
+HCP-33226,2026-11-24,Amanda Taylor,Residential,T07,L01,364.18
+HCP-33227,2026-11-24,Sarah King,Residential,T07,L01,614.99
+HCP-33228,2026-11-24,Lucia Campbell,Residential,T07,L01,316.56
+HCP-33229,2026-11-24,Mateo Flores,Residential,T08,L01,467.43
+HCP-33230,2026-11-24,Anthony Chen,Residential,T08,L01,337.03
+HCP-33231,2026-11-24,Robert Wilson,Residential,T09,L03,419.0
+HCP-33232,2026-11-24,Carol Rodriguez,Residential,T09,L03,270.9
+HCP-33233,2026-11-24,James King,Residential,T09,L03,705.03
+HCP-33234,2026-11-24,Charles Flores,Residential,T09,L03,496.98
+HCP-33235,2026-11-24,Jennifer Brown,Residential,T10,L03,504.52
+HCP-33236,2026-11-24,Daniel Patel,Residential,T10,L03,854.39
+HCP-33237,2026-11-24,Kenneth Lee,Residential,T11,L03,99.0
+HCP-33238,2026-11-24,Amara Harris,Residential,T11,L03,961.57
+HCP-33239,2026-11-24,Daniel Hall,Residential,T12,L02,99.0
+HCP-33240,2026-11-24,Joseph Young,Residential,T12,L02,317.37
+HCP-33241,2026-11-24,Paul Hill,Residential,T12,L02,355.78
+HCP-33243,2026-11-25,Anita Patel,Residential,T01,L01,99.0
+HCP-33244,2026-11-25,Westgate Property Partners,Property Manager,T01,L01,99.0
+HCP-33245,2026-11-25,Paul Anderson,Residential,T01,L01,400.07
+HCP-33246,2026-11-25,Matthew Smith,Residential,T01,L01,418.92
+HCP-33247,2026-11-25,Lisa Brown,Residential,T01,L01,915.68
+HCP-33248,2026-11-25,Mark Hill,Residential,T02,L01,369.66
+HCP-33249,2026-11-25,Amanda Tanaka,Residential,T02,L01,99.0
+HCP-33250,2026-11-25,Brian Jackson,Residential,T02,L01,99.0
+HCP-33251,2026-11-25,Amanda Ramirez,Residential,T02,L01,288.91
+HCP-33252,2026-11-25,Andrew Hill,Residential,T03,L02,464.81
+HCP-33253,2026-11-25,Jennifer Clark,Residential,T04,L02,418.94
+HCP-33254,2026-11-25,Redbud Realty Mgmt,Property Manager,T04,L02,472.93
+HCP-33255,2026-11-25,Ava Brown,Residential,T04,L02,363.64
+HCP-33256,2026-11-25,Metroplex Homes LLC,Property Manager,T04,L02,263.69
+HCP-33257,2026-11-25,Ashley Thompson,Residential,T06,L02,673.59
+HCP-33258,2026-11-25,Emily Sanchez,Residential,T06,L02,335.23
+HCP-33259,2026-11-25,Sandra Rivera,Residential,T06,L02,149.0
+HCP-33260,2026-11-25,Sandra King,Residential,T07,L01,149.0
+HCP-33261,2026-11-25,Lisa Clark,Residential,T08,L01,99.0
+HCP-33262,2026-11-25,Kimberly Adams,Residential,T10,L03,329.34
+HCP-33263,2026-11-25,Oakline Rentals,Property Manager,T10,L03,99.0
+HCP-33264,2026-11-25,Amara Gonzalez,Residential,T10,L03,365.6
+HCP-33265,2026-11-25,Maria Hill,Residential,T10,L03,99.0
+HCP-33266,2026-11-25,Tunde Hill,Residential,T11,L03,404.07
+HCP-33267,2026-11-25,Patricia Miller,Residential,T11,L03,373.89
+HCP-33268,2026-11-25,Richard Johnson,Residential,T11,L03,532.3
+HCP-33269,2026-11-25,Ava Garcia,Residential,T11,L03,289.63
+HCP-33270,2026-11-25,Lisa Anderson,Residential,T11,L03,499.52
+HCP-33271,2026-11-25,Jennifer Lee,Residential,T12,L02,400.8
+HCP-33273,2026-11-27,Charles Haddad,Residential,T01,L01,821.28
+HCP-33274,2026-11-27,Elizabeth Moore,Residential,T01,L01,338.29
+HCP-33275,2026-11-27,Redbud Realty Mgmt,Property Manager,T01,L01,408.82
+HCP-33276,2026-11-27,Michael Lopez,Residential,T02,L01,149.0
+HCP-33277,2026-11-27,Redbud Realty Mgmt,Property Manager,T02,L01,394.71
+HCP-33278,2026-11-27,William Haddad,Residential,T02,L01,286.55
+HCP-33279,2026-11-27,Donna Smith,Residential,T02,L01,99.0
+HCP-33280,2026-11-27,Charles Williams,Residential,T02,L01,367.04
+HCP-33281,2026-11-27,Emily Moore,Residential,T02,L01,385.13
+HCP-33282,2026-11-27,Oakline Rentals,Property Manager,T03,L02,384.34
+HCP-33283,2026-11-27,Anthony Adams,Residential,T03,L02,99.0
+HCP-33284,2026-11-27,Sarah Baker,Residential,T04,L02,508.53
+HCP-33285,2026-11-27,Kevin Chen,Residential,T04,L02,99.0
+HCP-33286,2026-11-27,James Young,Residential,T04,L02,385.57
+HCP-33287,2026-11-27,Ethan Walker,Residential,T06,L02,802.12
+HCP-33288,2026-11-27,Pecan Grove Communities,Property Manager,T06,L02,304.34
+HCP-33289,2026-11-27,Nancy Tanaka,Residential,T06,L02,975.74
+HCP-33290,2026-11-27,Richard Young,Residential,T07,L01,387.75
+HCP-33291,2026-11-27,Lucia Williams,Residential,T07,L01,149.0
+HCP-33292,2026-11-27,Mei Taylor,Residential,T07,L01,502.04
+HCP-33293,2026-11-27,Andrew Wilson,Residential,T08,L01,294.31
+HCP-33294,2026-11-27,Prairie View Apartments,Property Manager,T08,L01,452.23
+HCP-33295,2026-11-27,Olivia Flores,Residential,T08,L01,426.95
+HCP-33296,2026-11-27,Kimberly Martinez,Residential,T08,L01,399.59
+HCP-33297,2026-11-27,Cedar Ridge HOA Services,Property Manager,T08,L01,485.0
+HCP-33298,2026-11-27,Maria Martinez,Residential,T09,L03,149.0
+HCP-33299,2026-11-27,William Ramirez,Residential,T09,L03,435.93
+HCP-33300,2026-11-27,Robert Jackson,Residential,T10,L03,482.38
+HCP-33301,2026-11-27,Mateo Smith,Residential,T10,L03,371.16
+HCP-33302,2026-11-27,Jessica Moore,Residential,T11,L03,732.4
+HCP-33303,2026-11-27,Susan Anderson,Residential,T11,L03,555.59
+HCP-33304,2026-11-27,Michael Brown,Residential,T11,L03,389.96
+HCP-33305,2026-11-27,Nancy Roberts,Residential,T11,L03,99.0
+HCP-33306,2026-11-27,Elizabeth Thompson,Residential,T12,L02,468.72
+HCP-33307,2026-11-27,Metroplex Homes LLC,Property Manager,T12,L02,374.26
+HCP-33308,2026-11-27,Elizabeth Wright,Residential,T12,L02,337.23
+HCP-33309,2026-11-27,Elm Street Holdings,Property Manager,T12,L02,474.62
+HCP-33310,2026-11-27,Omar Young,Residential,T12,L02,308.61
+HCP-33311,2026-11-27,Wei Moore,Residential,T12,L02,487.43
+HCP-33312,2026-11-27,Andrew Baker,Residential,T12,L02,257.81
+HCP-33313,2026-11-27,James Lopez,Residential,T12,L02,548.58
+HCP-33315,2026-11-28,Richard Carter,Residential,T01,L01,923.84
+HCP-33316,2026-11-28,Matthew Taylor,Residential,T01,L01,360.55
+HCP-33317,2026-11-28,Summit Leasing Co,Property Manager,T01,L01,374.61
+HCP-33318,2026-11-28,Omar Martin,Residential,T01,L01,651.48
+HCP-33319,2026-11-28,Metroplex Homes LLC,Property Manager,T01,L01,149.0
+HCP-33320,2026-11-28,Betty Rodriguez,Residential,T03,L02,356.56
+HCP-33321,2026-11-28,Emily Roberts,Residential,T06,L02,472.94
+HCP-33322,2026-11-28,Tunde Ramirez,Residential,T06,L02,566.84
+HCP-33323,2026-11-28,Richard Davis,Residential,T06,L02,539.98
+HCP-33324,2026-11-28,Mark Mitchell,Residential,T07,L01,393.92
+HCP-33325,2026-11-28,Charles Jones,Residential,T07,L01,571.65
+HCP-33326,2026-11-28,William Torres,Residential,T08,L01,380.88
+HCP-33327,2026-11-28,Carlos Clark,Residential,T08,L01,547.13
+HCP-33328,2026-11-28,Olivia Jones,Residential,T08,L01,149.0
+HCP-33329,2026-11-28,Mei Carter,Residential,T09,L03,525.82
+HCP-33330,2026-11-28,Matthew Mitchell,Residential,T11,L03,380.82
+HCP-33331,2026-11-28,Daniel Walker,Residential,T11,L03,314.9
+HCP-33332,2026-11-28,Betty Jones,Residential,T11,L03,319.57
+HCP-33333,2026-11-28,Lisa Allen,Residential,T12,L02,99.0
+HCP-33334,2026-11-28,Linda Singh,Residential,T12,L02,99.0
+HCP-33335,2026-11-28,Ethan Thomas,Residential,T12,L02,325.49
+HCP-33337,2026-11-30,Carlos Thompson,Residential,T01,L01,99.0
+HCP-33338,2026-11-30,Hiro Moore,Residential,T01,L01,609.29
+HCP-33339,2026-11-30,Maria Rivera,Residential,T01,L01,483.37
+HCP-33340,2026-11-30,Nancy Hernandez,Residential,T02,L01,99.0
+HCP-33341,2026-11-30,Matthew King,Residential,T02,L01,149.0
+HCP-33342,2026-11-30,Wei Martinez,Residential,T02,L01,577.68
+HCP-33343,2026-11-30,Kenneth Young,Residential,T02,L01,99.0
+HCP-33344,2026-11-30,Elizabeth Harris,Residential,T02,L01,99.0
+HCP-33345,2026-11-30,Michelle Lee,Residential,T03,L02,819.12
+HCP-33346,2026-11-30,Sandra Young,Residential,T03,L02,471.08
+HCP-33347,2026-11-30,Amanda Walker,Residential,T04,L02,149.0
+HCP-33348,2026-11-30,Michael Baker,Residential,T04,L02,99.0
+HCP-33349,2026-11-30,Summit Leasing Co,Property Manager,T06,L02,257.16
+HCP-33350,2026-11-30,Mei Rodriguez,Residential,T07,L01,360.66
+HCP-33351,2026-11-30,Ethan Thomas,Residential,T07,L01,447.78
+HCP-33352,2026-11-30,Matthew Taylor,Residential,T07,L01,383.01
+HCP-33353,2026-11-30,Susan Flores,Residential,T09,L03,404.63
+HCP-33354,2026-11-30,Andrew Brown,Residential,T09,L03,413.25
+HCP-33355,2026-11-30,Paul Okafor,Residential,T09,L03,325.42
+HCP-33356,2026-11-30,Betty Lopez,Residential,T10,L03,601.89
+HCP-33357,2026-11-30,Charles Jones,Residential,T11,L03,462.89
+HCP-33358,2026-11-30,Sandra Garcia,Residential,T12,L02,420.23
+HCP-33359,2026-11-30,William Lopez,Residential,T12,L02,568.27
+HCP-33360,2026-11-30,Sandra Baker,Residential,T12,L02,481.38
+HCP-33361,2026-11-30,Elizabeth Martinez,Residential,T12,L02,620.69
+HCP-33362,2026-11-30,Oakline Rentals,Property Manager,T12,L02,318.14
+HCP-33363,2026-11-30,Summit Leasing Co,Property Manager,T12,L02,99.0
+HCP-32310-R,2026-10-27,Elizabeth Martin,Residential,T02,L01,282.52
+HCP-31191-R,2026-09-17,Linda Flores,Residential,T09,L03,409.61

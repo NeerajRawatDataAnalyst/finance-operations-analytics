@@ -1,0 +1,795 @@
+entity_id,week_start,account_code,account_name,pnl_section,amount
+AR,2026-06-01,4000,Service Labor Revenue,Revenue,42808.67
+AR,2026-06-01,4010,Service Call Fees,Revenue,24156.0
+AR,2026-06-01,4020,Parts Revenue,Revenue,26852.76
+AR,2026-06-01,4090,Service Discounts,Revenue,-562.87
+AR,2026-06-01,5000,Parts Cost,Direct Costs,-18574.57
+AR,2026-06-01,5010,Technician Commission,Direct Costs,-24614.56
+AR,2026-06-01,5120,Payment Processing & Platform Fees,Direct Costs,-1075.49
+AR,2026-06-01,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-06-01,6010,Salaries & Payroll Taxes,Operating Expenses,-11884.37
+AR,2026-06-01,6020,Vehicles & Fuel,Operating Expenses,-4057.72
+AR,2026-06-01,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-06-01,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-06-01,6050,Advertising & Lead Generation,Operating Expenses,-8542.96
+AR,2026-06-01,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-06-01,6099,Office Tools & Other,Operating Expenses,-381.35
+AR,2026-06-08,4000,Service Labor Revenue,Revenue,35399.47
+AR,2026-06-08,4010,Service Call Fees,Revenue,20394.0
+AR,2026-06-08,4020,Parts Revenue,Revenue,19885.06
+AR,2026-06-08,4090,Service Discounts,Revenue,-600.31
+AR,2026-06-08,4095,Service Refunds & Credits,Revenue,-352.05
+AR,2026-06-08,5000,Parts Cost,Direct Costs,-13753.3
+AR,2026-06-08,5010,Technician Commission,Direct Costs,-20538.38
+AR,2026-06-08,5120,Payment Processing & Platform Fees,Direct Costs,-1150.78
+AR,2026-06-08,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-06-08,6010,Salaries & Payroll Taxes,Operating Expenses,-11884.37
+AR,2026-06-08,6020,Vehicles & Fuel,Operating Expenses,-4057.72
+AR,2026-06-08,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-06-08,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-06-08,6050,Advertising & Lead Generation,Operating Expenses,-7462.63
+AR,2026-06-08,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-06-08,6099,Office Tools & Other,Operating Expenses,-152.63
+AR,2026-06-15,4000,Service Labor Revenue,Revenue,36837.32
+AR,2026-06-15,4010,Service Call Fees,Revenue,22176.0
+AR,2026-06-15,4020,Parts Revenue,Revenue,22939.39
+AR,2026-06-15,4090,Service Discounts,Revenue,-410.04
+AR,2026-06-15,5000,Parts Cost,Direct Costs,-15821.8
+AR,2026-06-15,5010,Technician Commission,Direct Costs,-21897.6
+AR,2026-06-15,5120,Payment Processing & Platform Fees,Direct Costs,-1001.35
+AR,2026-06-15,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-06-15,6010,Salaries & Payroll Taxes,Operating Expenses,-11884.37
+AR,2026-06-15,6020,Vehicles & Fuel,Operating Expenses,-4057.72
+AR,2026-06-15,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-06-15,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-06-15,6050,Advertising & Lead Generation,Operating Expenses,-7444.13
+AR,2026-06-15,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-06-15,6099,Office Tools & Other,Operating Expenses,-93.18
+AR,2026-06-22,4000,Service Labor Revenue,Revenue,36895.82
+AR,2026-06-22,4010,Service Call Fees,Revenue,21879.0
+AR,2026-06-22,4020,Parts Revenue,Revenue,23032.77
+AR,2026-06-22,4090,Service Discounts,Revenue,-500.74
+AR,2026-06-22,4095,Service Refunds & Credits,Revenue,-110.19
+AR,2026-06-22,5000,Parts Cost,Direct Costs,-15758.93
+AR,2026-06-22,5010,Technician Commission,Direct Costs,-21643.27
+AR,2026-06-22,5120,Payment Processing & Platform Fees,Direct Costs,-995.7
+AR,2026-06-22,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-06-22,6010,Salaries & Payroll Taxes,Operating Expenses,-11884.37
+AR,2026-06-22,6020,Vehicles & Fuel,Operating Expenses,-4057.72
+AR,2026-06-22,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-06-22,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-06-22,6050,Advertising & Lead Generation,Operating Expenses,-7388.79
+AR,2026-06-22,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-06-22,6099,Office Tools & Other,Operating Expenses,-89.02
+AR,2026-06-29,4000,Service Labor Revenue,Revenue,37353.45
+AR,2026-06-29,4010,Service Call Fees,Revenue,20790.0
+AR,2026-06-29,4020,Parts Revenue,Revenue,23533.17
+AR,2026-06-29,4090,Service Discounts,Revenue,-347.15
+AR,2026-06-29,5000,Parts Cost,Direct Costs,-16100.01
+AR,2026-06-29,5010,Technician Commission,Direct Costs,-21674.46
+AR,2026-06-29,5120,Payment Processing & Platform Fees,Direct Costs,-1179.42
+AR,2026-06-29,6000,Rent & Occupancy,Operating Expenses,-2606.23
+AR,2026-06-29,6010,Salaries & Payroll Taxes,Operating Expenses,-12396.73
+AR,2026-06-29,6020,Vehicles & Fuel,Operating Expenses,-3950.95
+AR,2026-06-29,6030,Insurance,Operating Expenses,-989.29
+AR,2026-06-29,6040,Software & Subscriptions,Operating Expenses,-276.06
+AR,2026-06-29,6050,Advertising & Lead Generation,Operating Expenses,-7394.46
+AR,2026-06-29,6080,Professional Fees,Operating Expenses,-170.97
+AR,2026-06-29,6095,Bad Debt Expense,Operating Expenses,-1928.48
+AR,2026-07-06,4000,Service Labor Revenue,Revenue,38867.52
+AR,2026-07-06,4010,Service Call Fees,Revenue,23562.0
+AR,2026-07-06,4020,Parts Revenue,Revenue,24284.3
+AR,2026-07-06,4090,Service Discounts,Revenue,-639.01
+AR,2026-07-06,4095,Service Refunds & Credits,Revenue,-325.72
+AR,2026-07-06,5000,Parts Cost,Direct Costs,-16977.0
+AR,2026-07-06,5010,Technician Commission,Direct Costs,-23030.82
+AR,2026-07-06,5120,Payment Processing & Platform Fees,Direct Costs,-1017.11
+AR,2026-07-06,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-07-06,6010,Salaries & Payroll Taxes,Operating Expenses,-12601.67
+AR,2026-07-06,6020,Vehicles & Fuel,Operating Expenses,-3908.24
+AR,2026-07-06,6030,Insurance,Operating Expenses,-979.95
+AR,2026-07-06,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-07-06,6050,Advertising & Lead Generation,Operating Expenses,-8471.35
+AR,2026-07-06,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-07-13,4000,Service Labor Revenue,Revenue,40441.07
+AR,2026-07-13,4010,Service Call Fees,Revenue,23166.0
+AR,2026-07-13,4020,Parts Revenue,Revenue,26375.16
+AR,2026-07-13,4090,Service Discounts,Revenue,-728.73
+AR,2026-07-13,4095,Service Refunds & Credits,Revenue,-701.54
+AR,2026-07-13,5000,Parts Cost,Direct Costs,-18091.42
+AR,2026-07-13,5010,Technician Commission,Direct Costs,-23499.25
+AR,2026-07-13,5120,Payment Processing & Platform Fees,Direct Costs,-1129.69
+AR,2026-07-13,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-07-13,6010,Salaries & Payroll Taxes,Operating Expenses,-12601.67
+AR,2026-07-13,6020,Vehicles & Fuel,Operating Expenses,-3908.24
+AR,2026-07-13,6030,Insurance,Operating Expenses,-979.95
+AR,2026-07-13,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-07-13,6050,Advertising & Lead Generation,Operating Expenses,-8161.47
+AR,2026-07-13,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-07-20,4000,Service Labor Revenue,Revenue,42186.74
+AR,2026-07-20,4010,Service Call Fees,Revenue,23760.0
+AR,2026-07-20,4020,Parts Revenue,Revenue,23835.79
+AR,2026-07-20,4090,Service Discounts,Revenue,-588.66
+AR,2026-07-20,5000,Parts Cost,Direct Costs,-16817.51
+AR,2026-07-20,5010,Technician Commission,Direct Costs,-24343.02
+AR,2026-07-20,5120,Payment Processing & Platform Fees,Direct Costs,-1013.42
+AR,2026-07-20,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-07-20,6010,Salaries & Payroll Taxes,Operating Expenses,-12601.67
+AR,2026-07-20,6020,Vehicles & Fuel,Operating Expenses,-3908.24
+AR,2026-07-20,6030,Insurance,Operating Expenses,-979.95
+AR,2026-07-20,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-07-20,6050,Advertising & Lead Generation,Operating Expenses,-8095.04
+AR,2026-07-20,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-07-27,4000,Service Labor Revenue,Revenue,34268.08
+AR,2026-07-27,4010,Service Call Fees,Revenue,21087.0
+AR,2026-07-27,4020,Parts Revenue,Revenue,20175.82
+AR,2026-07-27,4090,Service Discounts,Revenue,-488.03
+AR,2026-07-27,5000,Parts Cost,Direct Costs,-13889.83
+AR,2026-07-27,5010,Technician Commission,Direct Costs,-20675.66
+AR,2026-07-27,5120,Payment Processing & Platform Fees,Direct Costs,-869.47
+AR,2026-07-27,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-07-27,6010,Salaries & Payroll Taxes,Operating Expenses,-12321.7
+AR,2026-07-27,6020,Vehicles & Fuel,Operating Expenses,-3928.31
+AR,2026-07-27,6030,Insurance,Operating Expenses,-979.95
+AR,2026-07-27,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-07-27,6050,Advertising & Lead Generation,Operating Expenses,-6811.61
+AR,2026-07-27,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-07-27,6095,Bad Debt Expense,Operating Expenses,-3463.56
+AR,2026-08-03,4000,Service Labor Revenue,Revenue,42020.59
+AR,2026-08-03,4010,Service Call Fees,Revenue,22968.0
+AR,2026-08-03,4020,Parts Revenue,Revenue,24105.38
+AR,2026-08-03,4090,Service Discounts,Revenue,-578.65
+AR,2026-08-03,5000,Parts Cost,Direct Costs,-16557.05
+AR,2026-08-03,5010,Technician Commission,Direct Costs,-24062.04
+AR,2026-08-03,5120,Payment Processing & Platform Fees,Direct Costs,-1030.05
+AR,2026-08-03,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-08-03,6010,Salaries & Payroll Taxes,Operating Expenses,-11621.77
+AR,2026-08-03,6020,Vehicles & Fuel,Operating Expenses,-3978.5
+AR,2026-08-03,6030,Insurance,Operating Expenses,-979.95
+AR,2026-08-03,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-08-03,6050,Advertising & Lead Generation,Operating Expenses,-6697.3
+AR,2026-08-03,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-08-10,4000,Service Labor Revenue,Revenue,41852.25
+AR,2026-08-10,4010,Service Call Fees,Revenue,23463.0
+AR,2026-08-10,4020,Parts Revenue,Revenue,24919.88
+AR,2026-08-10,4090,Service Discounts,Revenue,-627.63
+AR,2026-08-10,5000,Parts Cost,Direct Costs,-16976.65
+AR,2026-08-10,5010,Technician Commission,Direct Costs,-24225.2
+AR,2026-08-10,5120,Payment Processing & Platform Fees,Direct Costs,-1336.57
+AR,2026-08-10,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-08-10,6010,Salaries & Payroll Taxes,Operating Expenses,-11621.77
+AR,2026-08-10,6020,Vehicles & Fuel,Operating Expenses,-3978.5
+AR,2026-08-10,6030,Insurance,Operating Expenses,-979.95
+AR,2026-08-10,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-08-10,6050,Advertising & Lead Generation,Operating Expenses,-10553.09
+AR,2026-08-10,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-08-10,6099,Office Tools & Other,Operating Expenses,-261.97
+AR,2026-08-17,4000,Service Labor Revenue,Revenue,45509.96
+AR,2026-08-17,4010,Service Call Fees,Revenue,24651.0
+AR,2026-08-17,4020,Parts Revenue,Revenue,24801.95
+AR,2026-08-17,4090,Service Discounts,Revenue,-752.16
+AR,2026-08-17,5000,Parts Cost,Direct Costs,-17158.13
+AR,2026-08-17,5010,Technician Commission,Direct Costs,-25795.94
+AR,2026-08-17,5120,Payment Processing & Platform Fees,Direct Costs,-1089.28
+AR,2026-08-17,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-08-17,6010,Salaries & Payroll Taxes,Operating Expenses,-11621.77
+AR,2026-08-17,6020,Vehicles & Fuel,Operating Expenses,-3978.5
+AR,2026-08-17,6030,Insurance,Operating Expenses,-979.95
+AR,2026-08-17,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-08-17,6050,Advertising & Lead Generation,Operating Expenses,-7123.01
+AR,2026-08-17,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-08-24,4000,Service Labor Revenue,Revenue,39748.13
+AR,2026-08-24,4010,Service Call Fees,Revenue,25344.0
+AR,2026-08-24,4020,Parts Revenue,Revenue,24283.07
+AR,2026-08-24,4090,Service Discounts,Revenue,-430.47
+AR,2026-08-24,5000,Parts Cost,Direct Costs,-16823.12
+AR,2026-08-24,5010,Technician Commission,Direct Costs,-23886.54
+AR,2026-08-24,5120,Payment Processing & Platform Fees,Direct Costs,-1045.87
+AR,2026-08-24,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-08-24,6010,Salaries & Payroll Taxes,Operating Expenses,-11621.77
+AR,2026-08-24,6020,Vehicles & Fuel,Operating Expenses,-3978.5
+AR,2026-08-24,6030,Insurance,Operating Expenses,-979.95
+AR,2026-08-24,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-08-24,6050,Advertising & Lead Generation,Operating Expenses,-6730.16
+AR,2026-08-24,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-08-31,4000,Service Labor Revenue,Revenue,33462.09
+AR,2026-08-31,4010,Service Call Fees,Revenue,20394.0
+AR,2026-08-31,4020,Parts Revenue,Revenue,20526.02
+AR,2026-08-31,4090,Service Discounts,Revenue,-441.62
+AR,2026-08-31,4095,Service Refunds & Credits,Revenue,-34.65
+AR,2026-08-31,5000,Parts Cost,Direct Costs,-14082.69
+AR,2026-08-31,5010,Technician Commission,Direct Costs,-19690.58
+AR,2026-08-31,5120,Payment Processing & Platform Fees,Direct Costs,-959.12
+AR,2026-08-31,6000,Rent & Occupancy,Operating Expenses,-2655.41
+AR,2026-08-31,6010,Salaries & Payroll Taxes,Operating Expenses,-11813.81
+AR,2026-08-31,6020,Vehicles & Fuel,Operating Expenses,-3883.96
+AR,2026-08-31,6030,Insurance,Operating Expenses,-1007.95
+AR,2026-08-31,6040,Software & Subscriptions,Operating Expenses,-281.26
+AR,2026-08-31,6050,Advertising & Lead Generation,Operating Expenses,-5596.91
+AR,2026-08-31,6080,Professional Fees,Operating Expenses,-174.19
+AR,2026-08-31,6095,Bad Debt Expense,Operating Expenses,-3340.92
+AR,2026-09-07,4000,Service Labor Revenue,Revenue,38866.88
+AR,2026-09-07,4010,Service Call Fees,Revenue,23958.0
+AR,2026-09-07,4020,Parts Revenue,Revenue,23212.73
+AR,2026-09-07,4090,Service Discounts,Revenue,-484.25
+AR,2026-09-07,5000,Parts Cost,Direct Costs,-16131.66
+AR,2026-09-07,5010,Technician Commission,Direct Costs,-23287.7
+AR,2026-09-07,5120,Payment Processing & Platform Fees,Direct Costs,-1056.18
+AR,2026-09-07,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-09-07,6010,Salaries & Payroll Taxes,Operating Expenses,-11845.82
+AR,2026-09-07,6020,Vehicles & Fuel,Operating Expenses,-3868.2
+AR,2026-09-07,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-09-07,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-09-07,6050,Advertising & Lead Generation,Operating Expenses,-7122.66
+AR,2026-09-07,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-09-14,4000,Service Labor Revenue,Revenue,36713.26
+AR,2026-09-14,4010,Service Call Fees,Revenue,20889.0
+AR,2026-09-14,4020,Parts Revenue,Revenue,23634.86
+AR,2026-09-14,4090,Service Discounts,Revenue,-490.52
+AR,2026-09-14,5000,Parts Cost,Direct Costs,-16612.51
+AR,2026-09-14,5010,Technician Commission,Direct Costs,-21227.1
+AR,2026-09-14,5120,Payment Processing & Platform Fees,Direct Costs,-1009.3
+AR,2026-09-14,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-09-14,6010,Salaries & Payroll Taxes,Operating Expenses,-11845.82
+AR,2026-09-14,6020,Vehicles & Fuel,Operating Expenses,-3868.2
+AR,2026-09-14,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-09-14,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-09-14,6050,Advertising & Lead Generation,Operating Expenses,-6152.4
+AR,2026-09-14,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-09-14,6090,Repairs & One-off Costs,Operating Expenses,-640.0
+AR,2026-09-14,6099,Office Tools & Other,Operating Expenses,-44.04
+AR,2026-09-21,4000,Service Labor Revenue,Revenue,36536.17
+AR,2026-09-21,4010,Service Call Fees,Revenue,20691.0
+AR,2026-09-21,4020,Parts Revenue,Revenue,21650.24
+AR,2026-09-21,4090,Service Discounts,Revenue,-485.92
+AR,2026-09-21,4095,Service Refunds & Credits,Revenue,-289.19
+AR,2026-09-21,5000,Parts Cost,Direct Costs,-14951.97
+AR,2026-09-21,5010,Technician Commission,Direct Costs,-21196.51
+AR,2026-09-21,5120,Payment Processing & Platform Fees,Direct Costs,-1009.47
+AR,2026-09-21,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-09-21,6010,Salaries & Payroll Taxes,Operating Expenses,-11845.82
+AR,2026-09-21,6020,Vehicles & Fuel,Operating Expenses,-3868.2
+AR,2026-09-21,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-09-21,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-09-21,6050,Advertising & Lead Generation,Operating Expenses,-5933.15
+AR,2026-09-21,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-09-21,6099,Office Tools & Other,Operating Expenses,-100.0
+AR,2026-09-28,4000,Service Labor Revenue,Revenue,33552.81
+AR,2026-09-28,4010,Service Call Fees,Revenue,19107.0
+AR,2026-09-28,4020,Parts Revenue,Revenue,18417.52
+AR,2026-09-28,4090,Service Discounts,Revenue,-362.49
+AR,2026-09-28,5000,Parts Cost,Direct Costs,-13041.39
+AR,2026-09-28,5010,Technician Commission,Direct Costs,-19456.9
+AR,2026-09-28,5120,Payment Processing & Platform Fees,Direct Costs,-779.65
+AR,2026-09-28,6000,Rent & Occupancy,Operating Expenses,-2618.53
+AR,2026-09-28,6010,Salaries & Payroll Taxes,Operating Expenses,-11542.57
+AR,2026-09-28,6020,Vehicles & Fuel,Operating Expenses,-3889.14
+AR,2026-09-28,6030,Insurance,Operating Expenses,-993.95
+AR,2026-09-28,6040,Software & Subscriptions,Operating Expenses,-277.36
+AR,2026-09-28,6050,Advertising & Lead Generation,Operating Expenses,-5345.34
+AR,2026-09-28,6080,Professional Fees,Operating Expenses,-171.77
+AR,2026-09-28,6095,Bad Debt Expense,Operating Expenses,-2769.19
+AR,2026-09-28,6099,Office Tools & Other,Operating Expenses,-512.28
+AR,2026-10-05,4000,Service Labor Revenue,Revenue,34933.01
+AR,2026-10-05,4010,Service Call Fees,Revenue,20097.0
+AR,2026-10-05,4020,Parts Revenue,Revenue,20347.26
+AR,2026-10-05,4090,Service Discounts,Revenue,-379.88
+AR,2026-10-05,4095,Service Refunds & Credits,Revenue,-361.56
+AR,2026-10-05,5000,Parts Cost,Direct Costs,-13983.16
+AR,2026-10-05,5010,Technician Commission,Direct Costs,-20386.52
+AR,2026-10-05,5120,Payment Processing & Platform Fees,Direct Costs,-968.18
+AR,2026-10-05,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-10-05,6010,Salaries & Payroll Taxes,Operating Expenses,-11315.13
+AR,2026-10-05,6020,Vehicles & Fuel,Operating Expenses,-3904.84
+AR,2026-10-05,6030,Insurance,Operating Expenses,-979.95
+AR,2026-10-05,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-10-05,6050,Advertising & Lead Generation,Operating Expenses,-5674.02
+AR,2026-10-05,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-10-12,4000,Service Labor Revenue,Revenue,35569.44
+AR,2026-10-12,4010,Service Call Fees,Revenue,21285.0
+AR,2026-10-12,4020,Parts Revenue,Revenue,19129.88
+AR,2026-10-12,4090,Service Discounts,Revenue,-700.15
+AR,2026-10-12,5000,Parts Cost,Direct Costs,-13048.24
+AR,2026-10-12,5010,Technician Commission,Direct Costs,-20786.11
+AR,2026-10-12,5120,Payment Processing & Platform Fees,Direct Costs,-918.09
+AR,2026-10-12,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-10-12,6010,Salaries & Payroll Taxes,Operating Expenses,-11315.13
+AR,2026-10-12,6020,Vehicles & Fuel,Operating Expenses,-3904.84
+AR,2026-10-12,6030,Insurance,Operating Expenses,-979.95
+AR,2026-10-12,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-10-12,6050,Advertising & Lead Generation,Operating Expenses,-6337.82
+AR,2026-10-12,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-10-19,4000,Service Labor Revenue,Revenue,29484.05
+AR,2026-10-19,4010,Service Call Fees,Revenue,17622.0
+AR,2026-10-19,4020,Parts Revenue,Revenue,16882.73
+AR,2026-10-19,4090,Service Discounts,Revenue,-347.34
+AR,2026-10-19,4095,Service Refunds & Credits,Revenue,-495.83
+AR,2026-10-19,5000,Parts Cost,Direct Costs,-11532.3
+AR,2026-10-19,5010,Technician Commission,Direct Costs,-17505.49
+AR,2026-10-19,5120,Payment Processing & Platform Fees,Direct Costs,-819.2
+AR,2026-10-19,6000,Rent & Occupancy,Operating Expenses,-2581.65
+AR,2026-10-19,6010,Salaries & Payroll Taxes,Operating Expenses,-11315.13
+AR,2026-10-19,6020,Vehicles & Fuel,Operating Expenses,-3904.84
+AR,2026-10-19,6030,Insurance,Operating Expenses,-979.95
+AR,2026-10-19,6040,Software & Subscriptions,Operating Expenses,-273.45
+AR,2026-10-19,6050,Advertising & Lead Generation,Operating Expenses,-4812.53
+AR,2026-10-19,6080,Professional Fees,Operating Expenses,-169.35
+AR,2026-10-26,4000,Service Labor Revenue,Revenue,34732.17
+AR,2026-10-26,4010,Service Call Fees,Revenue,19602.0
+AR,2026-10-26,4020,Parts Revenue,Revenue,20558.0
+AR,2026-10-26,4090,Service Discounts,Revenue,-404.79
+AR,2026-10-26,5000,Parts Cost,Direct Costs,-14111.49
+AR,2026-10-26,5010,Technician Commission,Direct Costs,-19918.84
+AR,2026-10-26,5120,Payment Processing & Platform Fees,Direct Costs,-940.92
+AR,2026-10-26,6000,Rent & Occupancy,Operating Expenses,-2593.94
+AR,2026-10-26,6010,Salaries & Payroll Taxes,Operating Expenses,-11372.91
+AR,2026-10-26,6020,Vehicles & Fuel,Operating Expenses,-3905.5
+AR,2026-10-26,6030,Insurance,Operating Expenses,-984.62
+AR,2026-10-26,6040,Software & Subscriptions,Operating Expenses,-274.75
+AR,2026-10-26,6050,Advertising & Lead Generation,Operating Expenses,-5659.67
+AR,2026-10-26,6080,Professional Fees,Operating Expenses,-170.16
+AR,2026-10-26,6095,Bad Debt Expense,Operating Expenses,-3603.41
+AR,2026-10-26,6099,Office Tools & Other,Operating Expenses,-609.7
+AR,2026-11-02,4000,Service Labor Revenue,Revenue,35542.49
+AR,2026-11-02,4010,Service Call Fees,Revenue,21582.0
+AR,2026-11-02,4020,Parts Revenue,Revenue,17725.21
+AR,2026-11-02,4090,Service Discounts,Revenue,-442.08
+AR,2026-11-02,4095,Service Refunds & Credits,Revenue,-19.8
+AR,2026-11-02,5000,Parts Cost,Direct Costs,-12332.15
+AR,2026-11-02,5010,Technician Commission,Direct Costs,-21106.43
+AR,2026-11-02,5120,Payment Processing & Platform Fees,Direct Costs,-985.87
+AR,2026-11-02,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-11-02,6010,Salaries & Payroll Taxes,Operating Expenses,-11719.58
+AR,2026-11-02,6020,Vehicles & Fuel,Operating Expenses,-3909.47
+AR,2026-11-02,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-11-02,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-11-02,6050,Advertising & Lead Generation,Operating Expenses,-5614.38
+AR,2026-11-02,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-11-09,4000,Service Labor Revenue,Revenue,42550.07
+AR,2026-11-09,4010,Service Call Fees,Revenue,23364.0
+AR,2026-11-09,4020,Parts Revenue,Revenue,23562.44
+AR,2026-11-09,4090,Service Discounts,Revenue,-441.33
+AR,2026-11-09,4095,Service Refunds & Credits,Revenue,-156.81
+AR,2026-11-09,5000,Parts Cost,Direct Costs,-15993.93
+AR,2026-11-09,5010,Technician Commission,Direct Costs,-24408.8
+AR,2026-11-09,5120,Payment Processing & Platform Fees,Direct Costs,-1196.58
+AR,2026-11-09,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-11-09,6010,Salaries & Payroll Taxes,Operating Expenses,-11719.58
+AR,2026-11-09,6020,Vehicles & Fuel,Operating Expenses,-3909.47
+AR,2026-11-09,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-11-09,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-11-09,6050,Advertising & Lead Generation,Operating Expenses,-10502.45
+AR,2026-11-09,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-11-09,6099,Office Tools & Other,Operating Expenses,-439.72
+AR,2026-11-16,4000,Service Labor Revenue,Revenue,37292.63
+AR,2026-11-16,4010,Service Call Fees,Revenue,22077.0
+AR,2026-11-16,4020,Parts Revenue,Revenue,20414.97
+AR,2026-11-16,4090,Service Discounts,Revenue,-456.22
+AR,2026-11-16,4095,Service Refunds & Credits,Revenue,-262.87
+AR,2026-11-16,5000,Parts Cost,Direct Costs,-13685.24
+AR,2026-11-16,5010,Technician Commission,Direct Costs,-22110.26
+AR,2026-11-16,5120,Payment Processing & Platform Fees,Direct Costs,-844.01
+AR,2026-11-16,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-11-16,6010,Salaries & Payroll Taxes,Operating Expenses,-11719.58
+AR,2026-11-16,6020,Vehicles & Fuel,Operating Expenses,-3909.47
+AR,2026-11-16,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-11-16,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-11-16,6050,Advertising & Lead Generation,Operating Expenses,-5994.93
+AR,2026-11-16,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-11-16,6099,Office Tools & Other,Operating Expenses,-201.62
+AR,2026-11-23,4000,Service Labor Revenue,Revenue,28631.7
+AR,2026-11-23,4010,Service Call Fees,Revenue,16335.0
+AR,2026-11-23,4020,Parts Revenue,Revenue,19843.93
+AR,2026-11-23,4090,Service Discounts,Revenue,-367.39
+AR,2026-11-23,4095,Service Refunds & Credits,Revenue,-73.23
+AR,2026-11-23,5000,Parts Cost,Direct Costs,-13597.87
+AR,2026-11-23,5010,Technician Commission,Direct Costs,-16555.15
+AR,2026-11-23,5120,Payment Processing & Platform Fees,Direct Costs,-808.61
+AR,2026-11-23,6000,Rent & Occupancy,Operating Expenses,-2667.7
+AR,2026-11-23,6010,Salaries & Payroll Taxes,Operating Expenses,-11719.58
+AR,2026-11-23,6020,Vehicles & Fuel,Operating Expenses,-3909.47
+AR,2026-11-23,6030,Insurance,Operating Expenses,-1012.62
+AR,2026-11-23,6040,Software & Subscriptions,Operating Expenses,-282.57
+AR,2026-11-23,6050,Advertising & Lead Generation,Operating Expenses,-4889.95
+AR,2026-11-23,6080,Professional Fees,Operating Expenses,-175.0
+AR,2026-11-23,6099,Office Tools & Other,Operating Expenses,-38.6
+AR,2026-11-30,4000,Service Labor Revenue,Revenue,4521.38
+AR,2026-11-30,4010,Service Call Fees,Revenue,2673.0
+AR,2026-11-30,4020,Parts Revenue,Revenue,2581.81
+AR,2026-11-30,4090,Service Discounts,Revenue,-71.26
+AR,2026-11-30,5000,Parts Cost,Direct Costs,-1755.29
+AR,2026-11-30,5010,Technician Commission,Direct Costs,-2661.05
+AR,2026-11-30,5120,Payment Processing & Platform Fees,Direct Costs,-94.21
+AR,2026-11-30,6000,Rent & Occupancy,Operating Expenses,-381.1
+AR,2026-11-30,6010,Salaries & Payroll Taxes,Operating Expenses,-1674.23
+AR,2026-11-30,6020,Vehicles & Fuel,Operating Expenses,-558.5
+AR,2026-11-30,6030,Insurance,Operating Expenses,-144.66
+AR,2026-11-30,6040,Software & Subscriptions,Operating Expenses,-40.37
+AR,2026-11-30,6080,Professional Fees,Operating Expenses,-25.0
+AR,2026-11-30,6095,Bad Debt Expense,Operating Expenses,-3734.96
+BB,2026-06-01,4100,Product Sales,Revenue,28592.45
+BB,2026-06-01,4110,Shipping Income,Revenue,1606.5
+BB,2026-06-01,4190,Product Discounts,Revenue,-836.43
+BB,2026-06-01,4195,Returns & Refunds,Revenue,-1297.36
+BB,2026-06-01,5100,Product COGS,Direct Costs,-6730.21
+BB,2026-06-01,5110,Fulfillment & Postage,Direct Costs,-7863.18
+BB,2026-06-01,5120,Payment Processing & Platform Fees,Direct Costs,-1426.77
+BB,2026-06-01,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-06-01,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-06-01,6030,Insurance,Operating Expenses,-72.33
+BB,2026-06-01,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-06-01,6050,Advertising & Lead Generation,Operating Expenses,-1069.35
+BB,2026-06-01,6060,Creator Content & Commissions,Operating Expenses,-1223.59
+BB,2026-06-01,6070,Samples & PR,Operating Expenses,-450.0
+BB,2026-06-01,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-06-08,4100,Product Sales,Revenue,28518.95
+BB,2026-06-08,4110,Shipping Income,Revenue,1558.9
+BB,2026-06-08,4190,Product Discounts,Revenue,-914.21
+BB,2026-06-08,4195,Returns & Refunds,Revenue,-1285.21
+BB,2026-06-08,5100,Product COGS,Direct Costs,-6874.86
+BB,2026-06-08,5110,Fulfillment & Postage,Direct Costs,-5290.38
+BB,2026-06-08,5120,Payment Processing & Platform Fees,Direct Costs,-1424.85
+BB,2026-06-08,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-06-08,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-06-08,6030,Insurance,Operating Expenses,-72.33
+BB,2026-06-08,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-06-08,6050,Advertising & Lead Generation,Operating Expenses,-959.36
+BB,2026-06-08,6060,Creator Content & Commissions,Operating Expenses,-2253.5
+BB,2026-06-08,6070,Samples & PR,Operating Expenses,-1200.0
+BB,2026-06-08,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-06-15,4100,Product Sales,Revenue,31452.25
+BB,2026-06-15,4110,Shipping Income,Revenue,1588.65
+BB,2026-06-15,4190,Product Discounts,Revenue,-1092.82
+BB,2026-06-15,4195,Returns & Refunds,Revenue,-1354.96
+BB,2026-06-15,5100,Product COGS,Direct Costs,-7441.67
+BB,2026-06-15,5110,Fulfillment & Postage,Direct Costs,-5821.29
+BB,2026-06-15,5120,Payment Processing & Platform Fees,Direct Costs,-1588.22
+BB,2026-06-15,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-06-15,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-06-15,6030,Insurance,Operating Expenses,-72.33
+BB,2026-06-15,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-06-15,6050,Advertising & Lead Generation,Operating Expenses,-1167.46
+BB,2026-06-15,6060,Creator Content & Commissions,Operating Expenses,-4026.12
+BB,2026-06-15,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-06-22,4100,Product Sales,Revenue,37662.9
+BB,2026-06-22,4110,Shipping Income,Revenue,1410.15
+BB,2026-06-22,4190,Product Discounts,Revenue,-1949.39
+BB,2026-06-22,4195,Returns & Refunds,Revenue,-1232.07
+BB,2026-06-22,5100,Product COGS,Direct Costs,-8921.61
+BB,2026-06-22,5110,Fulfillment & Postage,Direct Costs,-5812.65
+BB,2026-06-22,5120,Payment Processing & Platform Fees,Direct Costs,-1761.2
+BB,2026-06-22,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-06-22,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-06-22,6030,Insurance,Operating Expenses,-72.33
+BB,2026-06-22,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-06-22,6050,Advertising & Lead Generation,Operating Expenses,-1072.17
+BB,2026-06-22,6060,Creator Content & Commissions,Operating Expenses,-4336.54
+BB,2026-06-22,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-06-29,4100,Product Sales,Revenue,29915.15
+BB,2026-06-29,4110,Shipping Income,Revenue,1505.35
+BB,2026-06-29,4190,Product Discounts,Revenue,-1130.3
+BB,2026-06-29,4195,Returns & Refunds,Revenue,-1098.32
+BB,2026-06-29,5100,Product COGS,Direct Costs,-7122.69
+BB,2026-06-29,5110,Fulfillment & Postage,Direct Costs,-7673.19
+BB,2026-06-29,5120,Payment Processing & Platform Fees,Direct Costs,-1473.99
+BB,2026-06-29,6000,Rent & Occupancy,Operating Expenses,-604.09
+BB,2026-06-29,6010,Salaries & Payroll Taxes,Operating Expenses,-7459.89
+BB,2026-06-29,6030,Insurance,Operating Expenses,-70.67
+BB,2026-06-29,6040,Software & Subscriptions,Operating Expenses,-397.32
+BB,2026-06-29,6050,Advertising & Lead Generation,Operating Expenses,-1084.85
+BB,2026-06-29,6060,Creator Content & Commissions,Operating Expenses,-688.2
+BB,2026-06-29,6080,Professional Fees,Operating Expenses,-262.15
+BB,2026-07-06,4100,Product Sales,Revenue,30079.4
+BB,2026-07-06,4110,Shipping Income,Revenue,1582.7
+BB,2026-07-06,4190,Product Discounts,Revenue,-1136.05
+BB,2026-07-06,4195,Returns & Refunds,Revenue,-1198.21
+BB,2026-07-06,5100,Product COGS,Direct Costs,-7071.98
+BB,2026-07-06,5110,Fulfillment & Postage,Direct Costs,-5650.56
+BB,2026-07-06,5120,Payment Processing & Platform Fees,Direct Costs,-1502.72
+BB,2026-07-06,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-07-06,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-07-06,6030,Insurance,Operating Expenses,-70.0
+BB,2026-07-06,6040,Software & Subscriptions,Operating Expenses,-393.57
+BB,2026-07-06,6050,Advertising & Lead Generation,Operating Expenses,-1245.52
+BB,2026-07-06,6060,Creator Content & Commissions,Operating Expenses,-4294.84
+BB,2026-07-06,6070,Samples & PR,Operating Expenses,-1650.0
+BB,2026-07-06,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-07-13,4100,Product Sales,Revenue,31831.45
+BB,2026-07-13,4110,Shipping Income,Revenue,1743.35
+BB,2026-07-13,4190,Product Discounts,Revenue,-1439.17
+BB,2026-07-13,4195,Returns & Refunds,Revenue,-1126.62
+BB,2026-07-13,5100,Product COGS,Direct Costs,-7590.33
+BB,2026-07-13,5110,Fulfillment & Postage,Direct Costs,-6079.59
+BB,2026-07-13,5120,Payment Processing & Platform Fees,Direct Costs,-1610.52
+BB,2026-07-13,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-07-13,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-07-13,6030,Insurance,Operating Expenses,-70.0
+BB,2026-07-13,6040,Software & Subscriptions,Operating Expenses,-393.57
+BB,2026-07-13,6050,Advertising & Lead Generation,Operating Expenses,-1242.2
+BB,2026-07-13,6060,Creator Content & Commissions,Operating Expenses,-4843.17
+BB,2026-07-13,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-07-20,4100,Product Sales,Revenue,35593.6
+BB,2026-07-20,4110,Shipping Income,Revenue,1737.4
+BB,2026-07-20,4190,Product Discounts,Revenue,-1921.95
+BB,2026-07-20,4195,Returns & Refunds,Revenue,-1081.87
+BB,2026-07-20,5100,Product COGS,Direct Costs,-8199.95
+BB,2026-07-20,5110,Fulfillment & Postage,Direct Costs,-6603.48
+BB,2026-07-20,5120,Payment Processing & Platform Fees,Direct Costs,-1753.83
+BB,2026-07-20,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-07-20,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-07-20,6030,Insurance,Operating Expenses,-70.0
+BB,2026-07-20,6040,Software & Subscriptions,Operating Expenses,-393.57
+BB,2026-07-20,6050,Advertising & Lead Generation,Operating Expenses,-1239.16
+BB,2026-07-20,6060,Creator Content & Commissions,Operating Expenses,-4499.97
+BB,2026-07-20,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-07-27,4100,Product Sales,Revenue,30549.6
+BB,2026-07-27,4110,Shipping Income,Revenue,1600.55
+BB,2026-07-27,4190,Product Discounts,Revenue,-975.35
+BB,2026-07-27,4195,Returns & Refunds,Revenue,-978.12
+BB,2026-07-27,5100,Product COGS,Direct Costs,-7460.29
+BB,2026-07-27,5110,Fulfillment & Postage,Direct Costs,-8065.95
+BB,2026-07-27,5120,Payment Processing & Platform Fees,Direct Costs,-1543.13
+BB,2026-07-27,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-07-27,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-07-27,6030,Insurance,Operating Expenses,-70.0
+BB,2026-07-27,6040,Software & Subscriptions,Operating Expenses,-440.03
+BB,2026-07-27,6060,Creator Content & Commissions,Operating Expenses,-510.41
+BB,2026-07-27,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-08-03,4100,Product Sales,Revenue,33109.15
+BB,2026-08-03,4110,Shipping Income,Revenue,1666.0
+BB,2026-08-03,4190,Product Discounts,Revenue,-1267.61
+BB,2026-08-03,4195,Returns & Refunds,Revenue,-1461.97
+BB,2026-08-03,5100,Product COGS,Direct Costs,-7864.82
+BB,2026-08-03,5110,Fulfillment & Postage,Direct Costs,-6060.33
+BB,2026-08-03,5120,Payment Processing & Platform Fees,Direct Costs,-1634.3
+BB,2026-08-03,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-08-03,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-08-03,6030,Insurance,Operating Expenses,-70.0
+BB,2026-08-03,6040,Software & Subscriptions,Operating Expenses,-556.15
+BB,2026-08-03,6050,Advertising & Lead Generation,Operating Expenses,-1250.34
+BB,2026-08-03,6060,Creator Content & Commissions,Operating Expenses,-3217.85
+BB,2026-08-03,6070,Samples & PR,Operating Expenses,-450.0
+BB,2026-08-03,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-08-10,4100,Product Sales,Revenue,34121.9
+BB,2026-08-10,4110,Shipping Income,Revenue,1636.25
+BB,2026-08-10,4190,Product Discounts,Revenue,-1731.56
+BB,2026-08-10,4195,Returns & Refunds,Revenue,-1016.94
+BB,2026-08-10,5100,Product COGS,Direct Costs,-8215.75
+BB,2026-08-10,5110,Fulfillment & Postage,Direct Costs,-6276.78
+BB,2026-08-10,5120,Payment Processing & Platform Fees,Direct Costs,-1744.13
+BB,2026-08-10,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-08-10,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-08-10,6030,Insurance,Operating Expenses,-70.0
+BB,2026-08-10,6040,Software & Subscriptions,Operating Expenses,-556.15
+BB,2026-08-10,6050,Advertising & Lead Generation,Operating Expenses,-1099.63
+BB,2026-08-10,6060,Creator Content & Commissions,Operating Expenses,-2227.07
+BB,2026-08-10,6070,Samples & PR,Operating Expenses,-1200.0
+BB,2026-08-10,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-08-17,4100,Product Sales,Revenue,33704.35
+BB,2026-08-17,4110,Shipping Income,Revenue,1921.85
+BB,2026-08-17,4190,Product Discounts,Revenue,-1520.47
+BB,2026-08-17,4195,Returns & Refunds,Revenue,-1291.68
+BB,2026-08-17,5100,Product COGS,Direct Costs,-8101.82
+BB,2026-08-17,5110,Fulfillment & Postage,Direct Costs,-6662.07
+BB,2026-08-17,5120,Payment Processing & Platform Fees,Direct Costs,-1694.24
+BB,2026-08-17,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-08-17,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-08-17,6030,Insurance,Operating Expenses,-70.0
+BB,2026-08-17,6040,Software & Subscriptions,Operating Expenses,-556.15
+BB,2026-08-17,6050,Advertising & Lead Generation,Operating Expenses,-980.46
+BB,2026-08-17,6060,Creator Content & Commissions,Operating Expenses,-5040.35
+BB,2026-08-17,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-08-24,4100,Product Sales,Revenue,34026.4
+BB,2026-08-24,4110,Shipping Income,Revenue,1808.8
+BB,2026-08-24,4190,Product Discounts,Revenue,-1646.87
+BB,2026-08-24,4195,Returns & Refunds,Revenue,-1698.82
+BB,2026-08-24,5100,Product COGS,Direct Costs,-8168.72
+BB,2026-08-24,5110,Fulfillment & Postage,Direct Costs,-6384.87
+BB,2026-08-24,5120,Payment Processing & Platform Fees,Direct Costs,-1702.4
+BB,2026-08-24,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-08-24,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-08-24,6030,Insurance,Operating Expenses,-70.0
+BB,2026-08-24,6040,Software & Subscriptions,Operating Expenses,-556.15
+BB,2026-08-24,6050,Advertising & Lead Generation,Operating Expenses,-1096.98
+BB,2026-08-24,6060,Creator Content & Commissions,Operating Expenses,-1515.19
+BB,2026-08-24,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-08-24,6090,Repairs & One-off Costs,Operating Expenses,-615.0
+BB,2026-08-31,4100,Product Sales,Revenue,33976.05
+BB,2026-08-31,4110,Shipping Income,Revenue,1671.95
+BB,2026-08-31,4190,Product Discounts,Revenue,-897.08
+BB,2026-08-31,4195,Returns & Refunds,Revenue,-832.22
+BB,2026-08-31,5100,Product COGS,Direct Costs,-7875.1
+BB,2026-08-31,5110,Fulfillment & Postage,Direct Costs,-8528.82
+BB,2026-08-31,5120,Payment Processing & Platform Fees,Direct Costs,-1722.76
+BB,2026-08-31,6000,Rent & Occupancy,Operating Expenses,-615.48
+BB,2026-08-31,6010,Salaries & Payroll Taxes,Operating Expenses,-7600.65
+BB,2026-08-31,6030,Insurance,Operating Expenses,-72.0
+BB,2026-08-31,6040,Software & Subscriptions,Operating Expenses,-428.04
+BB,2026-08-31,6050,Advertising & Lead Generation,Operating Expenses,-1134.93
+BB,2026-08-31,6060,Creator Content & Commissions,Operating Expenses,-218.49
+BB,2026-08-31,6070,Samples & PR,Operating Expenses,-450.0
+BB,2026-08-31,6080,Professional Fees,Operating Expenses,-267.1
+BB,2026-09-07,4100,Product Sales,Revenue,36096.2
+BB,2026-09-07,4110,Shipping Income,Revenue,1761.2
+BB,2026-09-07,4190,Product Discounts,Revenue,-1073.53
+BB,2026-09-07,4195,Returns & Refunds,Revenue,-1265.71
+BB,2026-09-07,5100,Product COGS,Direct Costs,-8324.39
+BB,2026-09-07,5110,Fulfillment & Postage,Direct Costs,-6594.21
+BB,2026-09-07,5120,Payment Processing & Platform Fees,Direct Costs,-1745.85
+BB,2026-09-07,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-09-07,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-09-07,6030,Insurance,Operating Expenses,-72.33
+BB,2026-09-07,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-09-07,6050,Advertising & Lead Generation,Operating Expenses,-1187.35
+BB,2026-09-07,6060,Creator Content & Commissions,Operating Expenses,-1119.66
+BB,2026-09-07,6070,Samples & PR,Operating Expenses,-1200.0
+BB,2026-09-07,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-09-14,4100,Product Sales,Revenue,45394.75
+BB,2026-09-14,4110,Shipping Income,Revenue,2266.95
+BB,2026-09-14,4190,Product Discounts,Revenue,-2999.21
+BB,2026-09-14,4195,Returns & Refunds,Revenue,-1219.21
+BB,2026-09-14,5100,Product COGS,Direct Costs,-10339.31
+BB,2026-09-14,5110,Fulfillment & Postage,Direct Costs,-8628.03
+BB,2026-09-14,5120,Payment Processing & Platform Fees,Direct Costs,-2341.07
+BB,2026-09-14,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-09-14,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-09-14,6030,Insurance,Operating Expenses,-72.33
+BB,2026-09-14,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-09-14,6050,Advertising & Lead Generation,Operating Expenses,-1317.86
+BB,2026-09-14,6060,Creator Content & Commissions,Operating Expenses,-5206.4
+BB,2026-09-14,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-09-21,4100,Product Sales,Revenue,45412.0
+BB,2026-09-21,4110,Shipping Income,Revenue,1790.95
+BB,2026-09-21,4190,Product Discounts,Revenue,-2685.51
+BB,2026-09-21,4195,Returns & Refunds,Revenue,-1305.35
+BB,2026-09-21,5100,Product COGS,Direct Costs,-10489.93
+BB,2026-09-21,5110,Fulfillment & Postage,Direct Costs,-7537.32
+BB,2026-09-21,5120,Payment Processing & Platform Fees,Direct Costs,-2252.31
+BB,2026-09-21,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-09-21,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-09-21,6030,Insurance,Operating Expenses,-72.33
+BB,2026-09-21,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-09-21,6050,Advertising & Lead Generation,Operating Expenses,-1094.97
+BB,2026-09-21,6060,Creator Content & Commissions,Operating Expenses,-3706.45
+BB,2026-09-21,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-09-28,4100,Product Sales,Revenue,37592.9
+BB,2026-09-28,4110,Shipping Income,Revenue,1802.85
+BB,2026-09-28,4190,Product Discounts,Revenue,-1289.51
+BB,2026-09-28,4195,Returns & Refunds,Revenue,-1416.09
+BB,2026-09-28,5100,Product COGS,Direct Costs,-8668.31
+BB,2026-09-28,5110,Fulfillment & Postage,Direct Costs,-8943.72
+BB,2026-09-28,5120,Payment Processing & Platform Fees,Direct Costs,-1879.16
+BB,2026-09-28,6000,Rent & Occupancy,Operating Expenses,-606.94
+BB,2026-09-28,6010,Salaries & Payroll Taxes,Operating Expenses,-7495.08
+BB,2026-09-28,6030,Insurance,Operating Expenses,-71.0
+BB,2026-09-28,6040,Software & Subscriptions,Operating Expenses,-399.2
+BB,2026-09-28,6050,Advertising & Lead Generation,Operating Expenses,-1286.99
+BB,2026-09-28,6060,Creator Content & Commissions,Operating Expenses,-752.24
+BB,2026-09-28,6080,Professional Fees,Operating Expenses,-263.39
+BB,2026-10-05,4100,Product Sales,Revenue,34582.9
+BB,2026-10-05,4110,Shipping Income,Revenue,2058.7
+BB,2026-10-05,4190,Product Discounts,Revenue,-814.55
+BB,2026-10-05,4195,Returns & Refunds,Revenue,-1603.5
+BB,2026-10-05,5100,Product COGS,Direct Costs,-7959.59
+BB,2026-10-05,5110,Fulfillment & Postage,Direct Costs,-6535.89
+BB,2026-10-05,5120,Payment Processing & Platform Fees,Direct Costs,-1765.48
+BB,2026-10-05,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-10-05,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-10-05,6030,Insurance,Operating Expenses,-70.0
+BB,2026-10-05,6040,Software & Subscriptions,Operating Expenses,-393.57
+BB,2026-10-05,6050,Advertising & Lead Generation,Operating Expenses,-1127.96
+BB,2026-10-05,6060,Creator Content & Commissions,Operating Expenses,-1548.88
+BB,2026-10-05,6070,Samples & PR,Operating Expenses,-2250.0
+BB,2026-10-05,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-10-12,4100,Product Sales,Revenue,34858.8
+BB,2026-10-12,4110,Shipping Income,Revenue,1957.55
+BB,2026-10-12,4190,Product Discounts,Revenue,-1235.23
+BB,2026-10-12,4195,Returns & Refunds,Revenue,-1666.83
+BB,2026-10-12,5100,Product COGS,Direct Costs,-7957.56
+BB,2026-10-12,5110,Fulfillment & Postage,Direct Costs,-6880.32
+BB,2026-10-12,5120,Payment Processing & Platform Fees,Direct Costs,-1757.75
+BB,2026-10-12,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-10-12,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-10-12,6030,Insurance,Operating Expenses,-70.0
+BB,2026-10-12,6040,Software & Subscriptions,Operating Expenses,-393.57
+BB,2026-10-12,6050,Advertising & Lead Generation,Operating Expenses,-1085.46
+BB,2026-10-12,6060,Creator Content & Commissions,Operating Expenses,-5302.15
+BB,2026-10-12,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-10-19,4100,Product Sales,Revenue,35262.35
+BB,2026-10-19,4110,Shipping Income,Revenue,1808.8
+BB,2026-10-19,4190,Product Discounts,Revenue,-1244.58
+BB,2026-10-19,4195,Returns & Refunds,Revenue,-1072.92
+BB,2026-10-19,5100,Product COGS,Direct Costs,-8093.37
+BB,2026-10-19,5110,Fulfillment & Postage,Direct Costs,-6675.84
+BB,2026-10-19,5120,Payment Processing & Platform Fees,Direct Costs,-1756.14
+BB,2026-10-19,6000,Rent & Occupancy,Operating Expenses,-598.39
+BB,2026-10-19,6010,Salaries & Payroll Taxes,Operating Expenses,-7389.52
+BB,2026-10-19,6030,Insurance,Operating Expenses,-70.0
+BB,2026-10-19,6040,Software & Subscriptions,Operating Expenses,-393.57
+BB,2026-10-19,6050,Advertising & Lead Generation,Operating Expenses,-1323.3
+BB,2026-10-19,6060,Creator Content & Commissions,Operating Expenses,-1141.28
+BB,2026-10-19,6080,Professional Fees,Operating Expenses,-259.68
+BB,2026-10-26,4100,Product Sales,Revenue,39390.65
+BB,2026-10-26,4110,Shipping Income,Revenue,2094.4
+BB,2026-10-26,4190,Product Discounts,Revenue,-1097.56
+BB,2026-10-26,4195,Returns & Refunds,Revenue,-1193.47
+BB,2026-10-26,5100,Product COGS,Direct Costs,-9045.71
+BB,2026-10-26,5110,Fulfillment & Postage,Direct Costs,-9724.56
+BB,2026-10-26,5120,Payment Processing & Platform Fees,Direct Costs,-1976.34
+BB,2026-10-26,6000,Rent & Occupancy,Operating Expenses,-601.24
+BB,2026-10-26,6010,Salaries & Payroll Taxes,Operating Expenses,-7424.7
+BB,2026-10-26,6030,Insurance,Operating Expenses,-70.33
+BB,2026-10-26,6040,Software & Subscriptions,Operating Expenses,-395.45
+BB,2026-10-26,6060,Creator Content & Commissions,Operating Expenses,-2954.37
+BB,2026-10-26,6080,Professional Fees,Operating Expenses,-260.91
+BB,2026-11-02,4100,Product Sales,Revenue,40738.85
+BB,2026-11-02,4110,Shipping Income,Revenue,2076.55
+BB,2026-11-02,4190,Product Discounts,Revenue,-913.09
+BB,2026-11-02,4195,Returns & Refunds,Revenue,-1450.87
+BB,2026-11-02,5100,Product COGS,Direct Costs,-9254.88
+BB,2026-11-02,5110,Fulfillment & Postage,Direct Costs,-7453.44
+BB,2026-11-02,5120,Payment Processing & Platform Fees,Direct Costs,-1998.5
+BB,2026-11-02,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-11-02,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-11-02,6030,Insurance,Operating Expenses,-72.33
+BB,2026-11-02,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-11-02,6050,Advertising & Lead Generation,Operating Expenses,-2301.89
+BB,2026-11-02,6060,Creator Content & Commissions,Operating Expenses,-556.33
+BB,2026-11-02,6070,Samples & PR,Operating Expenses,-450.0
+BB,2026-11-02,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-11-09,4100,Product Sales,Revenue,41063.55
+BB,2026-11-09,4110,Shipping Income,Revenue,2082.5
+BB,2026-11-09,4190,Product Discounts,Revenue,-916.01
+BB,2026-11-09,4195,Returns & Refunds,Revenue,-1872.17
+BB,2026-11-09,5100,Product COGS,Direct Costs,-9324.19
+BB,2026-11-09,5110,Fulfillment & Postage,Direct Costs,-7342.83
+BB,2026-11-09,5120,Payment Processing & Platform Fees,Direct Costs,-2051.01
+BB,2026-11-09,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-11-09,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-11-09,6030,Insurance,Operating Expenses,-72.33
+BB,2026-11-09,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-11-09,6050,Advertising & Lead Generation,Operating Expenses,-2253.42
+BB,2026-11-09,6060,Creator Content & Commissions,Operating Expenses,-2751.11
+BB,2026-11-09,6070,Samples & PR,Operating Expenses,-1800.0
+BB,2026-11-09,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-11-16,4100,Product Sales,Revenue,46213.6
+BB,2026-11-16,4110,Shipping Income,Revenue,2058.7
+BB,2026-11-16,4190,Product Discounts,Revenue,-1696.76
+BB,2026-11-16,4195,Returns & Refunds,Revenue,-1321.96
+BB,2026-11-16,5100,Product COGS,Direct Costs,-10684.71
+BB,2026-11-16,5110,Fulfillment & Postage,Direct Costs,-8369.64
+BB,2026-11-16,5120,Payment Processing & Platform Fees,Direct Costs,-2316.95
+BB,2026-11-16,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-11-16,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-11-16,6030,Insurance,Operating Expenses,-72.33
+BB,2026-11-16,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-11-16,6050,Advertising & Lead Generation,Operating Expenses,-2441.41
+BB,2026-11-16,6060,Creator Content & Commissions,Operating Expenses,-5724.95
+BB,2026-11-16,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-11-23,4100,Product Sales,Revenue,69211.45
+BB,2026-11-23,4110,Shipping Income,Revenue,4069.8
+BB,2026-11-23,4190,Product Discounts,Revenue,-11724.21
+BB,2026-11-23,4195,Returns & Refunds,Revenue,-1125.75
+BB,2026-11-23,5100,Product COGS,Direct Costs,-15929.83
+BB,2026-11-23,5110,Fulfillment & Postage,Direct Costs,-12962.25
+BB,2026-11-23,5120,Payment Processing & Platform Fees,Direct Costs,-3064.54
+BB,2026-11-23,6000,Rent & Occupancy,Operating Expenses,-618.33
+BB,2026-11-23,6010,Salaries & Payroll Taxes,Operating Expenses,-7635.83
+BB,2026-11-23,6030,Insurance,Operating Expenses,-72.33
+BB,2026-11-23,6040,Software & Subscriptions,Operating Expenses,-406.69
+BB,2026-11-23,6050,Advertising & Lead Generation,Operating Expenses,-2334.74
+BB,2026-11-23,6060,Creator Content & Commissions,Operating Expenses,-2633.29
+BB,2026-11-23,6080,Professional Fees,Operating Expenses,-268.33
+BB,2026-11-30,4100,Product Sales,Revenue,12644.6
+BB,2026-11-30,4110,Shipping Income,Revenue,838.95
+BB,2026-11-30,4190,Product Discounts,Revenue,-3058.05
+BB,2026-11-30,4195,Returns & Refunds,Revenue,-167.95
+BB,2026-11-30,5100,Product COGS,Direct Costs,-2888.22
+BB,2026-11-30,5110,Fulfillment & Postage,Direct Costs,-2436.48
+BB,2026-11-30,5120,Payment Processing & Platform Fees,Direct Costs,-499.22
+BB,2026-11-30,6000,Rent & Occupancy,Operating Expenses,-88.33
+BB,2026-11-30,6010,Salaries & Payroll Taxes,Operating Expenses,-1090.83
+BB,2026-11-30,6030,Insurance,Operating Expenses,-10.33
+BB,2026-11-30,6040,Software & Subscriptions,Operating Expenses,-58.1
+BB,2026-11-30,6060,Creator Content & Commissions,Operating Expenses,-204.07
+BB,2026-11-30,6080,Professional Fees,Operating Expenses,-38.33

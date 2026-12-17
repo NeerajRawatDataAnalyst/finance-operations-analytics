@@ -1,0 +1,16 @@
+check_name,failing_rows,status,detail
+01 Invoice arithmetic ties,0,PASS,invoices whose components do not add to the total
+02 Invoice applied + open = total,0,PASS,issued invoices where applied + open balance <> total
+03 Invoice numbers unique,0,PASS,duplicate invoice numbers
+04 GL service revenue = invoiced revenue,0,PASS,sum of 4000-4090 vs sum of invoice revenue ex tax
+05 Payment allocation ties,0,PASS,matched payments where applied + unapplied <> gross
+06 Duplicate export rows excluded from cash,0,PASS,customer receipts in cash flow vs de-duplicated payments
+07 AR aging = balance sheet AR,0,PASS,sum of open invoice balances vs month-end receivable
+08 Balance sheet proof (every month),0,PASS,months out of balance by more than $1
+09 GL accounts mapped,0,PASS,GL rows with unknown account
+10 Weekly P&L = monthly P&L,0,PASS,total of weekly view vs monthly view
+11 GL product sales = order lines,0,PASS,account 4100 vs sum of line_gross
+12 Order arithmetic ties,0,PASS,orders that do not add up
+13 Creator invoice audit ties,0,PASS,creator invoices
+14 Cash roll-forward,0,PASS,entity month-ends where cash does not roll forward
+15 Job-level gross profit = GL,0,PASS,sum of job gross profit vs GL revenue - parts - commission

@@ -1,0 +1,28 @@
+account_code,account_name,pnl_section,pnl_group,sort_order,sign,prorate_weekly,entity_scope
+4000,Service Labor Revenue,Revenue,Revenue,10,1,0,AR
+4010,Service Call Fees,Revenue,Revenue,11,1,0,AR
+4020,Parts Revenue,Revenue,Revenue,12,1,0,AR
+4090,Service Discounts,Revenue,Revenue,13,1,0,AR
+4095,Service Refunds & Credits,Revenue,Revenue,14,1,0,AR
+4100,Product Sales,Revenue,Revenue,20,1,0,BB
+4110,Shipping Income,Revenue,Revenue,21,1,0,BB
+4190,Product Discounts,Revenue,Revenue,22,1,0,BB
+4195,Returns & Refunds,Revenue,Revenue,23,1,0,BB
+5000,Parts Cost,Direct Costs,Direct Costs,30,-1,0,AR
+5010,Technician Commission,Direct Costs,Direct Costs,31,-1,0,AR
+5100,Product COGS,Direct Costs,Direct Costs,40,-1,0,BB
+5105,Inventory Write-offs,Direct Costs,Direct Costs,41,-1,0,BB
+5110,Fulfillment & Postage,Direct Costs,Direct Costs,42,-1,0,BB
+5120,Payment Processing & Platform Fees,Direct Costs,Direct Costs,50,-1,0,ALL
+6000,Rent & Occupancy,Operating Expenses,Occupancy,60,-1,1,ALL
+6010,Salaries & Payroll Taxes,Operating Expenses,People,61,-1,1,ALL
+6020,Vehicles & Fuel,Operating Expenses,Vehicles,62,-1,1,AR
+6030,Insurance,Operating Expenses,Insurance,63,-1,1,ALL
+6040,Software & Subscriptions,Operating Expenses,Software,64,-1,1,ALL
+6050,Advertising & Lead Generation,Operating Expenses,Marketing,65,-1,0,ALL
+6060,Creator Content & Commissions,Operating Expenses,Marketing,66,-1,0,BB
+6070,Samples & PR,Operating Expenses,Marketing,67,-1,0,BB
+6080,Professional Fees,Operating Expenses,Admin,68,-1,1,ALL
+6090,Repairs & One-off Costs,Operating Expenses,One-off,69,-1,0,ALL
+6095,Bad Debt Expense,Operating Expenses,Admin,70,-1,0,AR
+6099,Office Tools & Other,Operating Expenses,Admin,71,-1,0,ALL

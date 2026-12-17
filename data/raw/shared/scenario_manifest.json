@@ -1,0 +1,81 @@
+{
+  "as_of": "2026-11-30",
+  "seed": 20261130,
+  "appliance_repair": {
+    "voided_invoices": 18,
+    "partial_payment_invoices": 397,
+    "double_paid_invoices": 54,
+    "refunded_invoices": 84,
+    "never_paid_invoices_planned": 240,
+    "square_duplicate_export_rows": 52,
+    "unidentified_deposits": 6,
+    "cash_deposit_shortages": 5,
+    "supplier_overbilled_invoice": {
+      "supplier_invoice_no": "S02-20508",
+      "overbilled_amount": 412.6
+    },
+    "supplier_duplicate_payment": {
+      "supplier_invoice_no": "S01-20087",
+      "amount": 1942.5
+    },
+    "technician_overpayment": {
+      "tech_id": "T04",
+      "period_start": "2025-11-03",
+      "amount": 640.0
+    },
+    "duplicate_vendor_charge": {
+      "vendor": "HOUSECALL PRO",
+      "date": "2026-03-06",
+      "amount": 499.0,
+      "reversed": "2026-04-03"
+    },
+    "one_off_expenses": 6,
+    "jobs": 23382
+  },
+  "beauty_brand": {
+    "viral_video": {
+      "video_id": "VID00252",
+      "creator_id": "CR04",
+      "published_date": "2025-08-10",
+      "views": 2400000
+    },
+    "leaked_code": {
+      "creator_id": "CR11",
+      "code": "DEWYDAY15",
+      "from": "2026-07-06"
+    },
+    "orders": 82292,
+    "creator_invoice_issues": [
+      {
+        "creator_invoice_no": "CR03-202503",
+        "issue": "rate_above_contract"
+      },
+      {
+        "creator_invoice_no": "CR05-202511",
+        "issue": "billed_unpublished_video"
+      },
+      {
+        "creator_invoice_no": "CR07-202602",
+        "issue": "commission_on_gross"
+      },
+      {
+        "creator_invoice_no": "CR12-202605-B",
+        "issue": "duplicate_resubmitted"
+      }
+    ],
+    "creator_overdue_invoice": "CR01-202610",
+    "subscription_issues": {
+      "charged_after_cancel": "Later (2 charges after 2025-09-15)",
+      "duplicate_charge": "Klaviyo 2026-08",
+      "unused_seats": "Google Workspace 2, Canva Teams 1",
+      "renewals_next_45_days": [
+        "Canva Teams 2026-12-28",
+        "Notion 2027-01-05"
+      ]
+    },
+    "tpl_overbilling": {
+      "tpl_invoice_no": "3PL-202603",
+      "orders_overbilled": 210
+    }
+  }
+}

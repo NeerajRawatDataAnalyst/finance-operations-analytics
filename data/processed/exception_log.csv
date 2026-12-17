@@ -1,0 +1,716 @@
+exception_id,entity_id,area,exception_type,severity,record_id,txn_date,amount,detail,suggested_action,status
+EX00001,AR,Expenses,Uncategorized expense,Low,E000009,2024-01-05,104.21,'AMZN MKTP US*2K4345' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00002,AR,Customer payments,Duplicate export row,Medium,SQ240115000057,2024-01-15,89.0,Square transaction SQ240115000057 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00003,AR,Customer payments,Refund issued,Low,HCP-10079,2024-01-22,68.04,Square refund on HCP-10079 (Jennifer Hernandez),Confirm credit memo approval,Open
+EX00004,AR,Customer payments,Duplicate customer payment / overpayment,High,P000370,2024-02-06,392.43,Zelle payment on HCP-10408 exceeds open balance by $392.43,Refund customer or hold as credit,Open
+EX00005,AR,Customer payments,Refund issued,Low,HCP-10278,2024-02-09,164.04,Square refund on HCP-10278 (Nancy Rodriguez),Confirm credit memo approval,Open
+EX00006,AR,Receivables,Partial payment - balance open,Medium,HCP-10505,2024-02-13,25.42,Cedar Ridge HOA Services: paid $228.78 of $254.20,Follow up for balance or approve adjustment,Open
+EX00007,AR,Customer payments,Refund issued,Low,HCP-10441,2024-02-16,128.22,Square refund on HCP-10441 (Nancy Roberts),Confirm credit memo approval,Open
+EX00008,AR,Customer payments,Duplicate export row,Medium,SQ240307000404,2024-03-07,706.67,Square transaction SQ240307000404 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00009,AR,Receivables,Partial payment - balance open,Medium,HCP-10778,2024-03-07,8.9,Cedar Ridge HOA Services: paid $80.10 of $89.00,Follow up for balance or approve adjustment,Open
+EX00010,AR,Customer payments,Duplicate customer payment / overpayment,High,P000760,2024-03-10,706.67,Zelle payment on HCP-10790 exceeds open balance by $706.67,Refund customer or hold as credit,Open
+EX00011,AR,Receivables,Partial payment - balance open,Medium,HCP-10829,2024-03-11,28.11,Cedar Ridge HOA Services: paid $253.04 of $281.15,Follow up for balance or approve adjustment,Open
+EX00012,AR,Customer payments,Refund issued,Low,HCP-10664,2024-03-15,115.86,Square refund on HCP-10664 (Amanda Kowalski),Confirm credit memo approval,Open
+EX00013,AR,Customer payments,Refund issued,Low,HCP-10818,2024-03-17,63.08,Square refund on HCP-10818 (Joshua Hernandez),Confirm credit memo approval,Open
+EX00014,AR,Customer payments,Duplicate export row,Medium,SQ240322000501,2024-03-22,251.0,Square transaction SQ240322000501 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00015,AR,Customer payments,Duplicate customer payment / overpayment,High,P001034,2024-04-02,563.89,Zelle payment on HCP-11061 exceeds open balance by $563.89,Refund customer or hold as credit,Open
+EX00016,AR,Customer payments,Duplicate customer payment / overpayment,High,P001166,2024-04-11,460.01,Zelle payment on HCP-11171 exceeds open balance by $460.01,Refund customer or hold as credit,Open
+EX00017,AR,Customer payments,Duplicate export row,Medium,SQ240416000657,2024-04-16,297.38,Square transaction SQ240416000657 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00018,AR,Customer payments,Duplicate export row,Medium,SQ240420000691,2024-04-20,589.48,Square transaction SQ240420000691 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00019,AR,Customer payments,Unmatched receipt,High,P001293,2024-04-20,517.09,Zelle receipt from 'Paul Murphy' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00020,AR,Receivables,Partial payment - balance open,Medium,HCP-11434,2024-04-25,34.39,Cedar Ridge HOA Services: paid $309.50 of $343.89,Follow up for balance or approve adjustment,Open
+EX00021,AR,Receivables,Partial payment - balance open,Medium,HCP-11445,2024-04-26,14.9,Cedar Ridge HOA Services: paid $134.10 of $149.00,Follow up for balance or approve adjustment,Open
+EX00022,AR,Cash handling,Cash deposit shortage,High,P001494,2024-05-07,50.0,"Tech T05 logged $149.00 cash, bank deposit $99.00",Review with technician; record cash short,Open
+EX00023,AR,Expenses,Uncategorized expense,Low,E000203,2024-05-10,120.06,'AMZN MKTP US*2K4336' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00024,AR,Receivables,Partial payment - balance open,Medium,HCP-11736,2024-05-17,27.36,Cedar Ridge HOA Services: paid $246.20 of $273.56,Follow up for balance or approve adjustment,Open
+EX00025,AR,Customer payments,Refund issued,Low,HCP-11613,2024-05-23,44.5,Square refund on HCP-11613 (Daniel Martinez),Confirm credit memo approval,Open
+EX00026,AR,Expenses,Uncategorized expense,Low,E000233,2024-05-31,257.64,'AMZN MKTP US*2K4931' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00027,AR,Receivables,Written off (120-day rule),Low,HCP-10105,2024-05-31,437.86,Kenneth Perez balance written off to bad debt,Confirm write-off approval,Open
+EX00028,AR,Receivables,Written off (120-day rule),Low,HCP-10182,2024-05-31,684.73,Maria Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00029,AR,Receivables,Written off (120-day rule),Low,HCP-10206,2024-05-31,378.09,Nancy Smith balance written off to bad debt,Confirm write-off approval,Open
+EX00030,AR,Receivables,Written off (120-day rule),Low,HCP-10217,2024-05-31,89.0,William Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00031,AR,Receivables,Written off (120-day rule),Low,HCP-10265,2024-05-31,269.79,Maria Ramirez balance written off to bad debt,Confirm write-off approval,Open
+EX00032,AR,Customer payments,Refund issued,Low,HCP-11953,2024-06-03,153.09,Square refund on HCP-11953 (Anthony Anderson),Confirm credit memo approval,Open
+EX00033,AR,Receivables,Partial payment - balance open,Medium,HCP-12053,2024-06-06,56.72,Cedar Ridge HOA Services: paid $510.52 of $567.24,Follow up for balance or approve adjustment,Open
+EX00034,AR,Customer payments,Duplicate customer payment / overpayment,High,P002005,2024-06-10,542.6,Zelle payment on HCP-12017 exceeds open balance by $542.60,Refund customer or hold as credit,Open
+EX00035,AR,Customer payments,Unmatched receipt,Medium,P002069,2024-06-14,180.0,Zelle receipt from 'R Holland' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00036,AR,Customer payments,Unmatched receipt,High,P002126,2024-06-18,275.28,Zelle receipt from 'Raj Davis' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00037,AR,Customer payments,Refund issued,Low,HCP-12151,2024-06-24,324.9,Square refund on HCP-12151 (Carol Ramirez),Confirm credit memo approval,Open
+EX00038,AR,Receivables,Partial payment - balance open,Medium,HCP-12299,2024-06-24,40.32,Cedar Ridge HOA Services: paid $362.87 of $403.19,Follow up for balance or approve adjustment,Open
+EX00039,AR,Receivables,Invoice overdue 60+ days,High,HCP-12347,2024-06-26,89.0,Trinity Residential Mgmt (Property Manager) 887 days outstanding,Escalate collection,Open
+EX00040,AR,Customer payments,Duplicate customer payment / overpayment,High,P002302,2024-06-29,552.8,Zelle payment on HCP-12301 exceeds open balance by $552.80,Refund customer or hold as credit,Open
+EX00041,AR,Receivables,Written off (120-day rule),Low,HCP-10399,2024-06-30,242.68,Lucia Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00042,AR,Receivables,Written off (120-day rule),Low,HCP-10606,2024-06-30,320.97,William White balance written off to bad debt,Confirm write-off approval,Open
+EX00043,AR,Customer payments,Duplicate customer payment / overpayment,High,P002370,2024-07-04,295.6,Zelle payment on HCP-12466 exceeds open balance by $295.60,Refund customer or hold as credit,Open
+EX00044,AR,Expenses,Uncategorized expense,Low,E000291,2024-07-05,239.58,'AMZN MKTP US*2K4512' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00045,AR,Customer payments,Duplicate customer payment / overpayment,High,P002452,2024-07-09,650.19,Zelle payment on HCP-12482 exceeds open balance by $650.19,Refund customer or hold as credit,Open
+EX00046,AR,Customer payments,Duplicate customer payment / overpayment,High,P002471,2024-07-10,425.18,Zelle payment on HCP-12506 exceeds open balance by $425.18,Refund customer or hold as credit,Open
+EX00047,AR,Expenses,Uncategorized expense,Low,E000312,2024-07-12,179.87,'AMZN MKTP US*2K4382' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00048,AR,Expenses,Uncategorized expense,Low,E000324,2024-07-19,225.86,'AMZN MKTP US*2K4991' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00049,AR,Customer payments,Refund issued,Low,HCP-12690,2024-07-23,177.15,Square refund on HCP-12690 (Sarah Adams),Confirm credit memo approval,Open
+EX00050,AR,Customer payments,Refund issued,Low,HCP-12620,2024-07-24,17.8,Square refund on HCP-12620 (Carol Hill),Confirm credit memo approval,Open
+EX00051,AR,Customer payments,Duplicate export row,Medium,SQ240726001407,2024-07-26,603.08,Square transaction SQ240726001407 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00052,AR,Receivables,Partial payment - balance open,Medium,HCP-12883,2024-07-26,45.14,Cedar Ridge HOA Services: paid $406.28 of $451.42,Follow up for balance or approve adjustment,Open
+EX00053,AR,Customer payments,Duplicate customer payment / overpayment,High,P002775,2024-07-28,89.0,Check payment on HCP-12153 exceeds open balance by $89.00,Refund customer or hold as credit,Open
+EX00054,AR,Receivables,Written off (120-day rule),Low,HCP-10772,2024-07-31,263.7,Anthony Thomas balance written off to bad debt,Confirm write-off approval,Open
+EX00055,AR,Receivables,Written off (120-day rule),Low,HCP-10914,2024-07-31,286.68,Michael Sanchez balance written off to bad debt,Confirm write-off approval,Open
+EX00056,AR,Receivables,Written off (120-day rule),Low,HCP-10921,2024-07-31,155.28,Joseph Chen balance written off to bad debt,Confirm write-off approval,Open
+EX00057,AR,Receivables,Written off (120-day rule),Low,HCP-10997,2024-07-31,500.99,Emily Lee balance written off to bad debt,Confirm write-off approval,Open
+EX00058,AR,Receivables,Written off (120-day rule),Low,HCP-11057,2024-07-31,472.99,Carlos Green balance written off to bad debt,Confirm write-off approval,Open
+EX00059,AR,Customer payments,Duplicate customer payment / overpayment,High,P002993,2024-08-08,396.54,Zelle payment on HCP-13051 exceeds open balance by $396.54,Refund customer or hold as credit,Open
+EX00060,AR,Customer payments,Duplicate customer payment / overpayment,High,P003066,2024-08-13,365.51,Zelle payment on HCP-13106 exceeds open balance by $365.51,Refund customer or hold as credit,Open
+EX00061,AR,Customer payments,Refund issued,Low,HCP-12928,2024-08-13,31.15,Square refund on HCP-12928 (Noah Torres),Confirm credit memo approval,Open
+EX00062,AR,Expenses,Uncategorized expense,Low,E000375,2024-08-16,98.94,'AMZN MKTP US*2K4687' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00063,AR,Customer payments,Duplicate customer payment / overpayment,High,P003300,2024-08-25,89.0,Zelle payment on HCP-13359 exceeds open balance by $89.00,Refund customer or hold as credit,Open
+EX00064,AR,Receivables,Partial payment - balance open,Medium,HCP-13483,2024-08-27,8.9,Cedar Ridge HOA Services: paid $80.10 of $89.00,Follow up for balance or approve adjustment,Open
+EX00065,AR,Receivables,Written off (120-day rule),Low,HCP-11134,2024-08-31,873.06,Ava Allen balance written off to bad debt,Confirm write-off approval,Open
+EX00066,AR,Receivables,Written off (120-day rule),Low,HCP-11314,2024-08-31,505.25,Betty Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00067,AR,Receivables,Written off (120-day rule),Low,HCP-11373,2024-08-31,490.65,Ava Roberts balance written off to bad debt,Confirm write-off approval,Open
+EX00068,AR,Receivables,Written off (120-day rule),Low,HCP-11456,2024-08-31,470.17,Amara Kowalski balance written off to bad debt,Confirm write-off approval,Open
+EX00069,AR,Receivables,Written off (120-day rule),Low,HCP-11497,2024-08-31,89.0,Patricia Carter balance written off to bad debt,Confirm write-off approval,Open
+EX00070,AR,Receivables,Written off (120-day rule),Low,HCP-11522,2024-08-31,89.0,William Smith balance written off to bad debt,Confirm write-off approval,Open
+EX00071,AR,Customer payments,Refund issued,Low,HCP-13485,2024-09-01,408.51,Square refund on HCP-13485 (Sarah Campbell),Confirm credit memo approval,Open
+EX00072,AR,Receivables,Partial payment - balance open,Medium,HCP-13660,2024-09-09,8.9,Cedar Ridge HOA Services: paid $80.10 of $89.00,Follow up for balance or approve adjustment,Open
+EX00073,AR,Customer payments,Duplicate customer payment / overpayment,High,P003604,2024-09-12,149.0,Zelle payment on HCP-13653 exceeds open balance by $149.00,Refund customer or hold as credit,Open
+EX00074,AR,Receivables,Partial payment - balance open,Medium,HCP-13835,2024-09-18,35.16,Cedar Ridge HOA Services: paid $316.43 of $351.59,Follow up for balance or approve adjustment,Open
+EX00075,AR,Customer payments,Duplicate customer payment / overpayment,High,P003743,2024-09-22,470.62,Zelle payment on HCP-13816 exceeds open balance by $470.62,Refund customer or hold as credit,Open
+EX00076,AR,Customer payments,Duplicate export row,Medium,SQ240923001900,2024-09-23,149.0,Square transaction SQ240923001900 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00077,AR,Customer payments,Duplicate customer payment / overpayment,High,P003803,2024-09-25,272.69,Zelle payment on HCP-13899 exceeds open balance by $272.69,Refund customer or hold as credit,Open
+EX00078,AR,Receivables,Written off (120-day rule),Low,HCP-11549,2024-09-30,419.0,Linda Hill balance written off to bad debt,Confirm write-off approval,Open
+EX00079,AR,Receivables,Written off (120-day rule),Low,HCP-11636,2024-09-30,239.31,William Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00080,AR,Receivables,Written off (120-day rule),Low,HCP-11712,2024-09-30,275.28,Ava Davis balance written off to bad debt,Confirm write-off approval,Open
+EX00081,AR,Receivables,Written off (120-day rule),Low,HCP-11956,2024-09-30,149.0,Daniel Hernandez balance written off to bad debt,Confirm write-off approval,Open
+EX00082,AR,Customer payments,Refund issued,Low,HCP-14025,2024-10-17,17.8,Square refund on HCP-14025 (Charles Adams),Confirm credit memo approval,Open
+EX00083,AR,Customer payments,Refund issued,Low,HCP-14273,2024-10-17,17.8,Square refund on HCP-14273 (Lucia Torres),Confirm credit memo approval,Open
+EX00084,AR,Customer payments,Duplicate export row,Medium,SQ241018002140,2024-10-18,357.28,Square transaction SQ241018002140 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00085,AR,Customer payments,Refund issued,Low,HCP-14166,2024-10-20,670.32,Square refund on HCP-14166 (Grace Baker),Confirm credit memo approval,Open
+EX00086,AR,Receivables,Partial payment - balance open,Medium,HCP-14443,2024-10-22,8.9,Cedar Ridge HOA Services: paid $80.10 of $89.00,Follow up for balance or approve adjustment,Open
+EX00087,AR,Customer payments,Duplicate customer payment / overpayment,High,P004321,2024-10-23,261.14,Zelle payment on HCP-14451 exceeds open balance by $261.14,Refund customer or hold as credit,Open
+EX00088,AR,Customer payments,Refund issued,Low,HCP-14087,2024-10-23,89.0,Square refund on HCP-14087 (Mark Campbell),Confirm credit memo approval,Open
+EX00089,AR,Receivables,Partial payment - balance open,Medium,HCP-14471,2024-10-23,8.9,Cedar Ridge HOA Services: paid $80.10 of $89.00,Follow up for balance or approve adjustment,Open
+EX00090,AR,Expenses,Uncategorized expense,Low,E000510,2024-10-25,93.74,'AMZN MKTP US*2K4439' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00091,AR,Receivables,Written off (120-day rule),Low,HCP-12116,2024-10-31,549.66,Michelle Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00092,AR,Receivables,Written off (120-day rule),Low,HCP-12160,2024-10-31,431.41,Jennifer Lewis balance written off to bad debt,Confirm write-off approval,Open
+EX00093,AR,Receivables,Written off (120-day rule),Low,HCP-12167,2024-10-31,287.26,William Chen balance written off to bad debt,Confirm write-off approval,Open
+EX00094,AR,Receivables,Written off (120-day rule),Low,HCP-12324,2024-10-31,195.04,Lisa Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00095,AR,Receivables,Written off (120-day rule),Low,HCP-12415,2024-10-31,256.74,William Green balance written off to bad debt,Confirm write-off approval,Open
+EX00096,AR,Receivables,Written off (120-day rule),Low,HCP-12452,2024-10-31,280.83,Olivia Johnson balance written off to bad debt,Confirm write-off approval,Open
+EX00097,AR,Customer payments,Refund issued,Low,HCP-14588,2024-11-01,274.91,Square refund on HCP-14588 (Karen Lopez),Confirm credit memo approval,Open
+EX00098,AR,Customer payments,Refund issued,Low,HCP-14446,2024-11-04,169.87,Square refund on HCP-14446 (Joshua Ramirez),Confirm credit memo approval,Open
+EX00099,AR,Receivables,Partial payment - balance open,Medium,HCP-14741,2024-11-07,53.77,Cedar Ridge HOA Services: paid $483.89 of $537.66,Follow up for balance or approve adjustment,Open
+EX00100,AR,Expenses,Uncategorized expense,Low,E000582,2024-11-29,30.39,'AMZN MKTP US*2K4415' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00101,AR,Receivables,Partial payment - balance open,Medium,HCP-15187,2024-11-29,25.21,Cedar Ridge HOA Services: paid $226.91 of $252.12,Follow up for balance or approve adjustment,Open
+EX00102,AR,Receivables,Written off (120-day rule),Low,HCP-12514,2024-11-30,366.43,Omar Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00103,AR,Receivables,Written off (120-day rule),Low,HCP-12686,2024-11-30,232.09,Joseph Hill balance written off to bad debt,Confirm write-off approval,Open
+EX00104,AR,Receivables,Written off (120-day rule),Low,HCP-12695,2024-11-30,556.24,Robert Rivera balance written off to bad debt,Confirm write-off approval,Open
+EX00105,AR,Receivables,Written off (120-day rule),Low,HCP-12760,2024-11-30,416.9,Wei Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00106,AR,Receivables,Written off (120-day rule),Low,HCP-12763,2024-11-30,498.79,Thomas Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00107,AR,Customer payments,Duplicate customer payment / overpayment,High,P005065,2024-12-01,89.0,Zelle payment on HCP-15135 exceeds open balance by $89.00,Refund customer or hold as credit,Open
+EX00108,AR,Customer payments,Refund issued,Low,HCP-15184,2024-12-02,52.15,Square refund on HCP-15184 (Carlos Young),Confirm credit memo approval,Open
+EX00109,AR,Customer payments,Duplicate export row,Medium,SQ241204002550,2024-12-04,551.46,Square transaction SQ241204002550 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00110,AR,Customer payments,Duplicate export row,Medium,SQ241223002701,2024-12-23,284.43,Square transaction SQ241223002701 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00111,AR,Customer payments,Refund issued,Low,HCP-15333,2024-12-23,31.15,Square refund on HCP-15333 (Hiro Miller),Confirm credit memo approval,Open
+EX00112,AR,Receivables,Partial payment - balance open,Medium,HCP-15617,2024-12-23,25.61,Cedar Ridge HOA Services: paid $230.48 of $256.09,Follow up for balance or approve adjustment,Open
+EX00113,AR,Customer payments,Refund issued,Low,HCP-15529,2024-12-30,338.51,Square refund on HCP-15529 (Anthony Young),Confirm credit memo approval,Open
+EX00114,AR,Operations,High callback rate,Medium,T07 2024Q4,2024-12-31,0.0,T07: 15 warranty callbacks on 230 jobs (6.5%) in 2024Q4,Coaching / ride-along review,Open
+EX00115,AR,Receivables,Written off (120-day rule),Low,HCP-13024,2024-12-31,234.86,Mei Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00116,AR,Receivables,Written off (120-day rule),Low,HCP-13214,2024-12-31,225.26,Anthony Patel balance written off to bad debt,Confirm write-off approval,Open
+EX00117,AR,Receivables,Written off (120-day rule),Low,HCP-13417,2024-12-31,696.59,Joseph Allen balance written off to bad debt,Confirm write-off approval,Open
+EX00118,AR,Receivables,Written off (120-day rule),Low,HCP-13488,2024-12-31,290.01,William Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00119,AR,Customer payments,Unmatched receipt,High,P005796,2025-01-14,423.57,Zelle receipt from 'Anita Martinez' memo 'appliance repair' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00120,AR,Expenses,Uncategorized expense,Low,E000691,2025-01-24,229.74,'AMZN MKTP US*2K4978' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00121,AR,Receivables,Written off (120-day rule),Low,HCP-13741,2025-01-31,35.6,Tunde Rodriguez balance written off to bad debt,Confirm write-off approval,Open
+EX00122,AR,Receivables,Written off (120-day rule),Low,HCP-13749,2025-01-31,440.29,Brian Smith balance written off to bad debt,Confirm write-off approval,Open
+EX00123,AR,Receivables,Written off (120-day rule),Low,HCP-13780,2025-01-31,464.71,Kevin Rodriguez balance written off to bad debt,Confirm write-off approval,Open
+EX00124,AR,Receivables,Written off (120-day rule),Low,HCP-13782,2025-01-31,443.74,Steven White balance written off to bad debt,Confirm write-off approval,Open
+EX00125,AR,Receivables,Written off (120-day rule),Low,HCP-13783,2025-01-31,313.41,Ashley Hill balance written off to bad debt,Confirm write-off approval,Open
+EX00126,AR,Receivables,Written off (120-day rule),Low,HCP-13789,2025-01-31,568.22,Andrew Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00127,AR,Receivables,Written off (120-day rule),Low,HCP-13865,2025-01-31,404.36,Emily Clark balance written off to bad debt,Confirm write-off approval,Open
+EX00128,AR,Receivables,Written off (120-day rule),Low,HCP-13868,2025-01-31,590.02,Maria Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00129,AR,Receivables,Written off (120-day rule),Low,HCP-14075,2025-01-31,735.91,William Lewis balance written off to bad debt,Confirm write-off approval,Open
+EX00130,AR,Receivables,Written off (120-day rule),Low,HCP-14078,2025-01-31,364.87,Ashley Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00131,AR,Customer payments,Unmatched receipt,High,P006132,2025-02-03,260.0,Zelle receipt from 'Unknown Sender' memo 'thanks' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00132,AR,Customer payments,Duplicate customer payment / overpayment,High,P006233,2025-02-09,320.13,Zelle payment on HCP-16400 exceeds open balance by $320.13,Refund customer or hold as credit,Open
+EX00133,AR,Customer payments,Duplicate customer payment / overpayment,High,P006234,2025-02-10,89.0,Check payment on HCP-15705 exceeds open balance by $89.00,Refund customer or hold as credit,Open
+EX00134,AR,Receivables,Partial payment - balance open,Medium,HCP-16426,2025-02-10,8.9,Cedar Ridge HOA Services: paid $80.10 of $89.00,Follow up for balance or approve adjustment,Open
+EX00135,AR,Customer payments,Duplicate export row,Medium,SQ250211003063,2025-02-11,541.37,Square transaction SQ250211003063 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00136,AR,Receivables,Partial payment - balance open,Medium,HCP-16495,2025-02-14,34.58,Cedar Ridge HOA Services: paid $311.25 of $345.83,Follow up for balance or approve adjustment,Open
+EX00137,AR,Customer payments,Refund issued,Low,HCP-16320,2025-02-24,61.88,Square refund on HCP-16320 (Susan Martinez),Confirm credit memo approval,Open
+EX00138,AR,Customer payments,Refund issued,Low,HCP-16528,2025-02-28,102.58,Square refund on HCP-16528 (Liam Davis),Confirm credit memo approval,Open
+EX00139,AR,Receivables,Written off (120-day rule),Low,HCP-14104,2025-02-28,718.73,Ashley Campbell balance written off to bad debt,Confirm write-off approval,Open
+EX00140,AR,Receivables,Written off (120-day rule),Low,HCP-14157,2025-02-28,89.0,Amanda Robinson balance written off to bad debt,Confirm write-off approval,Open
+EX00141,AR,Receivables,Written off (120-day rule),Low,HCP-14234,2025-02-28,149.0,Donna Clark balance written off to bad debt,Confirm write-off approval,Open
+EX00142,AR,Receivables,Written off (120-day rule),Low,HCP-14337,2025-02-28,428.49,Amanda Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00143,AR,Receivables,Written off (120-day rule),Low,HCP-14351,2025-02-28,416.78,Richard Young balance written off to bad debt,Confirm write-off approval,Open
+EX00144,AR,Receivables,Written off (120-day rule),Low,HCP-14468,2025-02-28,474.51,Thomas Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00145,AR,Receivables,Written off (120-day rule),Low,HCP-14473,2025-02-28,1061.17,Elizabeth Mitchell balance written off to bad debt,Confirm write-off approval,Open
+EX00146,AR,Receivables,Written off (120-day rule),Low,HCP-14516,2025-02-28,461.14,James King balance written off to bad debt,Confirm write-off approval,Open
+EX00147,AR,Receivables,Written off (120-day rule),Low,HCP-14580,2025-02-28,195.18,Amara Roberts balance written off to bad debt,Confirm write-off approval,Open
+EX00148,AR,Receivables,Written off (120-day rule),Low,HCP-14590,2025-02-28,89.0,Grace Mitchell balance written off to bad debt,Confirm write-off approval,Open
+EX00149,AR,Receivables,Written off (120-day rule),Low,HCP-14611,2025-02-28,208.65,Brian Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00150,AR,Receivables,Written off (120-day rule),Low,HCP-14625,2025-02-28,89.0,Kevin Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00151,AR,Customer payments,Refund issued,Low,HCP-16758,2025-03-03,89.0,Square refund on HCP-16758 (Karen Patel),Confirm credit memo approval,Open
+EX00152,AR,Receivables,Partial payment - balance open,Medium,HCP-16970,2025-03-12,43.42,Cedar Ridge HOA Services: paid $390.80 of $434.22,Follow up for balance or approve adjustment,Open
+EX00153,AR,Receivables,Partial payment - balance open,Medium,HCP-16999,2025-03-14,65.4,Cedar Ridge HOA Services: paid $588.57 of $653.97,Follow up for balance or approve adjustment,Open
+EX00154,AR,Receivables,Partial payment - balance open,Medium,HCP-17005,2025-03-14,52.01,Cedar Ridge HOA Services: paid $468.14 of $520.15,Follow up for balance or approve adjustment,Open
+EX00155,AR,Customer payments,Refund issued,Low,HCP-16856,2025-03-15,294.98,Square refund on HCP-16856 (Wei Campbell),Confirm credit memo approval,Open
+EX00156,AR,Receivables,Invoice overdue 60+ days,High,HCP-17049,2025-03-17,89.0,Bluebonnet Living (Property Manager) 623 days outstanding,Escalate collection,Open
+EX00157,AR,Customer payments,Unmatched receipt,Medium,P006914,2025-03-19,89.0,Zelle receipt from 'Donna Ramirez' memo 'appliance repair' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00158,AR,Customer payments,Duplicate export row,Medium,SQ250320003358,2025-03-20,886.49,Square transaction SQ250320003358 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00159,AR,Customer payments,Refund issued,Low,HCP-16964,2025-03-20,128.4,Square refund on HCP-16964 (Ava Flores),Confirm credit memo approval,Open
+EX00160,AR,Receivables,Partial payment - balance open,Medium,HCP-17206,2025-03-26,27.58,Cedar Ridge HOA Services: paid $248.20 of $275.78,Follow up for balance or approve adjustment,Open
+EX00161,AR,Customer payments,Duplicate customer payment / overpayment,High,P007105,2025-03-30,254.39,Zelle payment on HCP-17197 exceeds open balance by $254.39,Refund customer or hold as credit,Open
+EX00162,AR,Customer payments,Refund issued,Low,HCP-17026,2025-03-31,279.91,Square refund on HCP-17026 (Sarah Thomas),Confirm credit memo approval,Open
+EX00163,AR,Receivables,Written off (120-day rule),Low,HCP-14681,2025-03-31,89.0,Richard Jackson balance written off to bad debt,Confirm write-off approval,Open
+EX00164,AR,Receivables,Written off (120-day rule),Low,HCP-14695,2025-03-31,89.0,Mateo Lewis balance written off to bad debt,Confirm write-off approval,Open
+EX00165,AR,Receivables,Written off (120-day rule),Low,HCP-14707,2025-03-31,101.42,Elizabeth Wright balance written off to bad debt,Confirm write-off approval,Open
+EX00166,AR,Receivables,Written off (120-day rule),Low,HCP-14788,2025-03-31,557.07,Carlos Brown balance written off to bad debt,Confirm write-off approval,Open
+EX00167,AR,Receivables,Written off (120-day rule),Low,HCP-14939,2025-03-31,430.01,Tunde Haddad balance written off to bad debt,Confirm write-off approval,Open
+EX00168,AR,Receivables,Written off (120-day rule),Low,HCP-14995,2025-03-31,612.7,Mateo Moore balance written off to bad debt,Confirm write-off approval,Open
+EX00169,AR,Receivables,Written off (120-day rule),Low,HCP-15019,2025-03-31,149.0,Andrew Sanchez balance written off to bad debt,Confirm write-off approval,Open
+EX00170,AR,Receivables,Written off (120-day rule),Low,HCP-15060,2025-03-31,294.82,Yuki Okafor balance written off to bad debt,Confirm write-off approval,Open
+EX00171,AR,Receivables,Written off (120-day rule),Low,HCP-15071,2025-03-31,204.59,Fatima Kowalski balance written off to bad debt,Confirm write-off approval,Open
+EX00172,AR,Receivables,Written off (120-day rule),Low,HCP-15167,2025-03-31,253.86,Grace Ramirez balance written off to bad debt,Confirm write-off approval,Open
+EX00173,AR,Customer payments,Duplicate export row,Medium,SQ250401003450,2025-04-01,540.69,Square transaction SQ250401003450 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00174,AR,Customer payments,Refund issued,Low,HCP-17110,2025-04-04,177.3,Square refund on HCP-17110 (Mark Rodriguez),Confirm credit memo approval,Open
+EX00175,AR,Customer payments,Refund issued,Low,HCP-17221,2025-04-04,135.34,Square refund on HCP-17221 (Linda Sanchez),Confirm credit memo approval,Open
+EX00176,AR,Customer payments,Refund issued,Low,HCP-17073,2025-04-05,87.35,Square refund on HCP-17073 (Lucia Gonzalez),Confirm credit memo approval,Open
+EX00177,AR,Customer payments,Duplicate export row,Medium,SQ250408003503,2025-04-08,149.0,Square transaction SQ250408003503 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00178,AR,Customer payments,Refund issued,Low,HCP-17222,2025-04-15,89.0,Square refund on HCP-17222 (Amara Hernandez),Confirm credit memo approval,Open
+EX00179,AR,Receivables,Partial payment - balance open,Medium,HCP-17567,2025-04-16,39.62,Cedar Ridge HOA Services: paid $356.59 of $396.21,Follow up for balance or approve adjustment,Open
+EX00180,AR,Receivables,Partial payment - balance open,Medium,HCP-17570,2025-04-16,43.04,Cedar Ridge HOA Services: paid $387.39 of $430.43,Follow up for balance or approve adjustment,Open
+EX00181,AR,Customer payments,Duplicate export row,Medium,SQ250425003645,2025-04-25,393.33,Square transaction SQ250425003645 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00182,AR,Customer payments,Duplicate export row,Medium,SQ250428003668,2025-04-28,149.0,Square transaction SQ250428003668 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00183,AR,Receivables,Partial payment - balance open,Medium,HCP-17801,2025-04-28,14.9,Cedar Ridge HOA Services: paid $134.10 of $149.00,Follow up for balance or approve adjustment,Open
+EX00184,AR,Receivables,Partial payment - balance open,Medium,HCP-17819,2025-04-29,47.2,Cedar Ridge HOA Services: paid $424.76 of $471.96,Follow up for balance or approve adjustment,Open
+EX00185,AR,Receivables,Written off (120-day rule),Low,HCP-15292,2025-04-30,389.49,Omar Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00186,AR,Receivables,Written off (120-day rule),Low,HCP-15293,2025-04-30,469.44,Carol Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00187,AR,Receivables,Written off (120-day rule),Low,HCP-15356,2025-04-30,365.59,Liam Martinez balance written off to bad debt,Confirm write-off approval,Open
+EX00188,AR,Receivables,Written off (120-day rule),Low,HCP-15465,2025-04-30,512.94,Linda Walker balance written off to bad debt,Confirm write-off approval,Open
+EX00189,AR,Receivables,Written off (120-day rule),Low,HCP-15499,2025-04-30,343.91,Michelle Martinez balance written off to bad debt,Confirm write-off approval,Open
+EX00190,AR,Receivables,Written off (120-day rule),Low,HCP-15597,2025-04-30,89.0,Steven Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00191,AR,Receivables,Written off (120-day rule),Low,HCP-15630,2025-04-30,518.34,Linda Roberts balance written off to bad debt,Confirm write-off approval,Open
+EX00192,AR,Receivables,Written off (120-day rule),Low,HCP-15728,2025-04-30,332.2,Thomas Williams balance written off to bad debt,Confirm write-off approval,Open
+EX00193,AR,Receivables,Written off (120-day rule),Low,HCP-15742,2025-04-30,872.75,Lisa King balance written off to bad debt,Confirm write-off approval,Open
+EX00194,AR,Customer payments,Duplicate export row,Medium,SQ250502003712,2025-05-02,330.38,Square transaction SQ250502003712 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00195,AR,Customer payments,Duplicate export row,Medium,SQ250509003773,2025-05-09,198.98,Square transaction SQ250509003773 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00196,AR,Expenses,Uncategorized expense,Low,E000892,2025-05-09,225.39,'AMZN MKTP US*2K4578' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00197,AR,Customer payments,Duplicate export row,Medium,SQ250512003792,2025-05-12,617.37,Square transaction SQ250512003792 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00198,AR,Customer payments,Duplicate customer payment / overpayment,High,P007878,2025-05-12,350.94,Zelle payment on HCP-18048 exceeds open balance by $350.94,Refund customer or hold as credit,Open
+EX00199,AR,Customer payments,Refund issued,Low,HCP-17980,2025-05-13,288.81,Square refund on HCP-17980 (Susan Robinson),Confirm credit memo approval,Open
+EX00200,AR,Customer payments,Duplicate export row,Medium,SQ250515003791,2025-05-15,587.64,Square transaction SQ250515003791 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00201,AR,Customer payments,Duplicate customer payment / overpayment,High,P008016,2025-05-19,299.28,Zelle payment on HCP-18139 exceeds open balance by $299.28,Refund customer or hold as credit,Open
+EX00202,AR,Customer payments,Duplicate export row,Medium,SQ250524003835,2025-05-24,149.0,Square transaction SQ250524003835 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00203,AR,Receivables,Partial payment - balance open,Medium,HCP-18368,2025-05-26,51.43,Cedar Ridge HOA Services: paid $462.83 of $514.26,Follow up for balance or approve adjustment,Open
+EX00204,AR,Customer payments,Duplicate customer payment / overpayment,High,P008261,2025-05-30,385.54,Zelle payment on HCP-18388 exceeds open balance by $385.54,Refund customer or hold as credit,Open
+EX00205,AR,Expenses,Uncategorized expense,Low,E000940,2025-05-30,135.07,'AMZN MKTP US*2K4468' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00206,AR,Receivables,Written off (120-day rule),Low,HCP-15803,2025-05-31,149.0,Amara Johnson balance written off to bad debt,Confirm write-off approval,Open
+EX00207,AR,Receivables,Written off (120-day rule),Low,HCP-16025,2025-05-31,89.0,Mei Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00208,AR,Receivables,Written off (120-day rule),Low,HCP-16154,2025-05-31,161.55,James Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00209,AR,Customer payments,Duplicate customer payment / overpayment,High,P008412,2025-06-06,99.0,Zelle payment on HCP-18546 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00210,AR,Customer payments,Duplicate customer payment / overpayment,High,P008434,2025-06-08,322.52,Zelle payment on HCP-18582 exceeds open balance by $322.52,Refund customer or hold as credit,Open
+EX00211,AR,Expenses,High-value expense,Medium,E000963,2025-06-09,18500.0,"'DFW BUILDOUT CONTRACTORS FRISCO SHOP' $18,500.00 is 5.8x the typical 6090 transaction",Confirm approval and coding,Open
+EX00212,AR,Customer payments,Unmatched receipt,Medium,P008563,2025-06-13,249.09,Zelle receipt from 'Jennifer Lee' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00213,AR,Customer payments,Refund issued,Low,HCP-18872,2025-06-26,336.2,Square refund on HCP-18872 (Sofia Murphy),Confirm credit memo approval,Open
+EX00214,AR,Expenses,Uncategorized expense,Low,E000998,2025-06-27,210.86,'AMZN MKTP US*2K4287' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00215,AR,Cash handling,Cash deposit shortage,High,P008809,2025-06-28,20.0,"Tech T03 logged $662.46 cash, bank deposit $642.46",Review with technician; record cash short,Open
+EX00216,AR,Operations,High callback rate,Medium,T07 2025Q2,2025-06-30,0.0,T07: 15 warranty callbacks on 240 jobs (6.2%) in 2025Q2,Coaching / ride-along review,Open
+EX00217,AR,Receivables,Written off (120-day rule),Low,HCP-16323,2025-06-30,94.11,Omar Williams balance written off to bad debt,Confirm write-off approval,Open
+EX00218,AR,Receivables,Written off (120-day rule),Low,HCP-16475,2025-06-30,35.6,Olivia Brown balance written off to bad debt,Confirm write-off approval,Open
+EX00219,AR,Receivables,Written off (120-day rule),Low,HCP-16538,2025-06-30,187.1,Robert Murphy balance written off to bad debt,Confirm write-off approval,Open
+EX00220,AR,Receivables,Written off (120-day rule),Low,HCP-16555,2025-06-30,471.05,Grace Campbell balance written off to bad debt,Confirm write-off approval,Open
+EX00221,AR,Receivables,Written off (120-day rule),Low,HCP-16741,2025-06-30,35.6,Hiro Williams balance written off to bad debt,Confirm write-off approval,Open
+EX00222,AR,Customer payments,Duplicate export row,Medium,SQ250702004296,2025-07-02,322.34,Square transaction SQ250702004296 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00223,AR,Receivables,Partial payment - balance open,Medium,HCP-19206,2025-07-03,14.9,Cedar Ridge HOA Services: paid $134.10 of $149.00,Follow up for balance or approve adjustment,Open
+EX00224,AR,Customer payments,Unmatched receipt,High,P009144,2025-07-11,371.03,Zelle receipt from 'Nancy Tanaka' memo 'appliance repair' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00225,AR,Customer payments,Duplicate export row,Medium,SQ250715004418,2025-07-15,398.53,Square transaction SQ250715004418 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00226,AR,Customer payments,Refund issued,Low,HCP-19007,2025-07-15,307.99,Square refund on HCP-19007 (Daniel Moore),Confirm credit memo approval,Open
+EX00227,AR,Customer payments,Duplicate customer payment / overpayment,High,P009283,2025-07-17,430.58,Zelle payment on HCP-19435 exceeds open balance by $430.58,Refund customer or hold as credit,Open
+EX00228,AR,Customer payments,Refund issued,Low,HCP-19213,2025-07-17,49.5,Square refund on HCP-19213 (Ava Scott),Confirm credit memo approval,Open
+EX00229,AR,Expenses,Uncategorized expense,Low,E001043,2025-07-18,102.53,'AMZN MKTP US*2K4661' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00230,AR,Customer payments,Refund issued,Low,HCP-19326,2025-07-21,415.51,Square refund on HCP-19326 (Matthew Walker),Confirm credit memo approval,Open
+EX00231,AR,Expenses,Uncategorized expense,Low,E001062,2025-07-25,222.19,'AMZN MKTP US*2K4725' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00232,AR,Customer payments,Refund issued,Low,HCP-19314,2025-07-27,49.5,Square refund on HCP-19314 (Fatima Smith),Confirm credit memo approval,Open
+EX00233,AR,Customer payments,Duplicate export row,Medium,SQ250728004569,2025-07-28,252.83,Square transaction SQ250728004569 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00234,AR,Customer payments,Duplicate customer payment / overpayment,High,P009527,2025-07-28,99.0,Check payment on HCP-18745 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00235,AR,Customer payments,Refund issued,Low,HCP-19471,2025-07-29,125.3,Square refund on HCP-19471 (Matthew Lopez),Confirm credit memo approval,Open
+EX00236,AR,Receivables,Partial payment - balance open,Medium,HCP-19920,2025-07-31,37.19,Cedar Ridge HOA Services: paid $334.69 of $371.88,Follow up for balance or approve adjustment,Open
+EX00237,AR,Receivables,Written off (120-day rule),Low,HCP-16826,2025-07-31,656.01,Michael Lee balance written off to bad debt,Confirm write-off approval,Open
+EX00238,AR,Receivables,Written off (120-day rule),Low,HCP-16843,2025-07-31,475.11,Anita Flores balance written off to bad debt,Confirm write-off approval,Open
+EX00239,AR,Receivables,Written off (120-day rule),Low,HCP-16892,2025-07-31,494.89,Maria Rivera balance written off to bad debt,Confirm write-off approval,Open
+EX00240,AR,Receivables,Written off (120-day rule),Low,HCP-16899,2025-07-31,226.77,Fatima Ramirez balance written off to bad debt,Confirm write-off approval,Open
+EX00241,AR,Receivables,Written off (120-day rule),Low,HCP-16990,2025-07-31,26.7,Noah Lewis balance written off to bad debt,Confirm write-off approval,Open
+EX00242,AR,Receivables,Written off (120-day rule),Low,HCP-17022,2025-07-31,350.48,Joshua Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00243,AR,Receivables,Written off (120-day rule),Low,HCP-17124,2025-07-31,491.37,Brian Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00244,AR,Receivables,Written off (120-day rule),Low,HCP-17180,2025-07-31,422.04,Andrew Carter balance written off to bad debt,Confirm write-off approval,Open
+EX00245,AR,Receivables,Written off (120-day rule),Low,HCP-17225,2025-07-31,307.88,Kevin Hill balance written off to bad debt,Confirm write-off approval,Open
+EX00246,AR,Receivables,Written off (120-day rule),Low,HCP-17230,2025-07-31,379.57,David Hill balance written off to bad debt,Confirm write-off approval,Open
+EX00247,AR,Receivables,Written off (120-day rule),Low,HCP-17335,2025-07-31,29.7,Mateo Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00248,AR,Customer payments,Duplicate export row,Medium,SQ250801004620,2025-08-01,643.82,Square transaction SQ250801004620 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00249,AR,Customer payments,Unmatched receipt,Medium,P009724,2025-08-04,238.69,Zelle receipt from 'Joshua Clark' memo 'fridge repair thanks' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00250,AR,Customer payments,Refund issued,Low,HCP-19537,2025-08-05,134.02,Square refund on HCP-19537 (Raj Campbell),Confirm credit memo approval,Open
+EX00251,AR,Customer payments,Refund issued,Low,HCP-19607,2025-08-08,338.11,Square refund on HCP-19607 (Mark Johnson),Confirm credit memo approval,Open
+EX00252,AR,Expenses,High-value expense,Medium,E001106,2025-08-12,4800.0,"'AAMCO TRANSMISSION #208' $4,800.00 is 28.9x the typical 6020 transaction",Confirm approval and coding,Open
+EX00253,AR,Receivables,Partial payment - balance open,Medium,HCP-20204,2025-08-12,41.64,Cedar Ridge HOA Services: paid $374.76 of $416.40,Follow up for balance or approve adjustment,Open
+EX00254,AR,Customer payments,Duplicate customer payment / overpayment,High,P009971,2025-08-13,443.84,Zelle payment on HCP-20217 exceeds open balance by $443.84,Refund customer or hold as credit,Open
+EX00255,AR,Customer payments,Refund issued,Low,HCP-19791,2025-08-15,334.32,Square refund on HCP-19791 (Mark Thompson),Confirm credit memo approval,Open
+EX00256,AR,Customer payments,Refund issued,Low,HCP-20218,2025-08-20,254.26,Square refund on HCP-20218 (Robert Haddad),Confirm credit memo approval,Open
+EX00257,AR,Customer payments,Refund issued,Low,HCP-20227,2025-08-22,84.56,Square refund on HCP-20227 (Hiro White),Confirm credit memo approval,Open
+EX00258,AR,Receivables,Partial payment - balance open,Medium,HCP-20507,2025-08-25,51.57,Cedar Ridge HOA Services: paid $464.12 of $515.69,Follow up for balance or approve adjustment,Open
+EX00259,AR,Receivables,Written off (120-day rule),Low,HCP-17356,2025-08-31,591.83,Donna Lopez balance written off to bad debt,Confirm write-off approval,Open
+EX00260,AR,Receivables,Written off (120-day rule),Low,HCP-17519,2025-08-31,302.71,Carlos Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00261,AR,Receivables,Written off (120-day rule),Low,HCP-17548,2025-08-31,29.7,Ashley White balance written off to bad debt,Confirm write-off approval,Open
+EX00262,AR,Receivables,Written off (120-day rule),Low,HCP-17592,2025-08-31,390.44,Omar Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00263,AR,Receivables,Written off (120-day rule),Low,HCP-17674,2025-08-31,434.13,Donna Hall balance written off to bad debt,Confirm write-off approval,Open
+EX00264,AR,Receivables,Written off (120-day rule),Low,HCP-17811,2025-08-31,374.33,Jennifer Lopez balance written off to bad debt,Confirm write-off approval,Open
+EX00265,AR,Receivables,Partial payment - balance open,Medium,HCP-20737,2025-09-02,86.43,Cedar Ridge HOA Services: paid $777.90 of $864.33,Follow up for balance or approve adjustment,Open
+EX00266,AR,Customer payments,Duplicate customer payment / overpayment,High,P010597,2025-09-07,99.0,Zelle payment on HCP-20811 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00267,AR,Customer payments,Unmatched receipt,Medium,P010651,2025-09-09,237.5,Zelle receipt from 'Patricia Garcia' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00268,AR,Customer payments,Duplicate customer payment / overpayment,High,P010680,2025-09-10,334.55,Zelle payment on HCP-20856 exceeds open balance by $334.55,Refund customer or hold as credit,Open
+EX00269,AR,Customer payments,Refund issued,Low,HCP-20756,2025-09-13,49.5,Square refund on HCP-20756 (Donna Scott),Confirm credit memo approval,Open
+EX00270,AR,Customer payments,Unmatched receipt,High,P010911,2025-09-19,265.15,Zelle receipt from 'Mark Martin' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00271,AR,Customer payments,Duplicate customer payment / overpayment,High,P010937,2025-09-21,273.39,Zelle payment on HCP-21189 exceeds open balance by $273.39,Refund customer or hold as credit,Open
+EX00272,AR,Customer payments,Unmatched receipt,Medium,P010960,2025-09-22,95.0,Zelle receipt from 'Acct 4471' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00273,AR,Receivables,Partial payment - balance open,Medium,HCP-21229,2025-09-22,41.83,Cedar Ridge HOA Services: paid $376.46 of $418.29,Follow up for balance or approve adjustment,Open
+EX00274,AR,Customer payments,Duplicate export row,Medium,SQ250926005186,2025-09-26,99.0,Square transaction SQ250926005186 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00275,AR,Operations,High callback rate,Medium,T07 2025Q3,2025-09-30,0.0,T07: 19 warranty callbacks on 309 jobs (6.1%) in 2025Q3,Coaching / ride-along review,Open
+EX00276,AR,Receivables,Written off (120-day rule),Low,HCP-18057,2025-09-30,235.56,Liam Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00277,AR,Receivables,Written off (120-day rule),Low,HCP-18099,2025-09-30,554.54,Andrew Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00278,AR,Receivables,Written off (120-day rule),Low,HCP-18206,2025-09-30,311.52,Elizabeth Perez balance written off to bad debt,Confirm write-off approval,Open
+EX00279,AR,Receivables,Written off (120-day rule),Low,HCP-18237,2025-09-30,253.63,Fatima Murphy balance written off to bad debt,Confirm write-off approval,Open
+EX00280,AR,Receivables,Written off (120-day rule),Low,HCP-18427,2025-09-30,399.83,Joseph Hernandez balance written off to bad debt,Confirm write-off approval,Open
+EX00281,AR,Receivables,Written off (120-day rule),Low,HCP-18444,2025-09-30,99.0,Hiro Flores balance written off to bad debt,Confirm write-off approval,Open
+EX00282,AR,Receivables,Written off (120-day rule),Low,HCP-18454,2025-09-30,224.94,James Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00283,AR,Receivables,Written off (120-day rule),Low,HCP-18472,2025-09-30,337.41,Ava Anderson balance written off to bad debt,Confirm write-off approval,Open
+EX00284,AR,Customer payments,Duplicate customer payment / overpayment,High,P011260,2025-10-04,460.19,Zelle payment on HCP-21517 exceeds open balance by $460.19,Refund customer or hold as credit,Open
+EX00285,AR,Receivables,Invoice overdue 60+ days,High,HCP-21553,2025-10-06,99.0,Northlake Asset Mgmt (Property Manager) 420 days outstanding,Escalate collection,Open
+EX00286,AR,Receivables,Invoice overdue 60+ days,High,HCP-21674,2025-10-10,99.0,Redbud Realty Mgmt (Property Manager) 416 days outstanding,Escalate collection,Open
+EX00287,AR,Customer payments,Refund issued,Low,HCP-21622,2025-10-12,254.52,Square refund on HCP-21622 (William Allen),Confirm credit memo approval,Open
+EX00288,AR,Customer payments,Refund issued,Low,HCP-21649,2025-10-12,282.38,Square refund on HCP-21649 (David Okafor),Confirm credit memo approval,Open
+EX00289,AR,Suppliers,Duplicate supplier payment,High,S01-20087,2025-10-12,1942.5,"Invoice paid 2 times ($3,885.00 vs $1,942.50)",Recover overpayment / apply as credit,Open
+EX00290,AR,Customer payments,Refund issued,Low,HCP-21326,2025-10-13,102.79,Square refund on HCP-21326 (Daniel Brown),Confirm credit memo approval,Open
+EX00291,AR,Receivables,Partial payment - balance open,Medium,HCP-21807,2025-10-16,37.04,Cedar Ridge HOA Services: paid $333.34 of $370.38,Follow up for balance or approve adjustment,Open
+EX00292,AR,Customer payments,Refund issued,Low,HCP-21724,2025-10-19,199.87,Square refund on HCP-21724 (Steven Clark),Confirm credit memo approval,Open
+EX00293,AR,Customer payments,Refund issued,Low,HCP-21881,2025-10-26,241.23,Square refund on HCP-21881 (Mateo Moore),Confirm credit memo approval,Open
+EX00294,AR,Customer payments,Refund issued,Low,HCP-22023,2025-10-29,351.25,Square refund on HCP-22023 (Raj Carter),Confirm credit memo approval,Open
+EX00295,AR,Receivables,Written off (120-day rule),Low,HCP-18605,2025-10-31,1324.08,Maria Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00296,AR,Receivables,Written off (120-day rule),Low,HCP-18744,2025-10-31,454.17,Kenneth Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00297,AR,Receivables,Written off (120-day rule),Low,HCP-18786,2025-10-31,249.09,Mateo Lee balance written off to bad debt,Confirm write-off approval,Open
+EX00298,AR,Receivables,Written off (120-day rule),Low,HCP-18790,2025-10-31,283.84,Susan Moore balance written off to bad debt,Confirm write-off approval,Open
+EX00299,AR,Receivables,Written off (120-day rule),Low,HCP-18928,2025-10-31,722.37,Robert Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00300,AR,Receivables,Written off (120-day rule),Low,HCP-19068,2025-10-31,575.48,Thomas Jones balance written off to bad debt,Confirm write-off approval,Open
+EX00301,AR,Receivables,Written off (120-day rule),Low,HCP-19211,2025-10-31,590.05,Michael Robinson balance written off to bad debt,Confirm write-off approval,Open
+EX00302,AR,Customer payments,Refund issued,Low,HCP-22028,2025-11-01,135.5,Square refund on HCP-22028 (Sandra Ramirez),Confirm credit memo approval,Open
+EX00303,AR,Customer payments,Refund issued,Low,HCP-21763,2025-11-02,263.87,Square refund on HCP-21763 (Ashley Lee),Confirm credit memo approval,Open
+EX00304,AR,Customer payments,Duplicate export row,Medium,SQ251105005662,2025-11-05,235.4,Square transaction SQ251105005662 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00305,AR,Receivables,Partial payment - balance open,Medium,HCP-22475,2025-11-11,28.76,Cedar Ridge HOA Services: paid $258.89 of $287.65,Follow up for balance or approve adjustment,Open
+EX00306,AR,Receivables,Invoice overdue 60+ days,High,HCP-22505,2025-11-12,373.22,Cedar Ridge HOA Services (Property Manager) 383 days outstanding,Escalate collection,Open
+EX00307,AR,Customer payments,Duplicate customer payment / overpayment,High,P012234,2025-11-14,99.0,Check payment on HCP-21396 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00308,AR,Expenses,Uncategorized expense,Low,E001360,2025-11-21,70.78,'AMZN MKTP US*2K4413' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00309,AR,Technician payouts,Payout does not match commission,High,PO00333,2025-11-21,640.0,"T04 paid $5,256.13, commission from jobs $4,616.13",Recover in next payroll,Open
+EX00310,AR,Customer payments,Duplicate customer payment / overpayment,High,P012536,2025-11-25,457.4,Zelle payment on HCP-22772 exceeds open balance by $457.40,Refund customer or hold as credit,Open
+EX00311,AR,Receivables,Partial payment - balance open,Medium,HCP-22848,2025-11-26,77.9,Cedar Ridge HOA Services: paid $701.15 of $779.05,Follow up for balance or approve adjustment,Open
+EX00312,AR,Customer payments,Refund issued,Low,HCP-22408,2025-11-28,34.65,Square refund on HCP-22408 (Matthew Campbell),Confirm credit memo approval,Open
+EX00313,AR,Customer payments,Duplicate customer payment / overpayment,High,P012621,2025-11-30,453.98,Zelle payment on HCP-22885 exceeds open balance by $453.98,Refund customer or hold as credit,Open
+EX00314,AR,Receivables,Written off (120-day rule),Low,HCP-19250,2025-11-30,134.79,Robert Adams balance written off to bad debt,Confirm write-off approval,Open
+EX00315,AR,Receivables,Written off (120-day rule),Low,HCP-19290,2025-11-30,99.0,Jennifer Roberts balance written off to bad debt,Confirm write-off approval,Open
+EX00316,AR,Receivables,Written off (120-day rule),Low,HCP-19363,2025-11-30,39.6,Donna Moore balance written off to bad debt,Confirm write-off approval,Open
+EX00317,AR,Receivables,Written off (120-day rule),Low,HCP-19376,2025-11-30,371.03,Kevin Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00318,AR,Receivables,Written off (120-day rule),Low,HCP-19431,2025-11-30,566.28,Ethan Chen balance written off to bad debt,Confirm write-off approval,Open
+EX00319,AR,Receivables,Written off (120-day rule),Low,HCP-19580,2025-11-30,168.34,Jennifer Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00320,AR,Receivables,Written off (120-day rule),Low,HCP-19641,2025-11-30,99.0,Daniel Martinez balance written off to bad debt,Confirm write-off approval,Open
+EX00321,AR,Receivables,Written off (120-day rule),Low,HCP-19655,2025-11-30,121.7,Omar Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00322,AR,Receivables,Written off (120-day rule),Low,HCP-19709,2025-11-30,584.31,Lucia King balance written off to bad debt,Confirm write-off approval,Open
+EX00323,AR,Receivables,Written off (120-day rule),Low,HCP-19765,2025-11-30,249.05,Ava Lee balance written off to bad debt,Confirm write-off approval,Open
+EX00324,AR,Receivables,Written off (120-day rule),Low,HCP-19796,2025-11-30,74.5,Betty Young balance written off to bad debt,Confirm write-off approval,Open
+EX00325,AR,Receivables,Written off (120-day rule),Low,HCP-19844,2025-11-30,206.04,Sandra Jones balance written off to bad debt,Confirm write-off approval,Open
+EX00326,AR,Receivables,Written off (120-day rule),Low,HCP-19861,2025-11-30,160.06,Michael Jones balance written off to bad debt,Confirm write-off approval,Open
+EX00327,AR,Receivables,Written off (120-day rule),Low,HCP-19904,2025-11-30,444.85,Olivia Nelson balance written off to bad debt,Confirm write-off approval,Open
+EX00328,AR,Customer payments,Duplicate export row,Medium,SQ251206006012,2025-12-06,649.11,Square transaction SQ251206006012 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00329,AR,Customer payments,Duplicate customer payment / overpayment,High,P012767,2025-12-06,335.9,Zelle payment on HCP-22131 exceeds open balance by $335.90,Refund customer or hold as credit,Open
+EX00330,AR,Customer payments,Duplicate export row,Medium,SQ251211006058,2025-12-11,449.89,Square transaction SQ251211006058 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00331,AR,Customer payments,Refund issued,Low,HCP-22799,2025-12-13,99.0,Square refund on HCP-22799 (Yuki Lopez),Confirm credit memo approval,Open
+EX00332,AR,Customer payments,Refund issued,Low,HCP-23145,2025-12-17,285.18,Square refund on HCP-23145 (Hiro Lopez),Confirm credit memo approval,Open
+EX00333,AR,Expenses,Uncategorized expense,Low,E001411,2025-12-19,235.76,'AMZN MKTP US*2K4875' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00334,AR,Receivables,Partial payment - balance open,Medium,HCP-23400,2025-12-22,53.02,Cedar Ridge HOA Services: paid $477.14 of $530.16,Follow up for balance or approve adjustment,Open
+EX00335,AR,Customer payments,Duplicate export row,Medium,SQ251224006188,2025-12-24,336.56,Square transaction SQ251224006188 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00336,AR,Operations,High callback rate,Medium,T07 2025Q4,2025-12-31,0.0,T07: 19 warranty callbacks on 255 jobs (7.5%) in 2025Q4,Coaching / ride-along review,Open
+EX00337,AR,Receivables,Written off (120-day rule),Low,HCP-19988,2025-12-31,238.69,Amara Clark balance written off to bad debt,Confirm write-off approval,Open
+EX00338,AR,Receivables,Written off (120-day rule),Low,HCP-20033,2025-12-31,440.56,Betty Wilson balance written off to bad debt,Confirm write-off approval,Open
+EX00339,AR,Receivables,Written off (120-day rule),Low,HCP-20269,2025-12-31,449.29,Lucia Williams balance written off to bad debt,Confirm write-off approval,Open
+EX00340,AR,Receivables,Written off (120-day rule),Low,HCP-20287,2025-12-31,533.68,Olivia Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00341,AR,Receivables,Written off (120-day rule),Low,HCP-20384,2025-12-31,525.8,James Wilson balance written off to bad debt,Confirm write-off approval,Open
+EX00342,AR,Receivables,Written off (120-day rule),Low,HCP-20445,2025-12-31,99.0,Ava Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00343,AR,Receivables,Written off (120-day rule),Low,HCP-20468,2025-12-31,109.66,Richard Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00344,AR,Receivables,Written off (120-day rule),Low,HCP-20531,2025-12-31,365.35,Maria Wilson balance written off to bad debt,Confirm write-off approval,Open
+EX00345,AR,Receivables,Written off (120-day rule),Low,HCP-20573,2025-12-31,149.0,Thomas Green balance written off to bad debt,Confirm write-off approval,Open
+EX00346,AR,Receivables,Written off (120-day rule),Low,HCP-20589,2025-12-31,329.55,Patricia Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00347,AR,Receivables,Written off (120-day rule),Low,HCP-20619,2025-12-31,596.5,Jennifer Jones balance written off to bad debt,Confirm write-off approval,Open
+EX00348,AR,Receivables,Written off (120-day rule),Low,HCP-20636,2025-12-31,245.1,Carlos Okafor balance written off to bad debt,Confirm write-off approval,Open
+EX00349,AR,Receivables,Written off (120-day rule),Low,HCP-20659,2025-12-31,629.98,Joseph Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00350,AR,Expenses,Uncategorized expense,Low,E001451,2026-01-02,191.18,'AMZN MKTP US*2K4766' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00351,AR,Customer payments,Duplicate export row,Medium,SQ260106006296,2026-01-06,388.94,Square transaction SQ260106006296 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00352,AR,Receivables,Partial payment - balance open,Medium,HCP-23712,2026-01-06,34.66,Cedar Ridge HOA Services: paid $311.92 of $346.58,Follow up for balance or approve adjustment,Open
+EX00353,AR,Receivables,Partial payment - balance open,Medium,HCP-23756,2026-01-08,33.59,Cedar Ridge HOA Services: paid $302.29 of $335.88,Follow up for balance or approve adjustment,Open
+EX00354,AR,Customer payments,Refund issued,Low,HCP-23736,2026-01-27,251.81,Square refund on HCP-23736 (Liam Nelson),Confirm credit memo approval,Open
+EX00355,AR,Customer payments,Refund issued,Low,HCP-23805,2026-01-27,29.8,Square refund on HCP-23805 (Daniel Okafor),Confirm credit memo approval,Open
+EX00356,AR,Receivables,Invoice overdue 60+ days,High,HCP-24202,2026-01-27,149.0,Summit Leasing Co (Property Manager) 307 days outstanding,Escalate collection,Open
+EX00357,AR,Expenses,Uncategorized expense,Low,E001512,2026-01-30,143.95,'AMZN MKTP US*2K4592' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00358,AR,Receivables,Written off (120-day rule),Low,HCP-20772,2026-01-31,161.57,Andrew Flores balance written off to bad debt,Confirm write-off approval,Open
+EX00359,AR,Receivables,Written off (120-day rule),Low,HCP-20907,2026-01-31,395.83,Amara Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00360,AR,Receivables,Written off (120-day rule),Low,HCP-20956,2026-01-31,903.23,Anthony Lee balance written off to bad debt,Confirm write-off approval,Open
+EX00361,AR,Receivables,Written off (120-day rule),Low,HCP-20975,2026-01-31,248.37,Kevin Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00362,AR,Receivables,Written off (120-day rule),Low,HCP-21012,2026-01-31,697.66,Sandra Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00363,AR,Receivables,Written off (120-day rule),Low,HCP-21013,2026-01-31,321.29,Kimberly Jackson balance written off to bad debt,Confirm write-off approval,Open
+EX00364,AR,Receivables,Written off (120-day rule),Low,HCP-21068,2026-01-31,373.53,Mateo Lopez balance written off to bad debt,Confirm write-off approval,Open
+EX00365,AR,Receivables,Written off (120-day rule),Low,HCP-21128,2026-01-31,158.73,Joshua Campbell balance written off to bad debt,Confirm write-off approval,Open
+EX00366,AR,Receivables,Written off (120-day rule),Low,HCP-21160,2026-01-31,265.15,Karen Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00367,AR,Receivables,Written off (120-day rule),Low,HCP-21242,2026-01-31,99.0,Thomas Hernandez balance written off to bad debt,Confirm write-off approval,Open
+EX00368,AR,Receivables,Written off (120-day rule),Low,HCP-21264,2026-01-31,478.94,Patricia Sanchez balance written off to bad debt,Confirm write-off approval,Open
+EX00369,AR,Receivables,Written off (120-day rule),Low,HCP-21297,2026-01-31,436.13,Sarah Walker balance written off to bad debt,Confirm write-off approval,Open
+EX00370,AR,Receivables,Written off (120-day rule),Low,HCP-21306,2026-01-31,458.35,David Wilson balance written off to bad debt,Confirm write-off approval,Open
+EX00371,AR,Receivables,Written off (120-day rule),Low,HCP-21364,2026-01-31,325.83,Linda Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00372,AR,Receivables,Written off (120-day rule),Low,HCP-21382,2026-01-31,149.0,Anthony Perez balance written off to bad debt,Confirm write-off approval,Open
+EX00373,AR,Receivables,Written off (120-day rule),Low,HCP-21430,2026-01-31,491.55,Liam Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00374,AR,Receivables,Written off (120-day rule),Low,HCP-21434,2026-01-31,138.06,Kenneth Mitchell balance written off to bad debt,Confirm write-off approval,Open
+EX00375,AR,Receivables,Partial payment - balance open,Medium,HCP-24352,2026-02-02,70.48,Cedar Ridge HOA Services: paid $634.30 of $704.78,Follow up for balance or approve adjustment,Open
+EX00376,AR,Customer payments,Refund issued,Low,HCP-24047,2026-02-03,607.03,Square refund on HCP-24047 (James Allen),Confirm credit memo approval,Open
+EX00377,AR,Receivables,Partial payment - balance open,Medium,HCP-24406,2026-02-05,29.48,Cedar Ridge HOA Services: paid $265.33 of $294.81,Follow up for balance or approve adjustment,Open
+EX00378,AR,Customer payments,Refund issued,Low,HCP-24157,2026-02-12,412.16,Square refund on HCP-24157 (Kimberly Lopez),Confirm credit memo approval,Open
+EX00379,AR,Customer payments,Duplicate customer payment / overpayment,High,P014277,2026-02-13,439.01,Zelle payment on HCP-24483 exceeds open balance by $439.01,Refund customer or hold as credit,Open
+EX00380,AR,Receivables,Partial payment - balance open,Medium,HCP-24614,2026-02-13,53.84,Cedar Ridge HOA Services: paid $484.61 of $538.45,Follow up for balance or approve adjustment,Open
+EX00381,AR,Expenses,Uncategorized expense,Low,E001565,2026-02-20,115.87,'AMZN MKTP US*2K4567' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00382,AR,Customer payments,Duplicate customer payment / overpayment,High,P014433,2026-02-21,149.0,Check payment on HCP-24027 exceeds open balance by $149.00,Refund customer or hold as credit,Open
+EX00383,AR,Receivables,Partial payment - balance open,Medium,HCP-24885,2026-02-26,41.94,Cedar Ridge HOA Services: paid $377.48 of $419.42,Follow up for balance or approve adjustment,Open
+EX00384,AR,Customer payments,Duplicate customer payment / overpayment,High,P014600,2026-02-28,99.0,Zelle payment on HCP-24900 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00385,AR,Receivables,Written off (120-day rule),Low,HCP-21535,2026-02-28,323.54,Thomas Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00386,AR,Receivables,Written off (120-day rule),Low,HCP-21787,2026-02-28,39.6,Steven Lopez balance written off to bad debt,Confirm write-off approval,Open
+EX00387,AR,Receivables,Written off (120-day rule),Low,HCP-21871,2026-02-28,618.88,Hiro Haddad balance written off to bad debt,Confirm write-off approval,Open
+EX00388,AR,Receivables,Written off (120-day rule),Low,HCP-22010,2026-02-28,321.76,Andrew Johnson balance written off to bad debt,Confirm write-off approval,Open
+EX00389,AR,Receivables,Invoice overdue 60+ days,High,HCP-25063,2026-03-05,149.0,Brazos Rental Homes (Property Manager) 270 days outstanding,Escalate collection,Open
+EX00390,AR,Customer payments,Duplicate customer payment / overpayment,High,P014747,2026-03-06,99.0,Zelle payment on HCP-24048 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00391,AR,Receivables,Invoice overdue 60+ days,High,HCP-25082,2026-03-06,99.0,Lone Star Property Group (Property Manager) 269 days outstanding,Escalate collection,Open
+EX00392,AR,Expenses,Possible duplicate vendor charge,High,E001605,2026-03-07,499.0,'HOUSECALL PRO SUBSCRIPTION' $499.00 charged twice within 1 days,Confirm with vendor; request refund,Open
+EX00393,AR,Receivables,Invoice overdue 60+ days,High,HCP-25136,2026-03-09,529.85,Lone Star Property Group (Property Manager) 266 days outstanding,Escalate collection,Open
+EX00394,AR,Cash handling,Cash deposit shortage,High,P014854,2026-03-12,20.0,"Tech T04 logged $440.24 cash, bank deposit $420.24",Review with technician; record cash short,Open
+EX00395,AR,Customer payments,Duplicate export row,Medium,SQ260317007003,2026-03-17,352.05,Square transaction SQ260317007003 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00396,AR,Receivables,Partial payment - balance open,Medium,HCP-25448,2026-03-20,29.77,Cedar Ridge HOA Services: paid $267.89 of $297.66,Follow up for balance or approve adjustment,Open
+EX00397,AR,Customer payments,Duplicate customer payment / overpayment,High,P015130,2026-03-22,280.0,Zelle payment on HCP-25445 exceeds open balance by $280.00,Refund customer or hold as credit,Open
+EX00398,AR,Customer payments,Duplicate customer payment / overpayment,High,P015136,2026-03-23,149.0,Check payment on HCP-24616 exceeds open balance by $149.00,Refund customer or hold as credit,Open
+EX00399,AR,Receivables,Partial payment - balance open,Medium,HCP-25506,2026-03-23,14.9,Cedar Ridge HOA Services: paid $134.10 of $149.00,Follow up for balance or approve adjustment,Open
+EX00400,AR,Customer payments,Refund issued,Low,HCP-25119,2026-03-27,77.4,Square refund on HCP-25119 (Fatima Miller),Confirm credit memo approval,Open
+EX00401,AR,Receivables,Invoice overdue 60+ days,High,HCP-25648,2026-03-28,443.63,Lone Star Property Group (Property Manager) 247 days outstanding,Escalate collection,Open
+EX00402,AR,Operations,High callback rate,Medium,T07 2026Q1,2026-03-31,0.0,T07: 11 warranty callbacks on 208 jobs (5.3%) in 2026Q1,Coaching / ride-along review,Open
+EX00403,AR,Receivables,Invoice overdue 60+ days,High,HCP-25713,2026-03-31,499.4,Lone Star Property Group (Property Manager) 244 days outstanding,Escalate collection,Open
+EX00404,AR,Receivables,Written off (120-day rule),Low,HCP-22246,2026-03-31,99.0,Ethan Smith balance written off to bad debt,Confirm write-off approval,Open
+EX00405,AR,Receivables,Written off (120-day rule),Low,HCP-22432,2026-03-31,99.0,Hiro Jackson balance written off to bad debt,Confirm write-off approval,Open
+EX00406,AR,Receivables,Written off (120-day rule),Low,HCP-22509,2026-03-31,1435.1,Liam Anderson balance written off to bad debt,Confirm write-off approval,Open
+EX00407,AR,Receivables,Written off (120-day rule),Low,HCP-22540,2026-03-31,374.96,Karen Hernandez balance written off to bad debt,Confirm write-off approval,Open
+EX00408,AR,Receivables,Written off (120-day rule),Low,HCP-22596,2026-03-31,124.75,Brian Jones balance written off to bad debt,Confirm write-off approval,Open
+EX00409,AR,Receivables,Written off (120-day rule),Low,HCP-22649,2026-03-31,615.1,Robert Murphy balance written off to bad debt,Confirm write-off approval,Open
+EX00410,AR,Receivables,Written off (120-day rule),Low,HCP-22911,2026-03-31,440.22,Raj Perez balance written off to bad debt,Confirm write-off approval,Open
+EX00411,AR,Customer payments,Duplicate export row,Medium,SQ260401007162,2026-04-01,481.89,Square transaction SQ260401007162 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00412,AR,Receivables,Partial payment - balance open,Medium,HCP-25826,2026-04-03,21.14,Cedar Ridge HOA Services: paid $190.27 of $211.41,Follow up for balance or approve adjustment,Open
+EX00413,AR,Customer payments,Unmatched receipt,Medium,P015598,2026-04-08,150.0,Zelle receipt from 'B Tran' memo 'deposit' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00414,AR,Customer payments,Duplicate export row,Medium,SQ260411007287,2026-04-11,407.55,Square transaction SQ260411007287 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00415,AR,Customer payments,Duplicate customer payment / overpayment,High,P015808,2026-04-16,99.0,Zelle payment on HCP-26156 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00416,AR,Receivables,Invoice overdue 60+ days,High,HCP-26271,2026-04-20,485.62,Lone Star Property Group (Property Manager) 224 days outstanding,Escalate collection,Open
+EX00417,AR,Receivables,Invoice overdue 60+ days,High,HCP-26279,2026-04-20,391.89,Lone Star Property Group (Property Manager) 224 days outstanding,Escalate collection,Open
+EX00418,AR,Customer payments,Duplicate customer payment / overpayment,High,P015956,2026-04-22,587.35,Zelle payment on HCP-26246 exceeds open balance by $587.35,Refund customer or hold as credit,Open
+EX00419,AR,Customer payments,Refund issued,Low,HCP-25913,2026-04-23,1194.37,Square refund on HCP-25913 (Maria Gonzalez),Confirm credit memo approval,Open
+EX00420,AR,Receivables,Invoice overdue 60+ days,High,HCP-26398,2026-04-24,99.0,Lone Star Property Group (Property Manager) 220 days outstanding,Escalate collection,Open
+EX00421,AR,Customer payments,Duplicate customer payment / overpayment,High,P016045,2026-04-26,193.64,Zelle payment on HCP-26377 exceeds open balance by $193.64,Refund customer or hold as credit,Open
+EX00422,AR,Receivables,Invoice overdue 60+ days,High,HCP-26472,2026-04-27,99.0,Northlake Asset Mgmt (Property Manager) 217 days outstanding,Escalate collection,Open
+EX00423,AR,Receivables,Partial payment - balance open,Medium,HCP-26533,2026-04-29,70.37,Cedar Ridge HOA Services: paid $633.35 of $703.72,Follow up for balance or approve adjustment,Open
+EX00424,AR,Customer payments,Duplicate export row,Medium,SQ260430007514,2026-04-30,275.26,Square transaction SQ260430007514 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00425,AR,Customer payments,Refund issued,Low,HCP-26222,2026-04-30,34.65,Square refund on HCP-26222 (Kenneth Chen),Confirm credit memo approval,Open
+EX00426,AR,Receivables,Written off (120-day rule),Low,HCP-22961,2026-04-30,564.83,Paul Campbell balance written off to bad debt,Confirm write-off approval,Open
+EX00427,AR,Receivables,Written off (120-day rule),Low,HCP-23022,2026-04-30,99.0,Sandra Garcia balance written off to bad debt,Confirm write-off approval,Open
+EX00428,AR,Receivables,Written off (120-day rule),Low,HCP-23100,2026-04-30,561.31,Jessica Chen balance written off to bad debt,Confirm write-off approval,Open
+EX00429,AR,Receivables,Written off (120-day rule),Low,HCP-23141,2026-04-30,298.78,Amanda Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00430,AR,Receivables,Written off (120-day rule),Low,HCP-23188,2026-04-30,106.99,Lisa Rodriguez balance written off to bad debt,Confirm write-off approval,Open
+EX00431,AR,Receivables,Written off (120-day rule),Low,HCP-23226,2026-04-30,149.0,Mei White balance written off to bad debt,Confirm write-off approval,Open
+EX00432,AR,Receivables,Written off (120-day rule),Low,HCP-23441,2026-04-30,352.25,Ashley Martin balance written off to bad debt,Confirm write-off approval,Open
+EX00433,AR,Receivables,Written off (120-day rule),Low,HCP-23566,2026-04-30,622.19,David Reyes balance written off to bad debt,Confirm write-off approval,Open
+EX00434,AR,Receivables,Written off (120-day rule),Low,HCP-23573,2026-04-30,59.6,Mateo Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00435,AR,Receivables,Written off (120-day rule),Low,HCP-23606,2026-04-30,634.13,Mark Sanchez balance written off to bad debt,Confirm write-off approval,Open
+EX00436,AR,Expenses,Uncategorized expense,Low,E001749,2026-05-01,212.39,'AMZN MKTP US*2K4308' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00437,AR,Receivables,Invoice overdue 60+ days,High,HCP-26604,2026-05-01,99.0,Lone Star Property Group (Property Manager) 213 days outstanding,Escalate collection,Open
+EX00438,AR,Customer payments,Unmatched receipt,High,P016287,2026-05-04,397.79,Zelle receipt from 'Omar Gonzalez' memo 'appliance repair' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00439,AR,Receivables,Invoice overdue 60+ days,High,HCP-26649,2026-05-04,99.0,Lone Star Property Group (Property Manager) 210 days outstanding,Escalate collection,Open
+EX00440,AR,Customer payments,Duplicate export row,Medium,SQ260513007653,2026-05-13,326.59,Square transaction SQ260513007653 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00441,AR,Customer payments,Refund issued,Low,HCP-26530,2026-05-13,119.73,Square refund on HCP-26530 (Donna Garcia),Confirm credit memo approval,Open
+EX00442,AR,Receivables,Partial payment - balance open,Medium,HCP-26922,2026-05-13,9.9,Cedar Ridge HOA Services: paid $89.10 of $99.00,Follow up for balance or approve adjustment,Open
+EX00443,AR,Receivables,Invoice overdue 60+ days,High,HCP-27019,2026-05-15,327.15,Lone Star Property Group (Property Manager) 199 days outstanding,Escalate collection,Open
+EX00444,AR,Receivables,Invoice overdue 60+ days,High,HCP-27020,2026-05-15,338.73,Lone Star Property Group (Property Manager) 199 days outstanding,Escalate collection,Open
+EX00445,AR,Customer payments,Duplicate customer payment / overpayment,High,P016646,2026-05-17,99.0,Check payment on HCP-25760 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00446,AR,Customer payments,Refund issued,Low,HCP-26693,2026-05-18,49.5,Square refund on HCP-26693 (Daniel Carter),Confirm credit memo approval,Open
+EX00447,AR,Customer payments,Refund issued,Low,HCP-26740,2026-05-19,274.39,Square refund on HCP-26740 (Kenneth Campbell),Confirm credit memo approval,Open
+EX00448,AR,Customer payments,Duplicate customer payment / overpayment,High,P016786,2026-05-21,99.0,Zelle payment on HCP-26428 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00449,AR,Customer payments,Refund issued,Low,HCP-27035,2026-05-24,496.6,Square refund on HCP-27035 (Donna Clark),Confirm credit memo approval,Open
+EX00450,AR,Customer payments,Duplicate export row,Medium,SQ260526007831,2026-05-26,99.0,Square transaction SQ260526007831 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00451,AR,Receivables,Partial payment - balance open,Medium,HCP-27307,2026-05-26,71.98,Cedar Ridge HOA Services: paid $647.87 of $719.85,Follow up for balance or approve adjustment,Open
+EX00452,AR,Receivables,Invoice overdue 60+ days,High,HCP-27301,2026-05-26,99.0,Oakline Rentals (Property Manager) 188 days outstanding,Escalate collection,Open
+EX00453,AR,Customer payments,Duplicate customer payment / overpayment,High,P017004,2026-05-28,99.0,Zelle payment on HCP-26462 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00454,AR,Customer payments,Refund issued,Low,HCP-27266,2026-05-28,768.87,Square refund on HCP-27266 (Maria Okafor),Confirm credit memo approval,Open
+EX00455,AR,Customer payments,Duplicate customer payment / overpayment,High,P017071,2026-05-31,425.97,Zelle payment on HCP-27386 exceeds open balance by $425.97,Refund customer or hold as credit,Open
+EX00456,AR,Receivables,Written off (120-day rule),Low,HCP-23632,2026-05-31,426.51,Amara Harris balance written off to bad debt,Confirm write-off approval,Open
+EX00457,AR,Receivables,Written off (120-day rule),Low,HCP-23740,2026-05-31,364.05,Joshua Rivera balance written off to bad debt,Confirm write-off approval,Open
+EX00458,AR,Receivables,Written off (120-day rule),Low,HCP-23772,2026-05-31,326.12,Matthew Roberts balance written off to bad debt,Confirm write-off approval,Open
+EX00459,AR,Receivables,Written off (120-day rule),Low,HCP-23814,2026-05-31,99.0,David Lewis balance written off to bad debt,Confirm write-off approval,Open
+EX00460,AR,Receivables,Written off (120-day rule),Low,HCP-23825,2026-05-31,428.38,Maria Brown balance written off to bad debt,Confirm write-off approval,Open
+EX00461,AR,Receivables,Written off (120-day rule),Low,HCP-23869,2026-05-31,494.53,Andrew Tanaka balance written off to bad debt,Confirm write-off approval,Open
+EX00462,AR,Receivables,Written off (120-day rule),Low,HCP-24067,2026-05-31,315.8,Amara Mitchell balance written off to bad debt,Confirm write-off approval,Open
+EX00463,AR,Receivables,Written off (120-day rule),Low,HCP-24285,2026-05-31,431.43,Joseph Ramirez balance written off to bad debt,Confirm write-off approval,Open
+EX00464,AR,Receivables,Written off (120-day rule),Low,HCP-24307,2026-05-31,322.95,Amara Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00465,AR,Receivables,Partial payment - balance open,Medium,HCP-27565,2026-06-02,28.11,Cedar Ridge HOA Services: paid $252.98 of $281.09,Follow up for balance or approve adjustment,Open
+EX00466,AR,Receivables,Invoice overdue 60+ days,High,HCP-27550,2026-06-02,99.0,Trinity Residential Mgmt (Property Manager) 181 days outstanding,Escalate collection,Open
+EX00467,AR,Receivables,Invoice overdue 60+ days,High,HCP-27600,2026-06-03,717.13,Lone Star Property Group (Property Manager) 180 days outstanding,Escalate collection,Open
+EX00468,AR,Customer payments,Duplicate export row,Medium,SQ260606007989,2026-06-06,99.0,Square transaction SQ260606007989 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00469,AR,Cash handling,Cash deposit shortage,High,P017232,2026-06-07,40.0,"Tech T08 logged $277.94 cash, bank deposit $237.94",Review with technician; record cash short,Open
+EX00470,AR,Customer payments,Duplicate customer payment / overpayment,High,P017315,2026-06-07,422.96,Zelle payment on HCP-27591 exceeds open balance by $422.96,Refund customer or hold as credit,Open
+EX00471,AR,Receivables,Invoice overdue 60+ days,High,HCP-27749,2026-06-08,99.0,Cedar Ridge HOA Services (Property Manager) 175 days outstanding,Escalate collection,Open
+EX00472,AR,Customer payments,Refund issued,Low,HCP-27711,2026-06-10,352.05,Square refund on HCP-27711 (David Garcia),Confirm credit memo approval,Open
+EX00473,AR,Receivables,Invoice overdue 60+ days,High,HCP-27799,2026-06-10,687.56,Lone Star Property Group (Property Manager) 173 days outstanding,Escalate collection,Open
+EX00474,AR,Customer payments,Duplicate export row,Medium,SQ260612008077,2026-06-12,462.68,Square transaction SQ260612008077 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00475,AR,Receivables,Partial payment - balance open,Medium,HCP-27880,2026-06-12,9.9,Cedar Ridge HOA Services: paid $89.10 of $99.00,Follow up for balance or approve adjustment,Open
+EX00476,AR,Suppliers,Supplier invoice variance,High,S02-20508,2026-06-12,412.6,"Invoice $1,488.26 vs parts used on jobs + freight $1,075.66",Request credit memo,Open
+EX00477,AR,Customer payments,Duplicate customer payment / overpayment,High,P017517,2026-06-13,456.47,Zelle payment on HCP-27910 exceeds open balance by $456.47,Refund customer or hold as credit,Open
+EX00478,AR,Receivables,Partial payment - balance open,Medium,HCP-27924,2026-06-13,31.61,Cedar Ridge HOA Services: paid $284.54 of $316.15,Follow up for balance or approve adjustment,Open
+EX00479,AR,Customer payments,Duplicate customer payment / overpayment,High,P017558,2026-06-15,326.22,Zelle payment on HCP-27800 exceeds open balance by $326.22,Refund customer or hold as credit,Open
+EX00480,AR,Customer payments,Duplicate export row,Medium,SQ260618008155,2026-06-18,99.0,Square transaction SQ260618008155 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00481,AR,Receivables,Invoice overdue 60+ days,High,HCP-28094,2026-06-18,320.02,Lone Star Property Group (Property Manager) 165 days outstanding,Escalate collection,Open
+EX00482,AR,Receivables,Partial payment - balance open,Medium,HCP-28129,2026-06-19,41.73,Cedar Ridge HOA Services: paid $375.55 of $417.28,Follow up for balance or approve adjustment,Open
+EX00483,AR,Receivables,Partial payment - balance open,Medium,HCP-28203,2026-06-22,30.01,Cedar Ridge HOA Services: paid $270.05 of $300.06,Follow up for balance or approve adjustment,Open
+EX00484,AR,Customer payments,Unmatched receipt,Medium,P017821,2026-06-23,99.0,Zelle receipt from 'James Cruz' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00485,AR,Customer payments,Duplicate export row,Medium,SQ260624008232,2026-06-24,99.0,Square transaction SQ260624008232 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00486,AR,Receivables,Partial payment - balance open,Medium,HCP-28283,2026-06-24,47.07,Cedar Ridge HOA Services: paid $423.67 of $470.74,Follow up for balance or approve adjustment,Open
+EX00487,AR,Customer payments,Refund issued,Low,HCP-27855,2026-06-26,110.19,Square refund on HCP-27855 (Charles King),Confirm credit memo approval,Open
+EX00488,AR,Customer payments,Duplicate customer payment / overpayment,High,P018045,2026-06-30,99.0,Zelle payment on HCP-28161 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00489,AR,Receivables,Written off (120-day rule),Low,HCP-24461,2026-06-30,149.0,Joshua Robinson balance written off to bad debt,Confirm write-off approval,Open
+EX00490,AR,Receivables,Written off (120-day rule),Low,HCP-24517,2026-06-30,128.64,Karen Adams balance written off to bad debt,Confirm write-off approval,Open
+EX00491,AR,Receivables,Written off (120-day rule),Low,HCP-24551,2026-06-30,364.97,Charles Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00492,AR,Receivables,Written off (120-day rule),Low,HCP-24586,2026-06-30,99.0,Anthony Haddad balance written off to bad debt,Confirm write-off approval,Open
+EX00493,AR,Receivables,Written off (120-day rule),Low,HCP-24799,2026-06-30,99.0,Grace Davis balance written off to bad debt,Confirm write-off approval,Open
+EX00494,AR,Receivables,Written off (120-day rule),Low,HCP-24804,2026-06-30,101.95,Jessica Young balance written off to bad debt,Confirm write-off approval,Open
+EX00495,AR,Receivables,Written off (120-day rule),Low,HCP-24825,2026-06-30,486.44,Lisa Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00496,AR,Receivables,Written off (120-day rule),Low,HCP-24880,2026-06-30,350.48,Michael Haddad balance written off to bad debt,Confirm write-off approval,Open
+EX00497,AR,Receivables,Written off (120-day rule),Low,HCP-24921,2026-06-30,149.0,Hiro King balance written off to bad debt,Confirm write-off approval,Open
+EX00498,AR,Customer payments,Refund issued,Low,HCP-28198,2026-07-08,165.54,Square refund on HCP-28198 (Kevin Nguyen),Confirm credit memo approval,Open
+EX00499,AR,Receivables,Invoice overdue 60+ days,High,HCP-28742,2026-07-08,149.0,Lone Star Property Group (Property Manager) 145 days outstanding,Escalate collection,Open
+EX00500,AR,Customer payments,Refund issued,Low,HCP-28224,2026-07-09,160.18,Square refund on HCP-28224 (Ashley Brown),Confirm credit memo approval,Open
+EX00501,AR,Receivables,Invoice overdue 60+ days,High,HCP-28914,2026-07-14,990.08,Lone Star Property Group (Property Manager) 139 days outstanding,Escalate collection,Open
+EX00502,AR,Receivables,Invoice overdue 60+ days,High,HCP-28966,2026-07-15,218.32,Lone Star Property Group (Property Manager) 138 days outstanding,Escalate collection,Open
+EX00503,AR,Customer payments,Duplicate customer payment / overpayment,High,P018636,2026-07-18,466.95,Zelle payment on HCP-29056 exceeds open balance by $466.95,Refund customer or hold as credit,Open
+EX00504,AR,Customer payments,Refund issued,Low,HCP-28798,2026-07-18,602.54,Square refund on HCP-28798 (Mateo Williams),Confirm credit memo approval,Open
+EX00505,AR,Customer payments,Refund issued,Low,HCP-28510,2026-07-19,99.0,Square refund on HCP-28510 (Anthony Green),Confirm credit memo approval,Open
+EX00506,AR,Customer payments,Unmatched receipt,Medium,P018697,2026-07-21,71.52,Zelle receipt from 'James Cruz' memo 'appliance repair' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00507,AR,Receivables,Partial payment - balance open,Medium,HCP-29183,2026-07-22,98.57,Cedar Ridge HOA Services: paid $887.14 of $985.71,Follow up for balance or approve adjustment,Open
+EX00508,AR,Customer payments,Duplicate export row,Medium,SQ260724008673,2026-07-24,350.82,Square transaction SQ260724008673 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00509,AR,Customer payments,Duplicate customer payment / overpayment,High,P018880,2026-07-27,99.0,Check payment on HCP-28259 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00510,AR,Receivables,Invoice overdue 60+ days,High,HCP-29357,2026-07-27,356.09,Lone Star Property Group (Property Manager) 126 days outstanding,Escalate collection,Open
+EX00511,AR,Receivables,Invoice overdue 60+ days,High,HCP-29359,2026-07-27,247.35,Lone Star Property Group (Property Manager) 126 days outstanding,Escalate collection,Open
+EX00512,AR,Receivables,Written off (120-day rule),Low,HCP-25049,2026-07-31,99.0,Kenneth Davis balance written off to bad debt,Confirm write-off approval,Open
+EX00513,AR,Receivables,Written off (120-day rule),Low,HCP-25056,2026-07-31,230.4,Noah Perez balance written off to bad debt,Confirm write-off approval,Open
+EX00514,AR,Receivables,Written off (120-day rule),Low,HCP-25075,2026-07-31,99.0,Patricia Taylor balance written off to bad debt,Confirm write-off approval,Open
+EX00515,AR,Receivables,Written off (120-day rule),Low,HCP-25087,2026-07-31,392.01,Fatima Torres balance written off to bad debt,Confirm write-off approval,Open
+EX00516,AR,Receivables,Written off (120-day rule),Low,HCP-25132,2026-07-31,214.33,Raj Green balance written off to bad debt,Confirm write-off approval,Open
+EX00517,AR,Receivables,Written off (120-day rule),Low,HCP-25146,2026-07-31,123.81,Raj Walker balance written off to bad debt,Confirm write-off approval,Open
+EX00518,AR,Receivables,Written off (120-day rule),Low,HCP-25213,2026-07-31,500.61,Emily Chen balance written off to bad debt,Confirm write-off approval,Open
+EX00519,AR,Receivables,Written off (120-day rule),Low,HCP-25269,2026-07-31,228.25,Richard Martinez balance written off to bad debt,Confirm write-off approval,Open
+EX00520,AR,Receivables,Written off (120-day rule),Low,HCP-25441,2026-07-31,99.0,Lucia Reyes balance written off to bad debt,Confirm write-off approval,Open
+EX00521,AR,Receivables,Written off (120-day rule),Low,HCP-25500,2026-07-31,466.89,Kimberly Walker balance written off to bad debt,Confirm write-off approval,Open
+EX00522,AR,Receivables,Written off (120-day rule),Low,HCP-25639,2026-07-31,264.56,Sandra Allen balance written off to bad debt,Confirm write-off approval,Open
+EX00523,AR,Receivables,Written off (120-day rule),Low,HCP-25693,2026-07-31,39.6,Mateo King balance written off to bad debt,Confirm write-off approval,Open
+EX00524,AR,Receivables,Written off (120-day rule),Low,HCP-25746,2026-07-31,706.1,Betty Allen balance written off to bad debt,Confirm write-off approval,Open
+EX00525,AR,Customer payments,Duplicate customer payment / overpayment,High,P019111,2026-08-03,243.26,Zelle payment on HCP-29466 exceeds open balance by $243.26,Refund customer or hold as credit,Open
+EX00526,AR,Receivables,Invoice overdue 60+ days,High,HCP-29601,2026-08-03,518.78,Michael Murphy (Residential) 119 days outstanding,Escalate collection,Open
+EX00527,AR,Receivables,Partial payment - balance open,Medium,HCP-29634,2026-08-04,9.9,Cedar Ridge HOA Services: paid $89.10 of $99.00,Follow up for balance or approve adjustment,Open
+EX00528,AR,Customer payments,Duplicate export row,Medium,SQ260814008951,2026-08-14,353.18,Square transaction SQ260814008951 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00529,AR,Receivables,Partial payment - balance open,Medium,HCP-29998,2026-08-14,68.41,Cedar Ridge HOA Services: paid $615.74 of $684.15,Follow up for balance or approve adjustment,Open
+EX00530,AR,Receivables,Partial payment - balance open,Medium,HCP-30048,2026-08-15,9.9,Cedar Ridge HOA Services: paid $89.10 of $99.00,Follow up for balance or approve adjustment,Open
+EX00531,AR,Customer payments,Duplicate export row,Medium,SQ260816008867,2026-08-16,306.54,Square transaction SQ260816008867 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00532,AR,Receivables,Partial payment - balance open,Medium,HCP-30064,2026-08-17,61.61,Cedar Ridge HOA Services: paid $554.46 of $616.07,Follow up for balance or approve adjustment,Open
+EX00533,AR,Receivables,Invoice overdue 60+ days,High,HCP-30170,2026-08-19,292.96,Wei Campbell (Residential) 103 days outstanding,Escalate collection,Open
+EX00534,AR,Receivables,Invoice overdue 60+ days,High,HCP-30183,2026-08-19,99.0,Joshua Tanaka (Residential) 103 days outstanding,Escalate collection,Open
+EX00535,AR,Receivables,Invoice overdue 60+ days,High,HCP-30186,2026-08-20,526.72,Lone Star Property Group (Property Manager) 102 days outstanding,Escalate collection,Open
+EX00536,AR,Receivables,Invoice overdue 60+ days,High,HCP-30231,2026-08-21,375.96,Karen Haddad (Residential) 101 days outstanding,Escalate collection,Open
+EX00537,AR,Receivables,Invoice overdue 60+ days,High,HCP-30253,2026-08-21,395.72,Liam Cruz (Residential) 101 days outstanding,Escalate collection,Open
+EX00538,AR,Receivables,Partial payment - balance open,Medium,HCP-30315,2026-08-24,38.74,Cedar Ridge HOA Services: paid $348.67 of $387.41,Follow up for balance or approve adjustment,Open
+EX00539,AR,Receivables,Invoice overdue 60+ days,High,HCP-30347,2026-08-24,99.0,Carol King (Residential) 98 days outstanding,Escalate collection,Open
+EX00540,AR,Receivables,Partial payment - balance open,Medium,HCP-30354,2026-08-25,53.46,Cedar Ridge HOA Services: paid $481.18 of $534.64,Follow up for balance or approve adjustment,Open
+EX00541,AR,Receivables,Invoice overdue 60+ days,High,HCP-30414,2026-08-26,99.0,Amanda Brown (Residential) 96 days outstanding,Escalate collection,Open
+EX00542,AR,Receivables,Invoice overdue 60+ days,High,HCP-30438,2026-08-26,464.27,Anita Tanaka (Residential) 96 days outstanding,Escalate collection,Open
+EX00543,AR,Customer payments,Duplicate export row,Medium,SQ260828009158,2026-08-28,228.73,Square transaction SQ260828009158 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00544,AR,Customer payments,Duplicate customer payment / overpayment,High,P019991,2026-08-28,516.32,Zelle payment on HCP-30371 exceeds open balance by $516.32,Refund customer or hold as credit,Open
+EX00545,AR,Receivables,Invoice overdue 60+ days,High,HCP-30567,2026-08-29,317.0,Lone Star Property Group (Property Manager) 93 days outstanding,Escalate collection,Open
+EX00546,AR,Receivables,Invoice overdue 60+ days,High,HCP-30576,2026-08-31,857.94,Mei Kowalski (Residential) 91 days outstanding,Escalate collection,Open
+EX00547,AR,Receivables,Written off (120-day rule),Low,HCP-25807,2026-08-31,383.02,Olivia Moore balance written off to bad debt,Confirm write-off approval,Open
+EX00548,AR,Receivables,Written off (120-day rule),Low,HCP-25873,2026-08-31,99.0,Michael Sanchez balance written off to bad debt,Confirm write-off approval,Open
+EX00549,AR,Receivables,Written off (120-day rule),Low,HCP-25919,2026-08-31,99.0,Jennifer Clark balance written off to bad debt,Confirm write-off approval,Open
+EX00550,AR,Receivables,Written off (120-day rule),Low,HCP-26225,2026-08-31,385.34,Joseph Anderson balance written off to bad debt,Confirm write-off approval,Open
+EX00551,AR,Receivables,Written off (120-day rule),Low,HCP-26244,2026-08-31,291.9,Noah Chen balance written off to bad debt,Confirm write-off approval,Open
+EX00552,AR,Receivables,Written off (120-day rule),Low,HCP-26249,2026-08-31,293.83,Daniel Campbell balance written off to bad debt,Confirm write-off approval,Open
+EX00553,AR,Receivables,Written off (120-day rule),Low,HCP-26281,2026-08-31,99.0,Tunde Singh balance written off to bad debt,Confirm write-off approval,Open
+EX00554,AR,Receivables,Written off (120-day rule),Low,HCP-26438,2026-08-31,688.27,Yuki Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00555,AR,Receivables,Written off (120-day rule),Low,HCP-26495,2026-08-31,468.98,David Jones balance written off to bad debt,Confirm write-off approval,Open
+EX00556,AR,Receivables,Written off (120-day rule),Low,HCP-26523,2026-08-31,445.91,Mateo Allen balance written off to bad debt,Confirm write-off approval,Open
+EX00557,AR,Receivables,Written off (120-day rule),Low,HCP-26547,2026-08-31,86.67,Jennifer Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00558,AR,Receivables,Partial payment - balance open,Medium,HCP-30655,2026-09-02,27.24,Cedar Ridge HOA Services: paid $245.19 of $272.43,Follow up for balance or approve adjustment,Open
+EX00559,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-30662,2026-09-02,773.02,Kevin Rivera (Residential) 89 days outstanding,Escalate collection,Open
+EX00560,AR,Customer payments,Refund issued,Low,HCP-29978,2026-09-03,34.65,Square refund on HCP-29978 (Linda Reyes),Confirm credit memo approval,Open
+EX00561,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-30715,2026-09-03,99.0,Carlos Sanchez (Residential) 88 days outstanding,Escalate collection,Open
+EX00562,AR,Customer payments,Duplicate export row,Medium,SQ260904009265,2026-09-04,249.04,Square transaction SQ260904009265 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00563,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-30737,2026-09-04,99.0,Lone Star Property Group (Property Manager) 87 days outstanding,Escalate collection,Open
+EX00564,AR,Receivables,Partial payment - balance open,Medium,HCP-30806,2026-09-07,182.07,Maria Allen: paid $273.10 of $455.17,Follow up for balance or approve adjustment,Open
+EX00565,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-30802,2026-09-07,99.0,Lone Star Property Group (Property Manager) 84 days outstanding,Escalate collection,Open
+EX00566,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-30899,2026-09-09,642.63,Joseph Nelson (Residential) 82 days outstanding,Escalate collection,Open
+EX00567,AR,Customer payments,Duplicate export row,Medium,SQ260910009339,2026-09-10,501.95,Square transaction SQ260910009339 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00568,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-30924,2026-09-10,358.55,Lone Star Property Group (Property Manager) 81 days outstanding,Escalate collection,Open
+EX00569,AR,Customer payments,Duplicate customer payment / overpayment,High,P020515,2026-09-13,99.0,Zelle payment on HCP-30914 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00570,AR,Receivables,Partial payment - balance open,Medium,HCP-31079,2026-09-15,144.31,Ethan Martin: paid $216.47 of $360.78,Follow up for balance or approve adjustment,Open
+EX00571,AR,Customer payments,Duplicate export row,Medium,SQ260916009430,2026-09-16,149.0,Square transaction SQ260916009430 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00572,AR,Receivables,Partial payment - balance open,Medium,HCP-31121,2026-09-16,139.14,Daniel Hall: paid $324.66 of $463.80,Follow up for balance or approve adjustment,Open
+EX00573,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31127,2026-09-16,99.0,Redbud Realty Mgmt (Property Manager) 75 days outstanding,Escalate collection,Open
+EX00574,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31163,2026-09-17,483.74,Maria Williams (Residential) 74 days outstanding,Escalate collection,Open
+EX00575,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31167,2026-09-17,394.5,Anita Nelson (Residential) 74 days outstanding,Escalate collection,Open
+EX00576,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31183,2026-09-17,293.34,Lone Star Property Group (Property Manager) 74 days outstanding,Escalate collection,Open
+EX00577,AR,Expenses,Uncategorized expense,Low,E002146,2026-09-18,44.04,'AMZN MKTP US*2K4477' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00578,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31220,2026-09-18,759.28,James Robinson (Residential) 73 days outstanding,Escalate collection,Open
+EX00579,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31255,2026-09-21,333.06,Amara Gonzalez (Residential) 70 days outstanding,Escalate collection,Open
+EX00580,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31265,2026-09-21,262.54,Lone Star Property Group (Property Manager) 70 days outstanding,Escalate collection,Open
+EX00581,AR,Customer payments,Duplicate export row,Medium,SQ260922009501,2026-09-22,99.0,Square transaction SQ260922009501 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00582,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31326,2026-09-22,508.96,Lone Star Property Group (Property Manager) 69 days outstanding,Escalate collection,Open
+EX00583,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31339,2026-09-23,774.74,Anthony Taylor (Residential) 68 days outstanding,Escalate collection,Open
+EX00584,AR,Customer payments,Duplicate customer payment / overpayment,High,P020876,2026-09-24,565.88,Zelle payment on HCP-31254 exceeds open balance by $565.88,Refund customer or hold as credit,Open
+EX00585,AR,Customer payments,Refund issued,Low,HCP-31003,2026-09-24,179.51,Square refund on HCP-31003 (Sofia Carter),Confirm credit memo approval,Open
+EX00586,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31386,2026-09-24,99.0,Lone Star Property Group (Property Manager) 67 days outstanding,Escalate collection,Open
+EX00587,AR,Cash handling,Cash deposit shortage,High,P020884,2026-09-25,100.0,"Tech T06 logged $489.13 cash, bank deposit $389.13",Review with technician; record cash short,Open
+EX00588,AR,Receivables,Partial payment - balance open,Medium,HCP-31407,2026-09-25,25.62,Cedar Ridge HOA Services: paid $230.60 of $256.22,Follow up for balance or approve adjustment,Open
+EX00589,AR,Customer payments,Refund issued,Low,HCP-30838,2026-09-26,109.68,Square refund on HCP-30838 (Tunde Miller),Confirm credit memo approval,Open
+EX00590,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31453,2026-09-26,543.01,Omar Rivera (Residential) 65 days outstanding,Escalate collection,Open
+EX00591,AR,Customer payments,Duplicate customer payment / overpayment,High,P020957,2026-09-27,423.02,Zelle payment on HCP-31457 exceeds open balance by $423.02,Refund customer or hold as credit,Open
+EX00592,AR,Customer payments,Duplicate export row,Medium,SQ260928009578,2026-09-28,495.72,Square transaction SQ260928009578 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00593,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31477,2026-09-28,352.09,Lone Star Property Group (Property Manager) 63 days outstanding,Escalate collection,Open
+EX00594,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31524,2026-09-29,245.1,Lone Star Property Group (Property Manager) 62 days outstanding,Escalate collection,Open
+EX00595,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31527,2026-09-29,301.5,Lucia Davis (Residential) 62 days outstanding,Escalate collection,Open
+EX00596,AR,Customer payments,Duplicate export row,Medium,SQ260930009600,2026-09-30,99.0,Square transaction SQ260930009600 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00597,AR,Operations,High callback rate,Medium,T07 2026Q3,2026-09-30,0.0,T07: 18 warranty callbacks on 298 jobs (6.0%) in 2026Q3,Coaching / ride-along review,Open
+EX00598,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31544,2026-09-30,99.0,Jennifer Kowalski (Residential) 61 days outstanding,Escalate collection,Open
+EX00599,AR,Receivables,Invoice overdue 60+ days,Medium,HCP-31545,2026-09-30,292.02,Lone Star Property Group (Property Manager) 61 days outstanding,Escalate collection,Open
+EX00600,AR,Receivables,Written off (120-day rule),Low,HCP-26658,2026-09-30,397.79,Kimberly Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00601,AR,Receivables,Written off (120-day rule),Low,HCP-26792,2026-09-30,350.59,Matthew Lopez balance written off to bad debt,Confirm write-off approval,Open
+EX00602,AR,Receivables,Written off (120-day rule),Low,HCP-27342,2026-09-30,251.21,Carol Wright balance written off to bad debt,Confirm write-off approval,Open
+EX00603,AR,Receivables,Written off (120-day rule),Low,HCP-27343,2026-09-30,149.0,Mateo Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00604,AR,Receivables,Written off (120-day rule),Low,HCP-27367,2026-09-30,192.85,Tunde Lee balance written off to bad debt,Confirm write-off approval,Open
+EX00605,AR,Receivables,Written off (120-day rule),Low,HCP-27448,2026-09-30,259.58,Fatima Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00606,AR,Receivables,Written off (120-day rule),Low,HCP-27458,2026-09-30,341.78,Sandra Walker balance written off to bad debt,Confirm write-off approval,Open
+EX00607,AR,Receivables,Written off (120-day rule),Low,HCP-27462,2026-09-30,468.04,Kevin Harris balance written off to bad debt,Confirm write-off approval,Open
+EX00608,AR,Receivables,Written off (120-day rule),Low,HCP-27470,2026-09-30,99.0,Elizabeth Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00609,AR,Receivables,Written off (120-day rule),Low,HCP-27492,2026-09-30,160.35,Sarah Flores balance written off to bad debt,Confirm write-off approval,Open
+EX00610,AR,Receivables,Written off (120-day rule),Low,HCP-27551,2026-09-30,99.0,Sandra Rodriguez balance written off to bad debt,Confirm write-off approval,Open
+EX00611,AR,Expenses,Uncategorized expense,Low,E002183,2026-10-02,234.75,'AMZN MKTP US*2K4645' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00612,AR,Customer payments,Duplicate customer payment / overpayment,High,P021252,2026-10-07,418.35,Zelle payment on HCP-31617 exceeds open balance by $418.35,Refund customer or hold as credit,Open
+EX00613,AR,Customer payments,Duplicate customer payment / overpayment,High,P021324,2026-10-09,561.28,Zelle payment on HCP-31697 exceeds open balance by $561.28,Refund customer or hold as credit,Open
+EX00614,AR,Customer payments,Refund issued,Low,HCP-31404,2026-10-09,361.56,Square refund on HCP-31404 (Noah Green),Confirm credit memo approval,Open
+EX00615,AR,Receivables,Partial payment - balance open,Medium,HCP-31914,2026-10-13,43.54,Cedar Ridge HOA Services: paid $391.86 of $435.40,Follow up for balance or approve adjustment,Open
+EX00616,AR,Receivables,Partial payment - balance open,Medium,HCP-31944,2026-10-13,306.19,Kimberly Ramirez: paid $459.29 of $765.48,Follow up for balance or approve adjustment,Open
+EX00617,AR,Receivables,Partial payment - balance open,Medium,HCP-32027,2026-10-16,230.86,Jessica Murphy: paid $346.28 of $577.14,Follow up for balance or approve adjustment,Open
+EX00618,AR,Receivables,Partial payment - balance open,Medium,HCP-32029,2026-10-16,9.9,Cedar Ridge HOA Services: paid $89.10 of $99.00,Follow up for balance or approve adjustment,Open
+EX00619,AR,Customer payments,Unmatched receipt,High,P021602,2026-10-19,312.5,Zelle receipt from 'K Oyelaran' memo 'nan' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00620,AR,Customer payments,Refund issued,Low,HCP-31835,2026-10-21,386.42,Square refund on HCP-31835 (Emily Clark),Confirm credit memo approval,Open
+EX00621,AR,Receivables,Partial payment - balance open,Medium,HCP-32238,2026-10-23,39.6,Mei Ramirez: paid $59.40 of $99.00,Follow up for balance or approve adjustment,Open
+EX00622,AR,Customer payments,Refund issued,Low,HCP-31685,2026-10-24,19.8,Square refund on HCP-31685 (Liam Wilson),Confirm credit memo approval,Open
+EX00623,AR,Customer payments,Refund issued,Low,HCP-32165,2026-10-24,89.61,Square refund on HCP-32165 (Maria Robinson),Confirm credit memo approval,Open
+EX00624,AR,Receivables,Partial payment - balance open,Medium,HCP-32266,2026-10-24,44.7,Ashley Campbell: paid $104.30 of $149.00,Follow up for balance or approve adjustment,Open
+EX00625,AR,Customer payments,Duplicate export row,Medium,SQ261029009953,2026-10-29,296.28,Square transaction SQ261029009953 appears twice in the export; second copy excluded,No action on cash; confirm export settings,Open
+EX00626,AR,Expenses,Uncategorized expense,Low,E002257,2026-10-30,194.77,'AMZN MKTP US*2K4339' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00627,AR,Receivables,Partial payment - balance open,Medium,HCP-32451,2026-10-30,9.9,Cedar Ridge HOA Services: paid $89.10 of $99.00,Follow up for balance or approve adjustment,Open
+EX00628,AR,Receivables,Partial payment - balance open,Medium,HCP-32474,2026-10-31,140.4,Lisa Kowalski: paid $210.59 of $350.99,Follow up for balance or approve adjustment,Open
+EX00629,AR,Receivables,Written off (120-day rule),Low,HCP-27622,2026-10-31,263.92,Kimberly Hernandez balance written off to bad debt,Confirm write-off approval,Open
+EX00630,AR,Receivables,Written off (120-day rule),Low,HCP-27697,2026-10-31,508.12,Patricia Brown balance written off to bad debt,Confirm write-off approval,Open
+EX00631,AR,Receivables,Written off (120-day rule),Low,HCP-28007,2026-10-31,99.0,Thomas Haddad balance written off to bad debt,Confirm write-off approval,Open
+EX00632,AR,Receivables,Written off (120-day rule),Low,HCP-28020,2026-10-31,430.39,Elizabeth Wilson balance written off to bad debt,Confirm write-off approval,Open
+EX00633,AR,Receivables,Written off (120-day rule),Low,HCP-28051,2026-10-31,71.52,Brian Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00634,AR,Receivables,Written off (120-day rule),Low,HCP-28181,2026-10-31,99.0,Emily Green balance written off to bad debt,Confirm write-off approval,Open
+EX00635,AR,Receivables,Written off (120-day rule),Low,HCP-28260,2026-10-31,99.0,Joshua Cruz balance written off to bad debt,Confirm write-off approval,Open
+EX00636,AR,Receivables,Written off (120-day rule),Low,HCP-28273,2026-10-31,330.27,Mark Martinez balance written off to bad debt,Confirm write-off approval,Open
+EX00637,AR,Receivables,Written off (120-day rule),Low,HCP-28352,2026-10-31,458.47,Sarah Clark balance written off to bad debt,Confirm write-off approval,Open
+EX00638,AR,Receivables,Written off (120-day rule),Low,HCP-28408,2026-10-31,59.6,Susan Clark balance written off to bad debt,Confirm write-off approval,Open
+EX00639,AR,Receivables,Written off (120-day rule),Low,HCP-28495,2026-10-31,99.0,Brian Gonzalez balance written off to bad debt,Confirm write-off approval,Open
+EX00640,AR,Receivables,Written off (120-day rule),Low,HCP-28598,2026-10-31,687.87,Mei Torres balance written off to bad debt,Confirm write-off approval,Open
+EX00641,AR,Receivables,Written off (120-day rule),Low,HCP-28611,2026-10-31,397.25,Paul Scott balance written off to bad debt,Confirm write-off approval,Open
+EX00642,AR,Customer payments,Refund issued,Low,HCP-32235,2026-11-03,19.8,Square refund on HCP-32235 (Steven King),Confirm credit memo approval,Open
+EX00643,AR,Receivables,Partial payment - balance open,Medium,HCP-32523,2026-11-03,243.67,Kenneth Haddad: paid $568.58 of $812.25,Follow up for balance or approve adjustment,Open
+EX00644,AR,Receivables,Partial payment - balance open,Medium,HCP-32630,2026-11-05,49.5,Betty Miller: paid $49.50 of $99.00,Follow up for balance or approve adjustment,Open
+EX00645,AR,Receivables,Partial payment - balance open,Medium,HCP-32668,2026-11-06,180.22,Mateo Allen: paid $180.22 of $360.44,Follow up for balance or approve adjustment,Open
+EX00646,AR,Receivables,Partial payment - balance open,Medium,HCP-32705,2026-11-09,140.17,Linda Anderson: paid $140.18 of $280.35,Follow up for balance or approve adjustment,Open
+EX00647,AR,Expenses,Uncategorized expense,Low,E002299,2026-11-13,107.55,'AMZN MKTP US*2K4334' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00648,AR,Customer payments,Refund issued,Low,HCP-32587,2026-11-15,156.81,Square refund on HCP-32587 (Ashley Adams),Confirm credit memo approval,Open
+EX00649,AR,Receivables,Partial payment - balance open,Medium,HCP-32938,2026-11-16,39.6,Mei Young: paid $59.40 of $99.00,Follow up for balance or approve adjustment,Open
+EX00650,AR,Receivables,Partial payment - balance open,Medium,HCP-32947,2026-11-16,210.12,Michael Taylor: paid $315.19 of $525.31,Follow up for balance or approve adjustment,Open
+EX00651,AR,Customer payments,Duplicate customer payment / overpayment,High,P022506,2026-11-18,505.4,Zelle payment on HCP-32885 exceeds open balance by $505.40,Refund customer or hold as credit,Open
+EX00652,AR,Receivables,Partial payment - balance open,Medium,HCP-33156,2026-11-21,175.97,Michael Green: paid $263.96 of $439.93,Follow up for balance or approve adjustment,Open
+EX00653,AR,Receivables,Partial payment - balance open,Medium,HCP-33160,2026-11-21,204.02,Carlos Wilson: paid $306.03 of $510.05,Follow up for balance or approve adjustment,Open
+EX00654,AR,Customer payments,Refund issued,Low,HCP-32879,2026-11-22,262.87,Square refund on HCP-32879 (Joseph Flores),Confirm credit memo approval,Open
+EX00655,AR,Customer payments,Refund issued,Low,HCP-32618,2026-11-23,73.23,Square refund on HCP-32618 (Olivia Brown),Confirm credit memo approval,Open
+EX00656,AR,Receivables,Partial payment - balance open,Medium,HCP-33173,2026-11-23,235.76,Emily Harris: paid $550.12 of $785.88,Follow up for balance or approve adjustment,Open
+EX00657,AR,Receivables,Partial payment - balance open,Medium,HCP-33201,2026-11-23,463.8,Betty Williams: paid $463.80 of $927.60,Follow up for balance or approve adjustment,Open
+EX00658,AR,Customer payments,Unmatched receipt,Medium,P022697,2026-11-24,228.4,Zelle receipt from 'J Smythe' memo 'repair' has no matching invoice,Identify payer; apply to invoice or reclassify,Open
+EX00659,AR,Customer payments,Duplicate customer payment / overpayment,High,P022762,2026-11-27,99.0,Zelle payment on HCP-33301 exceeds open balance by $99.00,Refund customer or hold as credit,Open
+EX00660,AR,Expenses,Uncategorized expense,Low,E002337,2026-11-27,38.6,'AMZN MKTP US*2K4668' matched no categorization rule; defaulted to 6099,Assign category / add rule,Open
+EX00661,AR,Receivables,Partial payment - balance open,Medium,HCP-33299,2026-11-27,217.96,William Ramirez: paid $217.97 of $435.93,Follow up for balance or approve adjustment,Open
+EX00662,AR,Technician payouts,Outstanding technician payout,Low,PO00608,2026-11-29,5605.41,T01 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00663,AR,Technician payouts,Outstanding technician payout,Low,PO00609,2026-11-29,4446.69,T02 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00664,AR,Technician payouts,Outstanding technician payout,Low,PO00610,2026-11-29,3972.2,T03 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00665,AR,Technician payouts,Outstanding technician payout,Low,PO00611,2026-11-29,3013.15,T04 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00666,AR,Technician payouts,Outstanding technician payout,Low,PO00612,2026-11-29,3230.06,T06 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00667,AR,Technician payouts,Outstanding technician payout,Low,PO00613,2026-11-29,2419.58,T07 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00668,AR,Technician payouts,Outstanding technician payout,Low,PO00614,2026-11-29,2912.69,T08 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00669,AR,Technician payouts,Outstanding technician payout,Low,PO00615,2026-11-29,2679.19,T09 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00670,AR,Technician payouts,Outstanding technician payout,Low,PO00616,2026-11-29,3368.99,T10 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00671,AR,Technician payouts,Outstanding technician payout,Low,PO00617,2026-11-29,3624.27,T11 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00672,AR,Technician payouts,Outstanding technician payout,Low,PO00618,2026-11-29,3393.2,T12 commission for 2026-11-16..2026-11-29 scheduled next run,Accrue at month end,Open
+EX00673,AR,Receivables,Written off (120-day rule),Low,HCP-28670,2026-11-30,274.9,Hiro Murphy balance written off to bad debt,Confirm write-off approval,Open
+EX00674,AR,Receivables,Written off (120-day rule),Low,HCP-28767,2026-11-30,115.27,Daniel Sanchez balance written off to bad debt,Confirm write-off approval,Open
+EX00675,AR,Receivables,Written off (120-day rule),Low,HCP-28795,2026-11-30,99.0,Charles Baker balance written off to bad debt,Confirm write-off approval,Open
+EX00676,AR,Receivables,Written off (120-day rule),Low,HCP-28805,2026-11-30,439.1,Mark Miller balance written off to bad debt,Confirm write-off approval,Open
+EX00677,AR,Receivables,Written off (120-day rule),Low,HCP-28881,2026-11-30,149.75,Ethan Thomas balance written off to bad debt,Confirm write-off approval,Open
+EX00678,AR,Receivables,Written off (120-day rule),Low,HCP-28930,2026-11-30,303.02,Ava Anderson balance written off to bad debt,Confirm write-off approval,Open
+EX00679,AR,Receivables,Written off (120-day rule),Low,HCP-29134,2026-11-30,149.0,Sofia Reyes balance written off to bad debt,Confirm write-off approval,Open
+EX00680,AR,Receivables,Written off (120-day rule),Low,HCP-29139,2026-11-30,288.6,Joshua Rivera balance written off to bad debt,Confirm write-off approval,Open
+EX00681,AR,Receivables,Written off (120-day rule),Low,HCP-29290,2026-11-30,149.0,Anthony Allen balance written off to bad debt,Confirm write-off approval,Open
+EX00682,AR,Receivables,Written off (120-day rule),Low,HCP-29436,2026-11-30,186.16,James Rivera balance written off to bad debt,Confirm write-off approval,Open
+EX00683,AR,Receivables,Written off (120-day rule),Low,HCP-29483,2026-11-30,206.45,Patricia Wilson balance written off to bad debt,Confirm write-off approval,Open
+EX00684,AR,Receivables,Written off (120-day rule),Low,HCP-29523,2026-11-30,773.05,Mateo Wright balance written off to bad debt,Confirm write-off approval,Open
+EX00685,AR,Receivables,Written off (120-day rule),Low,HCP-29537,2026-11-30,99.0,Hiro Taylor balance written off to bad debt,Confirm write-off approval,Open
+EX00686,AR,Receivables,Written off (120-day rule),Low,HCP-29558,2026-11-30,502.66,Mateo Lewis balance written off to bad debt,Confirm write-off approval,Open
+EX00687,AR,Technician payouts,Outstanding technician payout,Low,PO00619,2026-12-13,321.04,T01 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00688,AR,Technician payouts,Outstanding technician payout,Low,PO00620,2026-12-13,304.41,T02 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00689,AR,Technician payouts,Outstanding technician payout,Low,PO00621,2026-12-13,352.16,T03 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00690,AR,Technician payouts,Outstanding technician payout,Low,PO00622,2026-12-13,94.24,T04 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00691,AR,Technician payouts,Outstanding technician payout,Low,PO00623,2026-12-13,77.7,T06 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00692,AR,Technician payouts,Outstanding technician payout,Low,PO00624,2026-12-13,293.29,T07 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00693,AR,Technician payouts,Outstanding technician payout,Low,PO00625,2026-12-13,316.04,T09 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00694,AR,Technician payouts,Outstanding technician payout,Low,PO00626,2026-12-13,115.41,T10 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00695,AR,Technician payouts,Outstanding technician payout,Low,PO00627,2026-12-13,133.34,T11 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00696,AR,Technician payouts,Outstanding technician payout,Low,PO00628,2026-12-13,653.44,T12 commission for 2026-11-30..2026-12-13 scheduled next run,Accrue at month end,Open
+EX00697,BB,Expenses,High-value expense,Medium,E002427,2024-06-18,2900.0,"'MARKHAM IP LAW TRADEMARK FILING' $2,900.00 is 3.2x the typical 6080 transaction",Confirm approval and coding,Open
+EX00698,BB,Creator payouts,Creator invoice audit failure,High,CR03-202503,2025-04-05,600.0,"@dermdaniel: Rate $2,000 vs contract $1,800",Recover overpayment,Open
+EX00699,BB,Subscriptions,Charged after cancellation,High,SUB05,2025-10-01,80.0,Later charged after cancellation on 2025-09-15,Request refund from vendor,Open
+EX00700,BB,Subscriptions,Charged after cancellation,High,SUB05,2025-11-01,80.0,Later charged after cancellation on 2025-09-15,Request refund from vendor,Open
+EX00701,BB,Creator payouts,Creator invoice audit failure,High,CR05-202511,2025-12-02,250.0,"@cleanbeautykai: Billed 4 videos, 3 published",Recover overpayment,Open
+EX00702,BB,Creator payouts,Creator invoice audit failure,High,CR07-202602,2026-03-02,38.46,@routinewithrae: Commission $978.91 vs $940.45 net of refunds,Recover overpayment,Open
+EX00703,BB,Fulfillment,3PL invoice variance,High,3PL-202603,2026-04-07,1852.2,"Billed 3,259 orders, Shopify/TikTok shipped 3,049",Dispute; short-pay variance,Open
+EX00704,BB,Creator payouts,Duplicate creator invoice,High,CR12-202605-B,2026-06-10,3000.0,@glamgrandma: Duplicate invoice for service month,Recover overpayment,Open
+EX00705,BB,Marketing attribution,Creator code used with no recent content,Medium,CR11 2026-07,2026-07-31,663.33,90 orders used CR11's code with no video in the prior 14 days (discount $663),Check coupon sites; rotate code,Open
+EX00706,BB,Subscriptions,Duplicate subscription charge,High,SUB02,2026-08-03,720.0,Klaviyo charged twice in Aug 2026,Request refund from vendor,Open
+EX00707,BB,Marketing attribution,Creator code used with no recent content,Medium,CR11 2026-08,2026-08-31,826.05,114 orders used CR11's code with no video in the prior 14 days (discount $826),Check coupon sites; rotate code,Open
+EX00708,BB,Marketing attribution,Creator code used with no recent content,Medium,CR11 2026-09,2026-09-30,949.51,116 orders used CR11's code with no video in the prior 14 days (discount $950),Check coupon sites; rotate code,Open
+EX00709,BB,Marketing attribution,Creator code used with no recent content,Medium,CR11 2026-10,2026-10-31,873.82,113 orders used CR11's code with no video in the prior 14 days (discount $874),Check coupon sites; rotate code,Open
+EX00710,BB,Creator payouts,Creator invoice overdue,Medium,CR01-202610,2026-11-03,522.17,@glowwithmaya invoice unpaid 27 days,Approve and pay,Open
+EX00711,BB,Marketing attribution,Creator code used with no recent content,Medium,CR11 2026-11,2026-11-30,1045.13,"138 orders used CR11's code with no video in the prior 14 days (discount $1,045)",Check coupon sites; rotate code,Open
+EX00712,BB,Subscriptions,Unused seats,Low,SUB03,2026-11-30,100.0,Canva Teams: 1 of 5 seats unused,Remove seats before renewal,Open
+EX00713,BB,Subscriptions,Unused seats,Low,SUB06,2026-11-30,336.0,Google Workspace: 2 of 9 seats unused,Remove seats before renewal,Open
+EX00714,BB,Subscriptions,Annual renewal due within 45 days,Low,SUB03,2026-12-28,500.0,Canva Teams renews 2026-12-28 ($500),Confirm renewal or cancel,Open
+EX00715,BB,Subscriptions,Annual renewal due within 45 days,Low,SUB07,2027-01-05,480.0,Notion renews 2027-01-05 ($480),Confirm renewal or cancel,Open
