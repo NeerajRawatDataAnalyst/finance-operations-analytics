@@ -633,7 +633,7 @@ def build_weekly_pnl():
         "Variable revenue and costs are recognised on their posting date. Fixed monthly costs (rent, salaries, insurance, software, professional fees) are spread evenly over the days of the month so weeks are comparable. Monthly totals are unchanged (tested).",
         "Weeks run Monday to Sunday. Only complete weeks up to Sunday 29 Nov 2026 are listed.",
         "",
-        "Tabs: Weekly P&L, 13-Week Trend (with chart), Technician Weekly, Monthly P&L, Budget vs Actual, Data_* (pipeline output), Lists.",
+        "Tabs: Weekly P&L, 13-Week Trend (with chart), Technician Weekly, Technician Page (one technician per page, pick from a drop-down), Weekly Cash Flow (cash basis, 13 weeks), Monthly P&L, Budget vs Actual, Data_* (pipeline output), Lists.",
         "Data source: python/run_pipeline.py -> data/processed/pnl_weekly.csv, pnl_monthly.csv, fact_budget.csv, job_profitability.csv.",
     ])
     ls = wb.create_sheet("Lists")
@@ -939,6 +939,146 @@ def build_weekly_pnl():
     bch.roundedCorners = False; bch.legend.position = "b"; bch.legend.overlay = False
     bch.x_axis.delete = False; bch.y_axis.delete = False
     bv.add_chart(bch, "A24")
+
+    # ---- Technician page: one technician, one page (copy-free: pick from the drop-down)
+    techs = load("dim_technician")
+    header(ls, 3, 9, ["Technician", "Tech id"], [24, 10])
+    for i, t in enumerate(techs.itertuples(), start=4):
+        ls.cell(row=i, column=9, value=f"{t.tech_name} ({t.tech_id})")
+        ls.cell(row=i, column=10, value=t.tech_id)
+    tl1, tl2 = 4, 3 + len(techs)
+    tp = wb.create_sheet("Technician Page")
+    title(tp, "Technician page - one technician at a glance", "Synthetic data. Pick a technician (yellow); the week follows the Weekly P&L tab. Gross profit = revenue - parts - technician pay.")
+    for col, wd in zip("ABCDEFGHI", [26, 15, 15, 15, 15, 15, 15, 12, 13]):
+        tp.column_dimensions[col].width = wd
+    tp["A4"], tp["A5"] = "Technician", "Week start"
+    tp["A4"].font = tp["A5"].font = F_BOLD
+    input_cell(tp, "B4", f"{techs.iloc[0].tech_name} ({techs.iloc[0].tech_id})")
+    tp.merge_cells("B4:C4")
+    add_validation(tp, "B4", f"=Lists!$I${tl1}:$I${tl2}", "Technician")
+    tp["B5"] = "='Weekly P&L'!F5"; tp["B5"].font = F_LINK; tp["B5"].number_format = DT
+    tp["E4"] = "Tech id"; tp["F4"] = f"=INDEX(Lists!$J${tl1}:$J${tl2},MATCH(B4,Lists!$I${tl1}:$I${tl2},0))"
+    header(tp, 7, 1, ["This week vs last", "This week", "Prior week", "Change", "13-wk average"])
+    kpis = [("Jobs", "D", NUM), ("Revenue (customer paid)", "F", USD), ("Parts cost", "G", USD), ("Technician pay", "H", USD), ("Gross profit", "I", USD)]
+    def tsum(col, off):
+        return f'SUMIFS({TW(col)},{TW("A")},$F$4,{TW("C")},$B$5-{off})'
+    for i, (lab, col, fmt) in enumerate(kpis):
+        r = 8 + i
+        tp.cell(row=r, column=1, value=lab).font = F_B
+        tp.cell(row=r, column=2, value=f"={tsum(col, 0)}")
+        tp.cell(row=r, column=3, value=f"={tsum(col, 7)}")
+        tp.cell(row=r, column=4, value=f"=B{r}-C{r}")
+        tp.cell(row=r, column=5, value=f'=SUMIFS({TW(col)},{TW("A")},$F$4,{TW("C")},">"&($B$5-91),{TW("C")},"<="&$B$5)/13')
+        for c in range(1, 6):
+            tp.cell(row=r, column=c).border = BOX
+            if c > 1:
+                tp.cell(row=r, column=c).number_format = fmt
+    derived = [("Average ticket", "=IFERROR({c}9/{c}8,0)", USD), ("Gross profit per job", "=IFERROR({c}12/{c}8,0)", USD),
+               ("Gross margin", "=IFERROR({c}12/{c}9,0)", PCT), ("Parts % of revenue", "=IFERROR({c}10/{c}9,0)", PCT)]
+    for i, (lab, f, fmt) in enumerate(derived):
+        r = 13 + i
+        tp.cell(row=r, column=1, value=lab).font = F_BOLD
+        for c, L in ((2, "B"), (3, "C"), (5, "E")):
+            tp.cell(row=r, column=c, value=f.format(c=L)).number_format = fmt
+        tp.cell(row=r, column=4, value=f"=B{r}-C{r}").number_format = fmt
+        for c in range(1, 6):
+            tp.cell(row=r, column=c).border = BOX
+    tp.conditional_formatting.add("D9:D9", CellIsRule(operator="lessThan", formula=["0"], fill=RED_F))
+    tp.conditional_formatting.add("D12:D16", CellIsRule(operator="lessThan", formula=["0"], fill=RED_F))
+    tp.conditional_formatting.add("D12:D16", CellIsRule(operator="greaterThan", formula=["0"], fill=GRN_F))
+    tp.conditional_formatting.add("D10:D11", CellIsRule(operator="greaterThan", formula=["0"], fill=AMB_F))
+    header(tp, 19, 1, ["Week start", "Jobs", "Revenue", "Parts", "Technician pay", "Gross profit", "Avg ticket", "Margin", "GP / job"])
+    for i in range(13):
+        r = 20 + i
+        tp.cell(row=r, column=1, value=f"=$B$5-{7 * (12 - i)}").number_format = DT
+        for c, col in zip(range(2, 7), "DFGHI"):
+            tp.cell(row=r, column=c, value=f'=SUMIFS({TW(col)},{TW("A")},$F$4,{TW("C")},$A{r})')
+        tp.cell(row=r, column=7, value=f"=IFERROR(C{r}/B{r},0)")
+        tp.cell(row=r, column=8, value=f"=IFERROR(F{r}/C{r},0)")
+        tp.cell(row=r, column=9, value=f"=IFERROR(F{r}/B{r},0)")
+        for c in range(1, 10):
+            cell = tp.cell(row=r, column=c)
+            cell.border, cell.font = BOX, F_B
+            if c > 1:
+                cell.number_format = NUM if c == 2 else (PCT if c == 8 else USD)
+    tp.conditional_formatting.add("F20:F32", DataBarRule(start_type="min", end_type="max", color="0F766E"))
+    tch = LineChart()
+    tch.title, tch.height, tch.width = "Revenue and gross profit, last 13 weeks", 7.5, 17
+    tch.add_data(Reference(tp, min_col=3, max_col=3, min_row=19, max_row=32), titles_from_data=True)
+    tch.add_data(Reference(tp, min_col=6, max_col=6, min_row=19, max_row=32), titles_from_data=True)
+    tch.set_categories(Reference(tp, min_col=1, min_row=20, max_row=32))
+    tch.y_axis.number_format = '$#,##0'; tch.x_axis.number_format = "dd mmm"
+    tch.roundedCorners = False; tch.legend.position = "b"; tch.legend.overlay = False
+    tch.x_axis.delete = False; tch.y_axis.delete = False
+    for srs in tch.series:
+        srs.smooth = False
+    tp.add_chart(tch, "K7")
+    tp.freeze_panes = "A7"
+
+    # ---- Weekly cash flow (direct method, cash basis)
+    cash = load("fact_cash", parse_dates=["cash_date"])
+    cash["week_start"] = cash.cash_date - pd.to_timedelta(cash.cash_date.dt.weekday, unit="D")
+    cw_ = cash.groupby(["entity_id", "week_start", "cash_category"], as_index=False).amount.sum()
+    cw_["amount"] = cw_.amount.round(2)
+    c1, c2 = data_tab("Data_CashWeekly", cw_, "tblCashWeekly", {"week_start": DT, "amount": USD2})
+    CW = lambda c: f"Data_CashWeekly!${c}${c1}:${c}${c2}"
+    ob = pd.read_csv(ROOT / "data" / "raw" / "shared" / "opening_balances.csv")
+    header(ls, 3, 12, ["Entity code", "Opening cash 1 Jan 2024"], [12, 22])
+    for i, o in enumerate(ob.itertuples(), start=4):
+        ls.cell(row=i, column=12, value=o.entity_id)
+        ls.cell(row=i, column=13, value=float(o.opening_cash)).number_format = USD
+    ob1, ob2 = 4, 3 + len(ob)
+    cats = [c for c in ["Customer receipts", "Customer refunds", "Processing fees", "Technician payouts", "Parts suppliers",
+                        "Creator payouts", "Inventory purchases", "Fulfillment (3PL)", "Software subscriptions", "Operating expenses",
+                        "Sales tax remitted", "Owner distributions & contributions"] if c in set(cw_.cash_category)]
+    cf = wb.create_sheet("Weekly Cash Flow")
+    title(cf, "Weekly cash flow - last 13 weeks", "Cash basis (money actually in and out of the bank). Entity and week follow the Weekly P&L tab.")
+    cf["A4"] = "Entity"; cf["B4"] = "='Weekly P&L'!B4"; cf["B4"].font = F_LINK
+    cf["A5"] = "Week ending"; cf["B5"] = "='Weekly P&L'!F5"; cf["B5"].font = F_LINK; cf["B5"].number_format = DT
+    cf["C4"] = "='Weekly P&L'!F4"; cf["C4"].font = F_LINK
+    cols = ["Week start", "Opening cash"] + cats + ["Net cash flow", "Closing cash"]
+    header(cf, 7, 1, cols, [12, 14] + [13] * len(cats) + [14, 14])
+    ncat = len(cats)
+    for i in range(13):
+        r = 8 + i
+        cf.cell(row=r, column=1, value=f"=$B$5-{7 * (12 - i)}").number_format = DT
+        cf.cell(row=r, column=2, value=f'=SUMIFS(Lists!$M${ob1}:$M${ob2},Lists!$L${ob1}:$L${ob2},$C$4)+SUMIFS({CW("D")},{CW("A")},$C$4,{CW("B")},"<"&$A{r})')
+        for j, cat in enumerate(cats):
+            cf.cell(row=r, column=3 + j, value=f'=SUMIFS({CW("D")},{CW("A")},$C$4,{CW("B")},$A{r},{CW("C")},"{cat}")')
+        L1, L2 = get_column_letter(3), get_column_letter(2 + ncat)
+        cf.cell(row=r, column=3 + ncat, value=f"=SUM({L1}{r}:{L2}{r})")
+        cf.cell(row=r, column=4 + ncat, value=f"=B{r}+{get_column_letter(3 + ncat)}{r}")
+        for c in range(1, 5 + ncat):
+            cell = cf.cell(row=r, column=c)
+            cell.border, cell.font = BOX, F_B
+            if c > 1:
+                cell.number_format = USD
+    tr_ = 21
+    cf.cell(row=tr_, column=1, value="13-week total").font = F_BOLD
+    for c in range(3, 4 + ncat):
+        L = get_column_letter(c)
+        cf.cell(row=tr_, column=c, value=f"=SUM({L}8:{L}20)").number_format = USD
+    for c in range(1, 5 + ncat):
+        cf.cell(row=tr_, column=c).fill = FILL_SEC
+        cf.cell(row=tr_, column=c).font = F_BOLD
+        cf.cell(row=tr_, column=c).border = BOX
+    NL, CL = get_column_letter(3 + ncat), get_column_letter(4 + ncat)
+    cf.conditional_formatting.add(f"{NL}8:{NL}20", CellIsRule(operator="lessThan", formula=["0"], fill=RED_F))
+    cf.conditional_formatting.add(f"{NL}8:{NL}20", CellIsRule(operator="greaterThan", formula=["0"], fill=GRN_F))
+    cf.conditional_formatting.add(f"{CL}8:{CL}20", DataBarRule(start_type="min", end_type="max", color="1F2A44"))
+    cch = BarChart()
+    cch.type, cch.title, cch.height, cch.width = "col", "Net cash flow by week", 7.5, 18
+    cch.add_data(Reference(cf, min_col=3 + ncat, max_col=3 + ncat, min_row=7, max_row=20), titles_from_data=True)
+    cch.set_categories(Reference(cf, min_col=1, min_row=8, max_row=20))
+    cch.y_axis.number_format = '$#,##0'; cch.x_axis.number_format = "dd mmm"
+    cch.roundedCorners = False; cch.legend.position = "b"; cch.legend.overlay = False
+    cch.x_axis.delete = False; cch.y_axis.delete = False
+    cch.x_axis.tickLblPos = "low"
+    cf.add_chart(cch, "A27")
+    cf.freeze_panes = "B8"
+
+    for name, pos in (("Technician Page", 4), ("Weekly Cash Flow", 5)):
+        wb.move_sheet(name, offset=pos - wb.sheetnames.index(name))
     wb.move_sheet("Lists", offset=len(wb.sheetnames))
     wb.active = 1
     p = OUT / "Weekly_PnL_Report.xlsx"

@@ -36,7 +36,7 @@ flowchart LR
     subgraph Validate["Validation"]
         S1[DuckDB: data-model.sql<br/>kpi-views.sql]
         S2[financial-validation.sql<br/>15 checks]
-        T1[pytest: 57 tests]
+        T1[pytest: 59 tests]
     end
 
     subgraph Outputs["Reporting"]
@@ -64,7 +64,7 @@ flowchart LR
 | Staging | `data/processed/stg_*` | One schema per source type; amounts parsed, dates typed, invoice numbers extracted | Downstream code never parses strings again |
 | Reconciliation | `data/processed/recon_*` | Payment-to-invoice matching, supplier, payout, creator, 3PL, payout and subscription audits | Separate from the P&L so the matching can be reviewed on its own |
 | Financial model | `fact_gl`, `fact_cash`, `balances_monthly`, marts | Accrual GL, direct cash flow, monthly balance sheet items, KPI marts | One GL feeds every report, so numbers agree everywhere |
-| Validation | `sql/`, `tests/` | 15 SQL checks and 57 pytest tests | Catches broken ties before a report is shared |
+| Validation | `sql/`, `tests/` | 15 SQL checks and 59 pytest tests | Catches broken ties before a report is shared |
 | Reporting | `excel/`, `google-sheets/`, `power-bi/`, `dashboards/` | Same numbers in each tool | Different users live in different tools |
 
 ## Data model

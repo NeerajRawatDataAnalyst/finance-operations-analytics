@@ -10,7 +10,7 @@ Requires Python 3.10+ (tested on 3.13).
 pip install -r requirements.txt
 python python/run_pipeline.py            # regenerate data and rebuild everything (about 2-3 min)
 python python/run_pipeline.py --skip-generate   # keep data/raw, rebuild the rest
-python -m pytest -q tests                # 57 tests
+python -m pytest -q tests                # 59 tests
 ```
 
 The workbooks in `excel/` are committed already calculated. `build_excel.py` writes formulas
@@ -48,7 +48,7 @@ Excel calculates them on open.
 * `Definitions`: every KPI formula in words.
 
 **Weekly_PnL_Report.xlsx**: choose an entity and week on `Weekly P&L`. `13-Week Trend`,
-`Technician Weekly`, `Monthly P&L` and `Budget vs Actual` follow the same pattern.
+`Technician Weekly`, `Technician Page` (pick a technician in B4), `Weekly Cash Flow`, `Monthly P&L` and `Budget vs Actual` follow the same pattern.
 
 **Payment_Reconciliation.xlsx**: the November 2026 close pack. Start on `Summary`. The AR
 roll-forward and the receipts-by-source proof must show RECONCILED and TIES. The `Payments`

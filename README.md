@@ -5,7 +5,7 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-model%20%26%20DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tests](https://img.shields.io/badge/tests-57%20passed-2ea44f?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-59%20passed-2ea44f?style=flat-square)
 ![SQL checks](https://img.shields.io/badge/SQL%20checks-15%2F15-2ea44f?style=flat-square)
 
 > **Portfolio case study on synthetic data.** Both businesses, every person, customer and creator, and
@@ -98,7 +98,7 @@ number, contains duplicates and partial payments, and lives in spreadsheets nobo
 | **Google Sheets** + Apps Script | Shared templates for teams that work in Sheets | Free, shared, and common in home-services businesses |
 | **Power BI** (DAX, Power Query M) | Semantic model and report design | For owners who want an interactive report; the PBIX is not included (see status) |
 | **matplotlib** | Dashboard images | Reproducible previews from the same data |
-| **pytest** | 57 tests | Proves planted issues are found and that tools agree |
+| **pytest** | 59 tests | Proves planted issues are found and that tools agree |
 
 ## 4. Architecture
 
@@ -120,14 +120,15 @@ designed in [docs/business-scenarios.md](docs/business-scenarios.md).
 
 ## 5. Screenshots
 
-The Excel image is a render of the real workbook. The other five are matplotlib previews built from
-the same tables and laid out to the Power BI report spec. They are **not** Power BI screenshots.
+The three Excel images are LibreOffice renders of the real workbooks. The other five are matplotlib previews
+built from the same tables and laid out to the Power BI report spec. They are **not** Power BI screenshots.
 
 | | |
 |---|---|
 | **Excel KPI dashboard** (live workbook) ![Excel KPI dashboard](dashboards/excel-kpi-dashboard.png) | **Weekly & monthly P&L** ![P&L](dashboards/pnl-dashboard.png) |
 | **Operational profitability** ![Technicians](dashboards/technician-performance.png) | **Marketing & creator performance** ![Creators](dashboards/creator-performance.png) |
 | **Expense & payment monitoring** ![Monitoring](dashboards/expense-payment-monitoring.png) | **Executive overview** ![Executive](dashboards/executive-overview.png) |
+| **Excel technician page** (live workbook) ![Technician page](dashboards/excel-technician-page.png) | **Excel weekly cash flow** (live workbook) ![Weekly cash flow](dashboards/excel-weekly-cash-flow.png) |
 
 ## 6. Key features
 
@@ -148,7 +149,7 @@ monthly balance proof that holds to within $0.59 over 70 entity-months.
 
 * `Finance_KPI_Dashboard.xlsx`: entity and month selectors, KPI tiles, P&L vs prior month and budget,
   12-month charts, technician, location, creator and product tables, exception summary.
-* `Weekly_PnL_Report.xlsx`: weekly P&L, 13-week trend, technician weekly, monthly P&L, budget vs actual.
+* `Weekly_PnL_Report.xlsx`: weekly P&L, 13-week trend, technician weekly table, a one-page **Technician Page** (pick a technician: this week vs last, 13-week trend and chart), a **Weekly Cash Flow** (cash basis, 13 weeks, by category, with closing cash), monthly P&L, budget vs actual.
 * `Payment_Reconciliation.xlsx`: November 2026 close pack; AR roll-forward (RECONCILED), receipts
   by source (TIES), formula-based re-match beside the engine's result, supplier, payout, creator
   and subscription audits.
@@ -157,7 +158,7 @@ monthly balance proof that holds to within $0.59 over 70 entity-months.
 398 Low), record, amount and suggested action.
 
 **Validation.** 15 SQL checks (invoice arithmetic, GL vs invoices, AR aging vs balance sheet, weekly
-vs monthly, cash roll-forward and more) and 57 pytest tests, all passing.
+vs monthly, cash roll-forward and more) and 59 pytest tests, all passing.
 
 ## 7. Challenges and solutions
 
@@ -208,7 +209,7 @@ pip install -r requirements.txt
 
 python python/run_pipeline.py                  # full rebuild, about 2-3 minutes
 python python/run_pipeline.py --skip-generate  # keep data/raw, rebuild the rest
-python -m pytest -q tests                      # 57 tests
+python -m pytest -q tests                      # 59 tests
 ```
 
 Open the workbooks in `excel/`. Usage, Power Query and PivotTable steps are in
@@ -231,7 +232,7 @@ Open the workbooks in `excel/`. Usage, Power Query and PivotTable steps are in
 | Power Query inside the .xlsx files | **Not connected**; M code provided in `power-bi/power-query/` |
 | Power BI model, DAX, Power Query, theme, report spec | Complete as documentation; DAX **not executed** |
 | **Power BI `.pbix` file** | **Incomplete: not included.** It cannot be built without Power BI Desktop. Build steps and the totals it must match are in `power-bi/data-model.md` |
-| Dashboard images | Excel image is a real render; the others are matplotlib previews |
+| Dashboard images | 3 Excel images are real renders of the workbooks; the other 5 are matplotlib previews |
 
 How each target role is covered is mapped in [docs/requirement-coverage.md](docs/requirement-coverage.md).
 
@@ -256,11 +257,11 @@ finance-operations-analytics/
 ├── python/               generate_data.py, data_processing.py, reconciliation.py,
 │                         build_financials.py, run_sql.py, build_excel.py,
 │                         build_sheets_templates.py, render_dashboards.py, run_pipeline.py
-├── dashboards/           6 PNG images
+├── dashboards/           8 PNG images
 ├── case-studies/         appliance-repair.md, creator-marketing.md
 ├── docs/                 architecture, financial-kpis, business-scenarios, automation,
 │                         project-guide, requirement-coverage, portfolio-review
-└── tests/                57 pytest tests
+└── tests/                59 pytest tests
 ```
 
 ---

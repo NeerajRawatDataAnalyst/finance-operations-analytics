@@ -93,3 +93,28 @@ def test_monthly_pnl_total_matches(wk_wb, load):
     op_row = next(r for r in range(8, 80) if ws.cell(row=r, column=1).value == "OPERATING PROFIT")
     k = load("kpi_monthly")
     assert abs(ws.cell(row=op_row, column=14).value - k[k.month.str.startswith("2026")].operating_profit.sum()) < 0.05
+
+
+def test_technician_page_matches_job_data(wk_wb):
+    """Technician Page (default technician, default week) equals job_profitability.csv."""
+    tp = wk_wb["Technician Page"]
+    tech = tp["F4"].value
+    wk = pd.Timestamp(tp["B5"].value)
+    jp = pd.read_csv(XL.parent / "data" / "processed" / "job_profitability.csv", parse_dates=["invoice_date"])
+    j = jp[(jp.tech_id == tech) & (jp.invoice_date >= wk) & (jp.invoice_date < wk + pd.Timedelta(days=7))]
+    assert tp["B8"].value == len(j)
+    assert tp["B9"].value == pytest.approx(j.revenue.sum(), abs=0.05)
+    assert tp["B12"].value == pytest.approx(j.gross_profit.sum(), abs=0.05)
+
+
+def test_weekly_cash_flow_ties_to_month_end_cash(wk_wb):
+    """Closing cash of the last full week + cash on 30 Nov 2026 = month-end cash in the balance sheet."""
+    cf = wk_wb["Weekly Cash Flow"]
+    hdr = [c.value for c in cf[7]]
+    closing = cf.cell(row=20, column=hdr.index("Closing cash") + 1).value
+    cash = pd.read_csv(XL.parent / "data" / "processed" / "fact_cash.csv", parse_dates=["cash_date"])
+    after = cash[cash.cash_date > pd.Timestamp(cf["B5"].value) + pd.Timedelta(days=6)]
+    after = after[after.cash_date <= "2026-11-30"].amount.sum()
+    bal = pd.read_csv(XL.parent / "data" / "processed" / "balances_monthly.csv")
+    month_end = bal[bal.month == "2026-11-01"].cash.sum()
+    assert closing + after == pytest.approx(month_end, abs=1.0)

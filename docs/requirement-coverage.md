@@ -20,7 +20,7 @@ All data is synthetic. Nothing here describes work done for a real client.
 | Expense categorization | `data/reference/expense_rules.csv` (priority-ordered rules) applied in `data_processing.py`; unmatched lines go to 6099 "Needs review" | Built | Rules are data, not code, so finance can edit them |
 | Creator payments | `recon_bb_creator_invoices.csv`, `Payment_Reconciliation.xlsx` Creators and Creator Audit sheets, `06_creator_payout_tracker.csv` | Built | Flat fee on publish, commission on attributed orders, reversal on refund |
 | Subscription tracking | `recon_bb_subscriptions.csv` / `_charges.csv`: charge after cancel, duplicate charge, renewals due, unused seats | Built | |
-| Cash flow | `fact_cash.csv` (direct method), `balances_monthly.csv`, `v_cash_flow_monthly`, cash tiles in Excel and dashboards | Built | Cash roll-forward checked every month (SQL check 14) |
+| Cash flow | `fact_cash.csv` (direct method), `balances_monthly.csv`, `v_cash_flow_monthly`, Weekly Cash Flow sheet (13 weeks by category, opening and closing cash) | Built | Cash roll-forward checked every month (SQL check 14); weekly closing cash ties to month-end cash (test) |
 | Weekly / monthly P&L | `pnl_weekly.csv`, `pnl_monthly.csv`, `Weekly_PnL_Report.xlsx` | Built | Weekly view prorates fixed monthly costs by day and ties to monthly (SQL check 10) |
 | Product profitability | `product_monthly.csv` (contribution after COGS, fulfilment, fees, refunds); `v_product_direct_pnl`; Creators & Products sheet | Built | SPF has 22.5% contribution vs about 49% average |
 | Creator profitability | `creator_monthly.csv`, `v_creator_roi`, Marketing & Creator dashboard | Built | Code-based last-touch attribution, labelled as such; not proof of incrementality |
@@ -34,7 +34,7 @@ All data is synthetic. Nothing here describes work done for a real client.
 | Requirement | Where it is demonstrated | Status | Notes |
 |---|---|---|---|
 | Weekly P&L | `Weekly_PnL_Report.xlsx` (week selector, vs prior week, 13-week trend) | Built | |
-| Technician profitability | `technician_monthly.csv`, `v_technician_scorecard`, Technicians sheet, Technician Weekly sheet | Built | Finds T07: GP/job $160 vs about $190, parts 25.9% of revenue |
+| Technician profitability | `technician_monthly.csv`, `v_technician_scorecard`, Technicians sheet, Technician Weekly sheet, one-page Technician Page with selector | Built | Finds T07: GP/job $160 vs about $190, parts 25.9% of revenue |
 | Job-level profitability | `job_profitability.csv` (revenue, parts cost, commission, GP per job) | Built | Ties to GL (SQL check 15) |
 | Revenue / payment reconciliation | 5-rule matching engine across Square, Zelle, Venmo, cash/check; `Payment_Reconciliation.xlsx` Summary with AR roll-forward | Built | 99.92% auto-match; 18 unmatched ($4.5k) left for review |
 | Partial payments, refunds, fees, duplicates | Invoice status engine, refund handling, Square fees, export-duplicate detection | Built | |

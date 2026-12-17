@@ -407,10 +407,10 @@ def monitoring():
 
 
 # ============================================================================ Excel render (LibreOffice)
-def excel_screenshot():
-    """Render the Dashboard tab of the real Excel workbook to PNG via LibreOffice (headless)."""
+def excel_screenshot(book="Finance_KPI_Dashboard.xlsx", sheet="Dashboard", area="A1:P52", out_name="excel-kpi-dashboard.png"):
+    """Render one tab of a real Excel workbook to PNG via LibreOffice (headless)."""
     from openpyxl import load_workbook
-    src = ROOT / "excel" / "Finance_KPI_Dashboard.xlsx"
+    src = ROOT / "excel" / book
     if not shutil.which("soffice") or not shutil.which("pdftoppm"):
         print("  LibreOffice/pdftoppm not available - skipping Excel render")
         return
@@ -418,14 +418,14 @@ def excel_screenshot():
         tmp = Path(td) / "dash.xlsx"
         wb = load_workbook(src)
         for ws in wb.worksheets:
-            if ws.title != "Dashboard":
+            if ws.title != sheet:
                 ws.sheet_state = "hidden"
-        d = wb["Dashboard"]
+        d = wb[sheet]
         d.page_setup.orientation = "landscape"
         d.page_setup.fitToWidth, d.page_setup.fitToHeight = 1, 1
         d.sheet_properties.pageSetUpPr.fitToPage = True
-        d.print_area = "A1:P52"
-        wb.active = wb.sheetnames.index("Dashboard")
+        d.print_area = area
+        wb.active = wb.sheetnames.index(sheet)
         wb.save(tmp)
         subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", td, str(tmp)], capture_output=True, timeout=240)
         pdf = Path(td) / "dash.pdf"
@@ -434,12 +434,12 @@ def excel_screenshot():
             return
         subprocess.run(["pdftoppm", "-png", "-r", "130", "-f", "1", "-l", "1", str(pdf), str(Path(td) / "page")], check=True)
         page = sorted(Path(td).glob("page*.png"))[0]
-        dst = OUT / "excel-kpi-dashboard.png"
+        dst = OUT / out_name
         if shutil.which("convert"):
             subprocess.run(["convert", str(page), "-trim", "-bordercolor", "white", "-border", "30", str(dst)], check=True)
         else:
             shutil.copy(page, dst)
-        print("  dashboards/excel-kpi-dashboard.png (LibreOffice render of the workbook)")
+        print(f"  dashboards/{out_name} (LibreOffice render of {book} / {sheet})")
 
 
 def main():
@@ -448,6 +448,8 @@ def main():
         f()
         print(f"  rendered {f.__name__}")
     excel_screenshot()
+    excel_screenshot("Weekly_PnL_Report.xlsx", "Technician Page", "A1:U33", "excel-technician-page.png")
+    excel_screenshot("Weekly_PnL_Report.xlsx", "Weekly Cash Flow", "A1:P48", "excel-weekly-cash-flow.png")
 
 
 if __name__ == "__main__":
